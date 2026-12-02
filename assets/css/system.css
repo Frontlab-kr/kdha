@@ -367,6 +367,30 @@ td code {
   line-height: 1.6;
   white-space: pre;
 }
+.sg-example__code .token.tag,
+.sg-example__code .token.punctuation {
+  color: #7fb4ff;
+}
+.sg-example__code .token.tag .token.punctuation {
+  color: #8a94a6;
+}
+.sg-example__code .token.attr-name {
+  color: #f2c27a;
+}
+.sg-example__code .token.attr-value,
+.sg-example__code .token.attr-value .token.punctuation {
+  color: #9fd89a;
+}
+.sg-example__code .token.attr-value .token.punctuation.attr-equals {
+  color: #8a94a6;
+}
+.sg-example__code .token.comment {
+  color: #6b7588;
+  font-style: italic;
+}
+.sg-example__code .token.entity {
+  color: #e59ad8;
+}
 
 .sg-label {
   display: block;

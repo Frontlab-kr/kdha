@@ -396,6 +396,14 @@
             </div>
             <div class="main-b-hero__controls layout-container">
               <div class="main-b-hero__pagination" aria-label="메인 배너 페이지네이션"></div>
+              <button
+                class="main-b-hero__toggle"
+                type="button"
+                data-autoplay-toggle
+                aria-label="메인 배너 자동 넘김 정지"
+              >
+                <span class="material-symbols-rounded" aria-hidden="true">pause</span>
+              </button>
             </div>
           </div>
         </section>
@@ -509,6 +517,14 @@
                 </article>
               </div>
               <div class="main-b-promo__pagination" aria-label="회원 지원 안내 페이지네이션"></div>
+              <button
+                class="main-b-promo__toggle"
+                type="button"
+                data-autoplay-toggle
+                aria-label="회원 지원 안내 자동 넘김 정지"
+              >
+                <span class="material-symbols-rounded" aria-hidden="true">pause</span>
+              </button>
             </div>
           </div>
         </section>
@@ -732,13 +748,44 @@
         <button class="layer-popup__close" type="button" data-layer-popup-close aria-label="팝업 닫기">
           <span class="material-symbols-rounded" aria-hidden="true">close</span>
         </button>
-        <div class="layer-popup__image">
-          <img
-            src="/kdha/assets/main/popup-conference.jpg"
-            width="480"
-            height="600"
-            alt="대한치과위생사협회 제48회 종합학술대회 사전 등록 이벤트. 배움과 교류를 한자리에서"
-          />
+        <!-- 팝업 슬라이드 3장(드래그·스와이프로 넘김, 자동 넘김 없음): 2·3번 이미지는 전달받으면 교체 -->
+        <div
+          class="layer-popup__image swiper"
+          data-layer-popup-slider
+          aria-roledescription="carousel"
+          aria-label="팝업 안내"
+        >
+          <div class="swiper-wrapper">
+            <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 / 3">
+              <img
+                src="/kdha/assets/main/popup-conference-slide.jpg"
+                width="480"
+                height="600"
+                alt="대한치과위생사협회 제48회 종합학술대회 사전 등록 이벤트. 배움과 교류를 한자리에서"
+              />
+            </div>
+            <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 / 3">
+              <img
+                src="/kdha/assets/main/popup-conference-slide.jpg"
+                width="480"
+                height="600"
+                alt="대한치과위생사협회 제48회 종합학술대회 사전 등록 이벤트. 배움과 교류를 한자리에서"
+              />
+            </div>
+            <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 / 3">
+              <img
+                src="/kdha/assets/main/popup-conference-slide.jpg"
+                width="480"
+                height="600"
+                alt="대한치과위생사협회 제48회 종합학술대회 사전 등록 이벤트. 배움과 교류를 한자리에서"
+              />
+            </div>
+          </div>
+          <p class="layer-popup__count" aria-hidden="true">
+            <span data-layer-popup-current>01</span>
+            /
+            <span data-layer-popup-total>03</span>
+          </p>
         </div>
         <button class="layer-popup__today" type="button" data-layer-popup-today>오늘 하루 안 보기</button>
       </dialog>

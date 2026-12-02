@@ -2522,6 +2522,31 @@ button {
   object-fit: contain;
 }
 
+.layer-popup__image.swiper {
+  flex: none;
+  width: min(480px, 100%, (100dvh - 212px) * 0.8);
+  margin: 0;
+  container-type: inline-size;
+}
+.layer-popup__image.swiper img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4/5;
+}
+
+.layer-popup__count {
+  position: absolute;
+  z-index: 2;
+  right: 6.6%;
+  bottom: 3.8%;
+  margin: 0;
+  color: #101418;
+  font-size: 3.1cqw;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
+
 .layer-popup__today {
   flex: none;
   height: 52px;
@@ -2559,6 +2584,9 @@ button {
     width: 100%;
     height: auto;
     max-height: calc(100dvh - 160px);
+  }
+  .layer-popup__image.swiper {
+    width: min(100%, (100dvh - 160px) * 0.8);
   }
   .layer-popup__today {
     margin: 8px 0 12px;
@@ -3598,8 +3626,14 @@ body.main-page .layout-container:not(.site-footer__inner) {
   z-index: 2;
   top: 443px;
   left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
   transform: translateX(-50%);
   pointer-events: none;
+}
+.main-b-hero__toggle {
+  pointer-events: auto;
 }
 .main-b-hero__pagination {
   display: flex;
@@ -3619,6 +3653,9 @@ body.main-page .layout-container:not(.site-footer__inner) {
 }
 .main-b-hero__pagination.swiper-pagination-horizontal .swiper-pagination-bullet {
   margin: 0;
+}
+.main-b-hero__pagination.swiper-pagination-horizontal {
+  width: auto;
 }
 
 .main-b-services {
@@ -3723,6 +3760,12 @@ body.main-page .layout-container:not(.site-footer__inner) {
   margin: 0;
   font-size: 16px;
   line-height: 1.55;
+}
+.main-b-promo__toggle {
+  position: absolute;
+  z-index: 2;
+  bottom: 22px;
+  left: 72px;
 }
 .main-b-promo__pagination.swiper-pagination-horizontal {
   position: absolute;
@@ -4525,6 +4568,30 @@ body.main-page .site .site-header__inner {
     display: flex;
   }
 }
+.main-b-hero__toggle,
+.main-b-promo__toggle {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: #101418;
+  background: none;
+  cursor: pointer;
+}
+.main-b-hero__toggle .material-symbols-rounded,
+.main-b-promo__toggle .material-symbols-rounded {
+  font-size: 18px;
+  font-variation-settings: "FILL" 1;
+}
+.main-b-hero__toggle:focus-visible,
+.main-b-promo__toggle:focus-visible {
+  outline: 2px solid #101418;
+  outline-offset: 2px;
+}
+
 .user-page__main {
   min-height: 720px;
   background: #fff;

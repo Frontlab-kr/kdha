@@ -69,36 +69,36 @@
               <div class="a11y-stat--success">
                 <dt>PC·MO 모두 적합</dt>
                 <dd>
-                  154
+                  155
                   <small>개</small>
                 </dd>
               </div>
               <div class="a11y-stat--primary">
                 <dt>KWCAG 적합 항목</dt>
                 <dd>
-                  18
+                  20
                   <small>/ 33</small>
                 </dd>
-                <span class="a11y-stat__bar" aria-hidden="true"><span style="width: 54.5%"></span></span>
+                <span class="a11y-stat__bar" aria-hidden="true"><span style="width: 60.6%"></span></span>
               </div>
               <div class="a11y-stat--danger">
                 <dt>개선 필요</dt>
                 <dd>
-                  1
+                  0
                   <small>항목</small>
                 </dd>
               </div>
               <div class="a11y-stat--done">
                 <dt>조치 완료</dt>
                 <dd>
-                  3
+                  5
                   <small>항목</small>
                 </dd>
               </div>
             </dl>
             <ul class="sg-rules a11y-notes">
-              <li>자동 검사에서 화면 오류는 없으며, 권고 1건(회원가입)이 있습니다.</li>
-              <li>개선 필요 1항목은 메인 자동 슬라이드의 정지 기능으로, 디자인 협의 후 반영합니다.</li>
+              <li>자동 검사에서 화면 오류는 없으며, 권고 1건(회원가입)은 12/02 조치했습니다.</li>
+              <li>개선 필요였던 메인 자동 슬라이드 정지 기능은 12/02 정지/재생 버튼과 일시정지를 반영했습니다.</li>
               <li>
                 ‘수동 검수 예정’ 항목은 최종 검수 단계에서 화면별로 확인합니다. ‘서버 연동 시 확인’ 항목은 개발 연동 후
                 확인합니다.
@@ -237,9 +237,10 @@
                     <td data-label="번호">2.2.2</td>
                     <td data-label="검사 항목">정지 기능 제공</td>
                     <td data-label="검사 방법">수동</td>
-                    <td data-label="결과"><span class="ds-badge ds-badge--danger">개선 필요</span></td>
+                    <td data-label="결과"><span class="ds-badge ds-badge--success">적합(조치 완료)</span></td>
                     <td data-label="내용">
-                      대표 메인 키비주얼·회원 지원 배너 자동 전환 시 정지 버튼 없음(채용관 자동 넘김은 정지 버튼 제공)
+                      대표 메인 키비주얼·회원 지원 배너에 정지/재생 버튼 추가, 마우스·키보드 초점 시 일시정지(12/02).
+                      메인 팝업 슬라이드는 자동 넘김 없음, 채용관 자동 넘김은 정지 버튼 제공
                     </td>
                   </tr>
                   <tr>
@@ -383,8 +384,8 @@
                     <td data-label="번호">4.2.1</td>
                     <td data-label="검사 항목">웹 애플리케이션 접근성 준수</td>
                     <td data-label="검사 방법">자동</td>
-                    <td data-label="결과"><span class="ds-badge ds-badge--warning">권고</span></td>
-                    <td data-label="내용">ARIA 사용 권고 1건(회원가입 치과위생사 정보입력)</td>
+                    <td data-label="결과"><span class="ds-badge ds-badge--success">적합(조치 완료)</span></td>
+                    <td data-label="내용">ARIA 사용 권고 1건(회원가입 치과위생사 정보입력) 조치(12/02)</td>
                   </tr>
                 </tbody>
               </table>
@@ -408,20 +409,22 @@
                   <tr>
                     <td data-label="No">1</td>
                     <td data-label="관련 항목">2.2.2 정지 기능 제공</td>
-                    <td data-label="상태"><span class="ds-badge ds-badge--danger">개선 필요</span></td>
+                    <td data-label="상태"><span class="ds-badge ds-badge--success">적합(조치 완료)</span></td>
                     <td data-label="대상">대표 사이트 메인 (/main/)</td>
                     <td data-label="내용">키비주얼·회원 지원 배너가 5초마다 자동 전환되며 정지 버튼이 없음</td>
-                    <td data-label="조치">디자인 협의 후 정지/재생 버튼 추가 및 마우스·포커스 시 일시정지</td>
+                    <td data-label="조치">정지/재생 버튼 추가 및 마우스·포커스 시 일시정지(12/02)</td>
                   </tr>
                   <tr>
                     <td data-label="No">2</td>
                     <td data-label="관련 항목">4.2.1 웹 애플리케이션 접근성</td>
-                    <td data-label="상태"><span class="ds-badge ds-badge--warning">권고</span></td>
+                    <td data-label="상태"><span class="ds-badge ds-badge--success">적합(조치 완료)</span></td>
                     <td data-label="대상">회원가입 치과위생사 정보입력</td>
                     <td data-label="내용">
                       우편물 수령지 '기타' 라벨에 허용되지 않는 요소에 aria-label 사용(화면 표시·조작 영향 없음)
                     </td>
-                    <td data-label="조치">—</td>
+                    <td data-label="조치">
+                      aria-label 대신 화면에 보이지 않는 텍스트로 이름 제공(회원가입·마이페이지, 12/02)
+                    </td>
                   </tr>
                   <tr>
                     <td data-label="No">3</td>
@@ -536,7 +539,7 @@
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
-                  <tr data-site="공통" data-issue>
+                  <tr data-site="공통">
                     <td data-label="사이트">공통</td>
                     <td data-label="메뉴">회원가입</td>
                     <td data-label="화면 ID">KD-US-JOI-04-01</td>
@@ -545,8 +548,8 @@
                       <a href="/kdha/account/join/information/dental/">/account/join/information/dental/</a>
                     </td>
                     <td data-label="팝업 수">1</td>
-                    <td data-label="PC"><span class="ds-badge ds-badge--warning">권고</span></td>
-                    <td data-label="MO"><span class="ds-badge ds-badge--warning">권고</span></td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합(조치 완료)</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합(조치 완료)</span></td>
                   </tr>
                   <tr data-site="공통">
                     <td data-label="사이트">공통</td>

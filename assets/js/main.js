@@ -128,8 +128,42 @@ $(function () {
       .style.setProperty('--main-b-hero-dots-top', copy.offsetTop + copy.offsetHeight + 16 + 'px');
   }
 
+  // 자동 넘김 정지/재생(KWCAG 2.2.2): 버튼으로 정지·재생, 마우스를 올리거나 키보드 초점이 들어오면 일시정지
+  function bindAutoplayToggle(swiper, area, button) {
+    if (!swiper || !swiper.autoplay || !area) return;
+    var stopped = false;
+    function render() {
+      if (!button) return;
+      var label = button.getAttribute('aria-label').replace(/ 자동 넘김 (정지|재생)$/, '');
+      button.setAttribute('aria-label', label + ' 자동 넘김 ' + (stopped ? '재생' : '정지'));
+      button.querySelector('.material-symbols-rounded').textContent = stopped ? 'play_arrow' : 'pause';
+    }
+    if (button) {
+      button.addEventListener('click', function () {
+        stopped = !stopped;
+        if (stopped) swiper.autoplay.stop();
+        else swiper.autoplay.start();
+        render();
+      });
+    }
+    function hold() {
+      if (!stopped) swiper.autoplay.stop();
+    }
+    function release() {
+      if (!stopped) swiper.autoplay.start();
+    }
+    area.addEventListener('mouseenter', hold);
+    area.addEventListener('mouseleave', function () {
+      if (!area.contains(document.activeElement)) release();
+    });
+    area.addEventListener('focusin', hold);
+    area.addEventListener('focusout', function (event) {
+      if (!area.contains(event.relatedTarget) && !area.matches(':hover')) release();
+    });
+  }
+
   if (typeof Swiper !== 'undefined' && document.querySelector('.main-b-hero__slider')) {
-    new Swiper('.main-b-hero__slider', {
+    var heroSwiper = new Swiper('.main-b-hero__slider', {
       on: {
         init: placeHeroDots,
         slideChange: placeHeroDots,
@@ -143,11 +177,16 @@ $(function () {
       pagination: { el: '.main-b-hero__pagination', clickable: true },
       a11y: { paginationBulletMessage: '{{index}}번째 배너로 이동' },
     });
+    bindAutoplayToggle(
+      heroSwiper,
+      document.querySelector('.main-b-hero'),
+      document.querySelector('.main-b-hero__toggle'),
+    );
   }
 
   // 회원 지원 안내 슬라이드
   if (typeof Swiper !== 'undefined') {
-    new Swiper('.main-b-promo', {
+    var promoSwiper = new Swiper('.main-b-promo', {
       loop: true,
       speed: 600,
       effect: 'fade',
@@ -156,6 +195,11 @@ $(function () {
       pagination: { el: '.main-b-promo__pagination', clickable: true },
       a11y: { paginationBulletMessage: '{{index}}번째 안내로 이동' },
     });
+    bindAutoplayToggle(
+      promoSwiper,
+      document.querySelector('.main-b-promo'),
+      document.querySelector('.main-b-promo__toggle'),
+    );
   }
 
   // 플로팅 메뉴(모바일): 바로가기 버튼으로 링크 목록 펼침/닫힘, Esc·바깥 클릭으로 닫힘
