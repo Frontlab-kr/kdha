@@ -37,7 +37,8 @@
     }
     initSlider(popup);
   }
-  // 팝업 슬라이드: 열린 뒤에 만들어야 크기를 바르게 잼(닫힌 dialog는 크기가 0). 자동 넘김 없이 드래그·스와이프·키보드로 넘김
+  // 팝업 슬라이드: 열린 뒤에 만들어야 크기를 바르게 잼(닫힌 dialog는 크기가 0).
+  // 4초 자동 넘김, 정지/재생 버튼(KWCAG 2.2.2), 마우스를 올리거나 키보드 초점이 들어오면 일시정지, 드래그·스와이프·키보드로도 넘김
   function initSlider(popup) {
     var el = popup.querySelector('[data-layer-popup-slider]');
     if (!el || el.swiper || typeof Swiper === 'undefined') return;
@@ -46,9 +47,12 @@
     var pad = function (n) {
       return (n < 10 ? '0' : '') + n;
     };
-    new Swiper(el, {
+    var toggle = el.querySelector('[data-layer-popup-toggle]');
+    var stopped = false;
+    var swiper = new Swiper(el, {
       loop: true,
       speed: 500,
+      autoplay: { delay: 4000, disableOnInteraction: false },
       grabCursor: true,
       keyboard: { enabled: true },
       a11y: { enabled: false }, // 슬라이드에 role·aria-label을 마크업으로 직접 지정
@@ -60,6 +64,29 @@
           if (current) current.textContent = pad(swiper.realIndex + 1);
         },
       },
+    });
+    function hold() {
+      swiper.autoplay.stop();
+    }
+    function release() {
+      if (!stopped && popup.open !== false) swiper.autoplay.start();
+    }
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        stopped = !stopped;
+        if (stopped) swiper.autoplay.stop();
+        else swiper.autoplay.start();
+        toggle.setAttribute('aria-label', '팝업 자동 넘김 ' + (stopped ? '재생' : '정지'));
+        toggle.querySelector('.material-symbols-rounded').textContent = stopped ? 'play_arrow' : 'pause';
+      });
+    }
+    el.addEventListener('mouseenter', hold);
+    el.addEventListener('mouseleave', function () {
+      if (!el.contains(document.activeElement)) release();
+    });
+    el.addEventListener('focusin', hold);
+    el.addEventListener('focusout', function (event) {
+      if (!el.contains(event.relatedTarget) && !el.matches(':hover')) release();
     });
   }
   function close(popup) {

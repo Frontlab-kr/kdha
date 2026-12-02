@@ -2534,17 +2534,43 @@ button {
   aspect-ratio: 4/5;
 }
 
-.layer-popup__count {
+.layer-popup__controls {
   position: absolute;
   z-index: 2;
   right: 6.6%;
   bottom: 3.8%;
-  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 1.2cqw;
   color: #101418;
+}
+
+.layer-popup__count {
+  margin: 0;
   font-size: 3.1cqw;
   font-weight: 700;
   line-height: 1;
-  pointer-events: none;
+}
+
+.layer-popup__toggle {
+  display: grid;
+  place-items: center;
+  width: max(20px, 4.2cqw);
+  height: max(20px, 4.2cqw);
+  margin: -4px 0;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: none;
+  cursor: pointer;
+}
+.layer-popup__toggle .material-symbols-rounded {
+  font-size: max(16px, 3.6cqw);
+  font-variation-settings: "FILL" 1;
+}
+.layer-popup__toggle:focus-visible {
+  border-radius: 4px;
+  outline: 2px solid #101418;
 }
 
 .layer-popup__today {
@@ -3764,7 +3790,7 @@ body.main-page .layout-container:not(.site-footer__inner) {
 .main-b-promo__toggle {
   position: absolute;
   z-index: 2;
-  bottom: 22px;
+  bottom: 26px;
   left: 72px;
 }
 .main-b-promo__pagination.swiper-pagination-horizontal {

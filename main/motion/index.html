@@ -748,7 +748,7 @@
         <button class="layer-popup__close" type="button" data-layer-popup-close aria-label="팝업 닫기">
           <span class="material-symbols-rounded" aria-hidden="true">close</span>
         </button>
-        <!-- 팝업 슬라이드 3장(드래그·스와이프로 넘김, 자동 넘김 없음): 2·3번 이미지는 전달받으면 교체 -->
+        <!-- 팝업 슬라이드 3장(4초 자동 넘김 + 정지/재생 버튼, 드래그·스와이프로 넘김): 2·3번 이미지는 전달받으면 교체 -->
         <div
           class="layer-popup__image swiper"
           data-layer-popup-slider
@@ -781,11 +781,16 @@
               />
             </div>
           </div>
-          <p class="layer-popup__count" aria-hidden="true">
-            <span data-layer-popup-current>01</span>
-            /
-            <span data-layer-popup-total>03</span>
-          </p>
+          <div class="layer-popup__controls">
+            <button class="layer-popup__toggle" type="button" data-layer-popup-toggle aria-label="팝업 자동 넘김 정지">
+              <span class="material-symbols-rounded" aria-hidden="true">pause</span>
+            </button>
+            <p class="layer-popup__count" aria-hidden="true">
+              <span data-layer-popup-current>01</span>
+              /
+              <span data-layer-popup-total>03</span>
+            </p>
+          </div>
         </div>
         <button class="layer-popup__today" type="button" data-layer-popup-today>오늘 하루 안 보기</button>
       </dialog>
