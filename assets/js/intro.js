@@ -15,7 +15,10 @@
     cards.forEach(function (item) {
       item.classList.toggle('is-featured', item === card);
     });
-    if (!hoverOnly) root.setAttribute('data-intro-active', card.getAttribute('data-intro-bg'));
+    // 12/02 시안(/intro/soft/, /intro/photo/, data-intro-fixed-bg): 배경은 한 가지로 고정, 카드 강조만 옮김
+    if (!hoverOnly && !root.hasAttribute('data-intro-fixed-bg')) {
+      root.setAttribute('data-intro-active', card.getAttribute('data-intro-bg'));
+    }
   }
   // 새 시안(/intro/motion/): 올리거나 포커스할 때마다 카드 오브젝트를 한 바퀴 회전(끝나면 정지)
   function spin(card) {

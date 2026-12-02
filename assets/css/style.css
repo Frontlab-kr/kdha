@@ -35011,6 +35011,66 @@ main:has(.about-member) > .page-banner {
     height: 88px;
   }
 }
+.intro--soft .intro-card:is(.is-featured, :hover, :focus-visible) {
+  border-color: #ad99ff;
+  box-shadow: 0 11px 33px rgba(0, 0, 0, 0.1);
+  color: #713acc;
+  background: #ebe9ff;
+}
+.intro--soft .intro-card:is(.is-featured, :hover, :focus-visible) .intro-card__number,
+.intro--soft .intro-card:is(.is-featured, :hover, :focus-visible) .intro-card__desc,
+.intro--soft .intro-card:is(.is-featured, :hover, :focus-visible) .intro-card__more {
+  color: #713acc;
+}
+
+.intro--photo .intro-card {
+  isolation: isolate;
+  background: #fff;
+}
+.intro--photo .intro-card::before, .intro--photo .intro-card::after {
+  position: absolute;
+  z-index: -1;
+  content: "";
+  transition: opacity 0.3s ease;
+  inset: 0;
+}
+.intro--photo .intro-card::before {
+  background: center/cover no-repeat;
+  opacity: 0.08;
+}
+.intro--photo .intro-card::after {
+  background: rgba(12, 6, 15, 0.8);
+  opacity: 0;
+}
+.intro--photo .intro-card[data-intro-bg=main]::before {
+  background-image: url("/kdha/assets/intro/card-main.jpg");
+}
+.intro--photo .intro-card[data-intro-bg=edu]::before {
+  background-image: url("/kdha/assets/intro/card-edu.jpg");
+}
+.intro--photo .intro-card[data-intro-bg=mypage]::before {
+  background-image: url("/kdha/assets/intro/card-mypage.jpg");
+}
+.intro--photo .intro-card:is(:hover, :focus-visible) {
+  transform: none;
+}
+.intro--photo .intro-card:is(.is-featured, :hover, :focus-visible) {
+  border-color: #592ba6;
+  box-shadow: 0 11px 33px rgba(0, 0, 0, 0.1);
+  color: #fff;
+  background: #fff;
+}
+.intro--photo .intro-card:is(.is-featured, :hover, :focus-visible)::before, .intro--photo .intro-card:is(.is-featured, :hover, :focus-visible)::after {
+  opacity: 1;
+}
+.intro--photo .intro-card:is(.is-featured, :hover, :focus-visible) .intro-card__number,
+.intro--photo .intro-card:is(.is-featured, :hover, :focus-visible) .intro-card__more {
+  color: #fff;
+}
+.intro--photo .intro-card:is(.is-featured, :hover, :focus-visible) .intro-card__desc {
+  color: #f7f7ff;
+}
+
 /* 20261012_실시간 스트리밍: 현장보수교육 실시간 스트리밍(수강자·운영자) */
 .edu-streaming-site {
   color: #fff;
