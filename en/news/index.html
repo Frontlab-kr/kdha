@@ -1,467 +1,375 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/kdha/assets/css/swiper.css" />
     <link rel="stylesheet" href="/kdha/assets/css/style.css" />
 
-    <title>대한치과위생사협회</title>
+    <title>News | Korean Dental Hygienists Association</title>
   </head>
-  <body class="">
-    <a class="skip-link" href="#main-content">본문 바로가기</a>
-    <div class="english-site">
-      <header class="english-header">
-        <div class="english-header__inner layout-container">
-          <a class="english-logo" href="/kdha/en/">
-            <strong>KDHA</strong>
-            <span>Korean Dental Hygienists Association</span>
-          </a>
-          <nav class="english-nav" aria-label="Primary navigation">
-            <div class="english-nav__item">
-              <a class="" href="/kdha/en/about/message/">About KDHA</a>
-              <div class="english-nav__submenu">
-                <a href="/kdha/en/about/message/">President's Message</a>
-                <a href="/kdha/en/about/introduction/">Introduction to KDHA</a>
-                <a href="/kdha/en/about/history/">The History of KDHA</a>
-                <a href="/kdha/en/about/organization/">Organizational Structure</a>
-                <a href="/kdha/en/about/ci/">CI</a>
-                <a href="/kdha/en/about/contact/">Contact</a>
-              </div>
-            </div>
-            <div class="english-nav__item"><a class="" href="/kdha/en/project/">Project</a></div>
-            <div class="english-nav__item">
-              <a class="" href="/kdha/en/job/licensure/">Job Information</a>
-              <div class="english-nav__submenu">
-                <a href="/kdha/en/job/licensure/">Licensure</a>
-                <a href="/kdha/en/job/scope-of-work/">Scope of Work</a>
-                <a href="/kdha/en/job/code-of-ethics/">Code of Ethics</a>
-              </div>
-            </div>
-            <div class="english-nav__item">
-              <a class="" href="/kdha/en/education/system/">Education</a>
-              <div class="english-nav__submenu">
-                <a href="/kdha/en/education/system/">Education System</a>
-                <a href="/kdha/en/education/schools/">Schools of Dental Hygiene</a>
-                <a href="/kdha/en/education/institute/">Institute</a>
-              </div>
-            </div>
-            <div class="english-nav__item"><a class="is-active" href="/kdha/en/news/">News</a></div>
+  <body class="en-body">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="en-site">
+      <!-- 영문 공통 헤더(피그마 EN / GNB / PC · MO, 하위 메뉴 EN / PC / Subnavigation · EN / MO / Navigation) -->
+      <header class="en-header">
+        <div class="en-header__inner">
+          <nav class="en-utility" aria-label="Utility menu">
+            <a href="/kdha/main/" target="_blank" rel="noopener noreferrer">
+              KOREAN
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+              <span class="sr-only">(new window)</span>
+            </a>
+            <a href="https://www.facebook.com/koreadha" target="_blank" rel="noopener noreferrer">
+              Facebook
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+              <span class="sr-only">(new window)</span>
+            </a>
+            <a
+              href="https://www.youtube.com/channel/UCP-l6HQ3t955ms7iNr2186w"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              YouTube
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+              <span class="sr-only">(new window)</span>
+            </a>
           </nav>
-          <a class="english-header__korean" href="/kdha/main/">KOREAN</a>
+          <div class="en-header__bar">
+            <a class="en-logo" href="/kdha/en/">
+              <img class="en-logo__symbol" src="/kdha/assets/brand/en-symbol.svg" width="40" height="40" alt="" />
+              <span class="en-logo__wordmark">
+                KOREAN DENTAL
+                <br class="en-mo-only" />
+                HYGIENISTS ASSOCIATION
+              </span>
+            </a>
+            <nav class="en-gnb" aria-label="Main menu">
+              <a href="/kdha/en/about/message/" data-en-menu-trigger>About KDHA</a>
+              <a href="/kdha/en/project/">Project</a>
+              <a href="/kdha/en/job/licensure/" data-en-menu-trigger>Job Information</a>
+              <a href="/kdha/en/education/system/" data-en-menu-trigger>Education</a>
+              <a href="/kdha/en/news/">News</a>
+            </nav>
+            <button
+              class="en-header__toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="en-menu"
+              data-en-menu-toggle
+            >
+              <span class="material-symbols-rounded" aria-hidden="true">dehaze</span>
+              <span class="sr-only">Open menu</span>
+            </button>
+          </div>
+        </div>
+        <div class="en-menu" id="en-menu" data-en-menu hidden>
+          <div class="en-menu__panel" role="dialog" aria-modal="false" aria-labelledby="en-menu-title">
+            <div class="en-menu__head">
+              <p class="en-menu__title" id="en-menu-title">Menu</p>
+              <button class="en-menu__close" type="button" data-en-menu-close>Close</button>
+            </div>
+            <ul class="en-menu__list">
+              <li class="en-menu__single"><a href="/kdha/en/">Home</a></li>
+              <li class="en-menu__group">
+                <p class="en-menu__group-title">About KDHA</p>
+                <ul>
+                  <li><a href="/kdha/en/about/message/">President's Message</a></li>
+                  <li><a href="/kdha/en/about/introduction/">Introduction to KDHA</a></li>
+                  <li><a href="/kdha/en/about/history/">The History of KDHA</a></li>
+                  <li><a href="/kdha/en/about/organization/">Organizational Structure</a></li>
+                  <li><a href="/kdha/en/about/ci/">CI</a></li>
+                  <li><a href="/kdha/en/about/contact/">Contact</a></li>
+                </ul>
+              </li>
+              <li class="en-menu__single"><a href="/kdha/en/project/">Project</a></li>
+              <li class="en-menu__group">
+                <p class="en-menu__group-title">Job Information</p>
+                <ul>
+                  <li><a href="/kdha/en/job/licensure/">Licensure</a></li>
+                  <li><a href="/kdha/en/job/scope-of-work/">Scope of work</a></li>
+                  <li><a href="/kdha/en/job/code-of-ethics/">Code of Ethics</a></li>
+                </ul>
+              </li>
+              <li class="en-menu__group">
+                <p class="en-menu__group-title">Education</p>
+                <ul>
+                  <li><a href="/kdha/en/education/system/">Education system</a></li>
+                  <li><a href="/kdha/en/education/schools/">School with department of dental hygiene</a></li>
+                  <li><a href="/kdha/en/education/institute/">Institute</a></li>
+                </ul>
+              </li>
+              <li class="en-menu__single"><a href="/kdha/en/news/">News</a></li>
+              <li class="en-menu__single">
+                <a href="/kdha/main/" target="_blank" rel="noopener noreferrer">
+                  Korean Site
+                  <span class="sr-only">(new window)</span>
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </header>
-      <main id="main-content">
-        <section class="english-page-hero">
-          <div class="layout-container">
-            <p>KOREAN DENTAL HYGIENISTS ASSOCIATION</p>
-            <h1>News</h1>
-          </div>
-        </section>
-        <div class="english-page layout-container">
-          <nav class="english-breadcrumb">
-            <a href="/kdha/en/">HOME</a>
-            <span>/</span>
-            <strong>News</strong>
+
+      <!-- EN-US-NEW-01-01 News(피그마 4786:15629 · MO 4792:19236) -->
+      <main id="main-content" class="en-main">
+        <header class="en-hero">
+          <ol class="en-breadcrumb" aria-label="Breadcrumb">
+            <li>
+              <a href="/kdha/en/">
+                <span class="material-symbols-rounded" aria-hidden="true">home</span>
+                <span class="en-breadcrumb__home-text sr-only">Home</span>
+              </a>
+            </li>
+            <li aria-current="page">News</li>
+          </ol>
+          <h1>News</h1>
+        </header>
+        <div class="en-news">
+          <ul class="en-news__list">
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb"><!-- 기사 대표 이미지 영역(img로 교체) --></span>
+                <strong class="en-news__title">
+                  KDHA Hosts Member Forum to Discuss Improvements in Dental Hygienists’ Employment Environment
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-10-08">2026-10-08</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb"><!-- 기사 대표 이미지 영역(img로 교체) --></span>
+                <strong class="en-news__title">
+                  Korean Dental Hygienists Association Emphasizes Mandating Healthcare Workforce Standards as Core Task
+                  of Healthcare Reform
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-10-08">2026-10-08</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb"><!-- 기사 대표 이미지 영역(img로 교체) --></span>
+                <strong class="en-news__title">
+                  KDHA Successfully Concludes the 2026 Instructor Training Program for Specialized Dental Hygienists in
+                  Geriatric and Disability Care
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-10-08">2026-10-08</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb"><!-- 기사 대표 이미지 영역(img로 교체) --></span>
+                <strong class="en-news__title">
+                  KDA Establishes Special Committee on Integrated Care and Mobile Dental Services
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-10-08">2026-10-08</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb">
+                  <img
+                    src="https://eng.kdha.or.kr/files/news/eng_news/20260721103836_1_24740.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <strong class="en-news__title">
+                  [July 9-11, 2026] International Symposium on Dental Hygiene (ISDH) 2026
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-07-21">2026-07-21</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb">
+                  <img
+                    src="https://eng.kdha.or.kr/files/news/eng_news/20260721103712_1_24739.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <strong class="en-news__title">
+                  Cultivating the Next Generation of Clinical Leaders: KDHA Launches Executive Clinical Leadership
+                  Program on May 30
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-07-21">2026-07-21</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb">
+                  <img
+                    src="https://eng.kdha.or.kr/files/news/eng_news/20260721103454_1_24738.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <strong class="en-news__title">
+                  [June 6, 2026] KDHA Program at the 81st Oral Health Day Commemorative Event
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-07-21">2026-07-21</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb">
+                  <img
+                    src="https://eng.kdha.or.kr/files/news/eng_news/20260721103228_1_24737.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <strong class="en-news__title">
+                  Jeonbuk branch Launches Campaign to Promote Oral Health for People with Disabilities in Celebration of
+                  the 81st Oral Health Day
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-07-21">2026-07-21</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb">
+                  <img
+                    src="https://eng.kdha.or.kr/files/news/eng_news/20260721103135_1_24736.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <strong class="en-news__title">
+                  Korean Dental Hygienists Association Holds Policy Roundtable, Proposes Three Key Priorities Including
+                  Home-Based Oral Care for Older Adults
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-07-21">2026-07-21</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb">
+                  <img
+                    src="https://eng.kdha.or.kr/files/news/eng_news/20260721102131_1_24735.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <strong class="en-news__title">
+                  KDHA President Park Jung-ran Steps Up Parliamentary Outreach to Support Passage of Medical
+                  Technologists Act Revision
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-07-21">2026-07-21</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb">
+                  <img
+                    src="https://eng.kdha.or.kr/files/news/eng_news/20260721101959_1_24734.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <strong class="en-news__title">
+                  “Oral Care as the Foundation of Healthy and Dignified Aging: Celebrating the 81st Oral Health Day”
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-07-21">2026-07-21</time>
+                </span>
+              </a>
+            </li>
+            <li class="en-news__item">
+              <a class="en-news__card" href="/kdha/en/news/detail/">
+                <span class="en-news__thumb">
+                  <img
+                    src="https://eng.kdha.or.kr/files/news/eng_news/20260408105905_1_24618.jpg"
+                    alt=""
+                    loading="lazy"
+                  />
+                </span>
+                <strong class="en-news__title">
+                  KDIA Expands Export Horizons with Government-Backed Overseas Exhibitions in 2026, Marking New Entry
+                  into Turkiye
+                </strong>
+                <span class="en-news__date">
+                  <span class="sr-only">Date</span>
+                  <time datetime="2026-04-08">2026-04-08</time>
+                </span>
+              </a>
+            </li>
+          </ul>
+          <nav class="ds-pagination" aria-label="News pages">
+            <button type="button" aria-label="Previous page" disabled>
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_back_ios_new</span>
+            </button>
+            <a href="#" aria-current="page">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">5</a>
+            <a href="#" aria-label="Next page">
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_forward_ios</span>
+            </a>
           </nav>
-          <article class="english-content english-content--legacy">
-            <div class="row mb30">
-              <div class="col-10">
-                <h3 class="one-title"></h3>
-                <ul class="grid_set">
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24740&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260721103836_1_24740.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24740&GotoPage=1">
-                        <span class="subject">
-                          [July 9-11, 2026] International Symposium on Dental Hygiene (ISDH) 2026
-                        </span>
-                      </a>
-                      <p class="date">2026-07-21</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24739&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260721103712_1_24739.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24739&GotoPage=1">
-                        <span class="subject">
-                          Cultivating the Next Generation of Clinical Leaders: KDHA Launches Executive Clinical
-                          Leadership Program on May 30
-                        </span>
-                      </a>
-                      <p class="date">2026-07-21</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24738&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260721103454_1_24738.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24738&GotoPage=1">
-                        <span class="subject">
-                          [June 6, 2026] KDHA Program at the 81st Oral Health Day Commemorative Event
-                        </span>
-                      </a>
-                      <p class="date">2026-07-21</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24737&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260721103228_1_24737.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24737&GotoPage=1">
-                        <span class="subject">
-                          Jeonbuk branch Launches Campaign to Promote Oral Health for People with Disabilities in
-                          Celebration of the 81st Oral Health Day
-                        </span>
-                      </a>
-                      <p class="date">2026-07-21</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24736&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260721103135_1_24736.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24736&GotoPage=1">
-                        <span class="subject">
-                          Korean Dental Hygienists Association Holds Policy Roundtable, Proposes Three Key Priorities
-                          Including Home-Based Oral Care for Older Adults
-                        </span>
-                      </a>
-                      <p class="date">2026-07-21</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24735&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260721102131_1_24735.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24735&GotoPage=1">
-                        <span class="subject">
-                          KDHA President Park Jung-ran Steps Up Parliamentary Outreach to Support Passage of Medical
-                          Technologists Act Revision
-                        </span>
-                      </a>
-                      <p class="date">2026-07-21</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24734&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260721101959_1_24734.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24734&GotoPage=1">
-                        <span class="subject">
-                          “Oral Care as the Foundation of Healthy and Dignified Aging: Celebrating the 81st Oral Health
-                          Day”
-                        </span>
-                      </a>
-                      <p class="date">2026-07-21</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24618&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260408105905_1_24618.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24618&GotoPage=1">
-                        <span class="subject">
-                          KDIA Expands Export Horizons with Government-Backed Overseas Exhibitions in 2026, Marking New
-                          Entry into Turkiye
-                        </span>
-                      </a>
-                      <p class="date">2026-04-08</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24617&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260408103448_1_24617.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24617&GotoPage=1">
-                        <span class="subject">
-                          A Future Paradigm in Oral Health Care Led by Dental Hygienists: Expanding from Oral to
-                          Systemic Health, and from Prevention to Integrated Care
-                        </span>
-                      </a>
-                      <p class="date">2026-04-08</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24616&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260408103359_1_24616.png" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24616&GotoPage=1">
-                        <span class="subject">
-                          “Korean Dental Hygienists Association Launches ‘2026 Local Election Task Force,’ Pledges Full
-                          Efforts to Institutionalize Dental Hygiene Policies”
-                        </span>
-                      </a>
-                      <p class="date">2026-04-08</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24591&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260323104925_1_24591.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24591&GotoPage=1">
-                        <span class="subject">
-                          National forum on consumer-centered integrated care concludes with call for revision of the
-                          Medical Service Technologists Act
-                        </span>
-                      </a>
-                      <p class="date">2026-03-23</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24590&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260323104644_1_24590.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24590&GotoPage=1">
-                        <span class="subject">
-                          KDHA Holds 2025 Roundtable on the “Oral Health Day with Dental Hygienists” Campaign
-                        </span>
-                      </a>
-                      <p class="date">2026-03-23</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24589&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260323104541_1_24589.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24589&GotoPage=1">
-                        <span class="subject">
-                          KDHA and the Korean Health and Medical Workers’ Union Discuss Cooperation to Protect Workers’
-                          Rights in Smaller Clinics and Hospitals
-                        </span>
-                      </a>
-                      <p class="date">2026-03-23</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24588&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260323104450_1_24588.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24588&GotoPage=1">
-                        <span class="subject">
-                          Jeju Branch and Jeju Dementia Center Sign MOU to Promote Oral Health for People with Dementia
-                        </span>
-                      </a>
-                      <p class="date">2026-03-23</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24587&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260323104347_1_24587.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24587&GotoPage=1">
-                        <span class="subject">
-                          KDHA Invites Applicants for the 2026 Specialized Dental Hygienist Training for Geriatric and
-                          Disabled Patients
-                        </span>
-                      </a>
-                      <p class="date">2026-03-23</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24586&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260323103911_1_24586.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24586&GotoPage=1">
-                        <span class="subject">
-                          "First Official Inclusion of Oral Health in the 5th National Dementia Plan Marks a 20-Year
-                          Turning Point"
-                        </span>
-                      </a>
-                      <p class="date">2026-03-23</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24546&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260202035318_1_24546.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24546&GotoPage=1">
-                        <span class="subject">“ISDH 2024 in the Global Spotlight: Official White Paper Published”</span>
-                      </a>
-                      <p class="date">2026-02-02</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24545&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260202034546_1_24545.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24545&GotoPage=1">
-                        <span class="subject">
-                          Oral care for the elderly is fundamental to quality care ? the need for dental hygienists in
-                          long-term care facilities
-                        </span>
-                      </a>
-                      <p class="date">2026-02-02</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24544&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260202033838_1_24544.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24544&GotoPage=1">
-                        <span class="subject">
-                          KDHA president Jeongran Park attends the Japanese Academy of Visiting Oral Care conference and
-                          pursues international collaboration
-                        </span>
-                      </a>
-                      <p class="date">2026-02-02</p>
-                    </div>
-                  </li>
-
-                  <li>
-                    <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24543&GotoPage=1" class="img-box">
-                      <img src="https://eng.kdha.or.kr/files/news/eng_news/20260202033441_1_24543.jpg" alt="" />
-                    </a>
-                    <div class="txt-box">
-                      <a href="https://eng.kdha.or.kr/kdha/news_view.asp?board_sq=24543&GotoPage=1">
-                        <span class="subject">
-                          "KDHA to Address Key Issues Step by Step to Raise Public Recognition of Dental Hygienists"
-                        </span>
-                      </a>
-                      <p class="date">2026-02-02</p>
-                    </div>
-                  </li>
-                </ul>
-
-                <nav class="ds-pagination" aria-label="Pagination">
-                  <a href="#" aria-label="Previous page" aria-disabled="true">
-                    <span class="material-symbols-rounded" aria-hidden="true">arrow_back_ios_new</span>
-                  </a>
-                  <a href="news.asp?gotopage=1" class="is-current" aria-current="page">1</a>
-                  <a href="news.asp?gotopage=2">2</a>
-                  <a href="news.asp?gotopage=3">3</a>
-                  <a href="news.asp?gotopage=4">4</a>
-                  <a href="news.asp?gotopage=5">5</a>
-                  <a href="news.asp?gotopage=6" aria-label="Next page">
-                    <span class="material-symbols-rounded" aria-hidden="true">arrow_forward_ios</span>
-                  </a>
-                </nav>
-              </div>
-            </div>
-          </article>
         </div>
       </main>
-      <footer class="site-footer">
-        <div class="site-footer__inner layout-container">
-          <a class="site-logo site-logo--footer" href="/kdha/main/" aria-label="대한치과위생사협회 홈">
-            <img
-              class="site-logo__image"
-              width="290"
-              height="55"
-              alt="대한치과위생사협회"
-              src="/kdha/assets/brand/logo-footer.svg"
-            />
-          </a>
-          <address class="site-footer__address">
-            <span class="site-footer__info-row">
-              <span>
-                105-82-07361
-                <span class="site-footer__break">(통신판매번호 : 제2010-서울동대문-0959호)</span>
-              </span>
-              <span>대표자 : 박정란</span>
+      <!-- 영문 공통 푸터(피그마 EN / Footer / PC · MO) -->
+      <footer class="en-footer">
+        <div class="en-footer__inner">
+          <p class="en-logo en-logo--footer">
+            <img class="en-logo__symbol" src="/kdha/assets/brand/en-symbol.svg" width="40" height="40" alt="" />
+            <span class="en-logo__wordmark">
+              KOREAN DENTAL
+              <br class="en-mo-only" />
+              HYGIENISTS ASSOCIATION
             </span>
-            <span class="site-footer__info-row">서울특별시 동대문구 고산자로 566(제기동, 치과위생사회관)</span>
-          </address>
-          <p class="site-footer__contact">
-            <span>TEL. 02-2236-0914</span>
-            <span>FAX. 02-2236-0915</span>
           </p>
-          <div class="site-footer__nav-row">
-            <nav class="site-footer__legal-links" aria-label="푸터 메뉴">
-              <a href="/kdha/related-sites/">관련사이트</a>
-              <a href="/kdha/community/faq/#faq-remote-support">원격지원</a>
-              <a href="/kdha/privacy/">개인정보처리방침</a>
-            </nav>
-            <div class="site-footer__site-selects">
-              <select aria-label="시도회 홈페이지 (선택 시 새 창)" data-custom-select data-related-site>
-                <option value="">시도회 홈페이지</option>
-                <option value="https://seoul.kdha.or.kr/">서울특별시회</option>
-                <option value="https://gg.kdha.or.kr/">경기도회</option>
-                <option value="http://incheon.kdha.or.kr/">인천광역시회</option>
-                <option value="https://gangwon.kdha.or.kr/">강원특별자치도회</option>
-                <option value="https://ds.kdha.or.kr/">대전·세종회</option>
-                <option value="https://chungbuk.kdha.or.kr/">충청북도회</option>
-                <option value="https://cn.kdha.or.kr/">충청남도회</option>
-                <option value="https://busan.kdha.or.kr/">부산광역시회</option>
-                <option value="https://dg.kdha.or.kr/">대구·경북회</option>
-                <option value="https://gyeongnam.kdha.or.kr/">경상남도회</option>
-                <option value="https://ulsan.kdha.or.kr/">울산광역시회</option>
-                <option value="https://jeonbuk.kdha.or.kr/">전북특별자치도회</option>
-                <option value="https://gj.kdha.or.kr/">광주·전남회</option>
-                <option value="https://jeju.kdha.or.kr/">제주특별자치도회</option>
-              </select>
-            </div>
-          </div>
-          <div class="site-footer__bottom">
-            <p class="site-footer__copyright">Copyright ⓒ 2026 KDHA. All rights Reserved</p>
-            <div class="social-links">
-              <a
-                class="social-links__item"
-                href="https://www.youtube.com/channel/UCP-l6HQ3t955ms7iNr2186w"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="대한치과위생사협회 공식 유튜브(새 창)"
-              >
-                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-youtube.png" />
-              </a>
-              <a
-                class="social-links__item"
-                href="https://ko-kr.facebook.com/koreadha/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="대한치과위생사협회 페이스북(새 창)"
-              >
-                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-facebook.png" />
-              </a>
-              <a
-                class="social-links__item"
-                href="https://www.instagram.com/krdha77/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="대한치과위생사협회 인스타그램(새 창)"
-              >
-                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-instagram.png" />
-              </a>
-            </div>
+          <div class="en-footer__body">
+            <p class="en-footer__name">
+              KOREAN DENTAL
+              <br />
+              HYGIENISTS ASSOCIATION
+            </p>
+            <address class="en-footer__info">
+              <p>Korean Dental Hygienists Building 566 3rd floor, Gosanjaro, Dongdaemun-Gu, Seoul, Korea</p>
+              <p class="en-footer__contact">
+                <span>Phone : 02-2236-0914</span>
+                <span class="en-footer__slash" aria-hidden="true">/</span>
+                <span>
+                  E-mail :
+                  <a href="mailto:kdha@kdha.or.kr">kdha@kdha.or.kr</a>
+                </span>
+              </p>
+              <p class="en-footer__copy">Copyright (C) 2015 KDHA. All rights Reserved.</p>
+            </address>
           </div>
         </div>
       </footer>
@@ -472,5 +380,7 @@
     <script src="/kdha/assets/js/vendor/datepicker-ko.js"></script>
     <script src="/kdha/assets/js/common.js"></script>
     <script src="/kdha/assets/js/site-menu.js"></script>
+
+    <script src="/kdha/assets/js/en-site.js"></script>
   </body>
 </html>

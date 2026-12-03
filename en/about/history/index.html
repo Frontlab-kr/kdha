@@ -1,699 +1,524 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/kdha/assets/css/swiper.css" />
     <link rel="stylesheet" href="/kdha/assets/css/style.css" />
 
-    <title>대한치과위생사협회</title>
+    <title>The History of KDHA | Korean Dental Hygienists Association</title>
   </head>
-  <body class="">
-    <a class="skip-link" href="#main-content">본문 바로가기</a>
-    <div class="english-site">
-      <header class="english-header">
-        <div class="english-header__inner layout-container">
-          <a class="english-logo" href="/kdha/en/">
-            <strong>KDHA</strong>
-            <span>Korean Dental Hygienists Association</span>
-          </a>
-          <nav class="english-nav" aria-label="Primary navigation">
-            <div class="english-nav__item">
-              <a class="is-active" href="/kdha/en/about/message/">About KDHA</a>
-              <div class="english-nav__submenu">
-                <a href="/kdha/en/about/message/">President's Message</a>
-                <a href="/kdha/en/about/introduction/">Introduction to KDHA</a>
-                <a href="/kdha/en/about/history/">The History of KDHA</a>
-                <a href="/kdha/en/about/organization/">Organizational Structure</a>
-                <a href="/kdha/en/about/ci/">CI</a>
-                <a href="/kdha/en/about/contact/">Contact</a>
-              </div>
-            </div>
-            <div class="english-nav__item"><a class="" href="/kdha/en/project/">Project</a></div>
-            <div class="english-nav__item">
-              <a class="" href="/kdha/en/job/licensure/">Job Information</a>
-              <div class="english-nav__submenu">
-                <a href="/kdha/en/job/licensure/">Licensure</a>
-                <a href="/kdha/en/job/scope-of-work/">Scope of Work</a>
-                <a href="/kdha/en/job/code-of-ethics/">Code of Ethics</a>
-              </div>
-            </div>
-            <div class="english-nav__item">
-              <a class="" href="/kdha/en/education/system/">Education</a>
-              <div class="english-nav__submenu">
-                <a href="/kdha/en/education/system/">Education System</a>
-                <a href="/kdha/en/education/schools/">Schools of Dental Hygiene</a>
-                <a href="/kdha/en/education/institute/">Institute</a>
-              </div>
-            </div>
-            <div class="english-nav__item"><a class="" href="/kdha/en/news/">News</a></div>
+  <body class="en-body">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="en-site">
+      <!-- 영문 공통 헤더(피그마 EN / GNB / PC · MO, 하위 메뉴 EN / PC / Subnavigation · EN / MO / Navigation) -->
+      <header class="en-header">
+        <div class="en-header__inner">
+          <nav class="en-utility" aria-label="Utility menu">
+            <a href="/kdha/main/" target="_blank" rel="noopener noreferrer">
+              KOREAN
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+              <span class="sr-only">(new window)</span>
+            </a>
+            <a href="https://www.facebook.com/koreadha" target="_blank" rel="noopener noreferrer">
+              Facebook
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+              <span class="sr-only">(new window)</span>
+            </a>
+            <a
+              href="https://www.youtube.com/channel/UCP-l6HQ3t955ms7iNr2186w"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              YouTube
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+              <span class="sr-only">(new window)</span>
+            </a>
           </nav>
-          <a class="english-header__korean" href="/kdha/main/">KOREAN</a>
+          <div class="en-header__bar">
+            <a class="en-logo" href="/kdha/en/">
+              <img class="en-logo__symbol" src="/kdha/assets/brand/en-symbol.svg" width="40" height="40" alt="" />
+              <span class="en-logo__wordmark">
+                KOREAN DENTAL
+                <br class="en-mo-only" />
+                HYGIENISTS ASSOCIATION
+              </span>
+            </a>
+            <nav class="en-gnb" aria-label="Main menu">
+              <a href="/kdha/en/about/message/" data-en-menu-trigger>About KDHA</a>
+              <a href="/kdha/en/project/">Project</a>
+              <a href="/kdha/en/job/licensure/" data-en-menu-trigger>Job Information</a>
+              <a href="/kdha/en/education/system/" data-en-menu-trigger>Education</a>
+              <a href="/kdha/en/news/">News</a>
+            </nav>
+            <button
+              class="en-header__toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="en-menu"
+              data-en-menu-toggle
+            >
+              <span class="material-symbols-rounded" aria-hidden="true">dehaze</span>
+              <span class="sr-only">Open menu</span>
+            </button>
+          </div>
+        </div>
+        <div class="en-menu" id="en-menu" data-en-menu hidden>
+          <div class="en-menu__panel" role="dialog" aria-modal="false" aria-labelledby="en-menu-title">
+            <div class="en-menu__head">
+              <p class="en-menu__title" id="en-menu-title">Menu</p>
+              <button class="en-menu__close" type="button" data-en-menu-close>Close</button>
+            </div>
+            <ul class="en-menu__list">
+              <li class="en-menu__single"><a href="/kdha/en/">Home</a></li>
+              <li class="en-menu__group">
+                <p class="en-menu__group-title">About KDHA</p>
+                <ul>
+                  <li><a href="/kdha/en/about/message/">President's Message</a></li>
+                  <li><a href="/kdha/en/about/introduction/">Introduction to KDHA</a></li>
+                  <li><a href="/kdha/en/about/history/">The History of KDHA</a></li>
+                  <li><a href="/kdha/en/about/organization/">Organizational Structure</a></li>
+                  <li><a href="/kdha/en/about/ci/">CI</a></li>
+                  <li><a href="/kdha/en/about/contact/">Contact</a></li>
+                </ul>
+              </li>
+              <li class="en-menu__single"><a href="/kdha/en/project/">Project</a></li>
+              <li class="en-menu__group">
+                <p class="en-menu__group-title">Job Information</p>
+                <ul>
+                  <li><a href="/kdha/en/job/licensure/">Licensure</a></li>
+                  <li><a href="/kdha/en/job/scope-of-work/">Scope of work</a></li>
+                  <li><a href="/kdha/en/job/code-of-ethics/">Code of Ethics</a></li>
+                </ul>
+              </li>
+              <li class="en-menu__group">
+                <p class="en-menu__group-title">Education</p>
+                <ul>
+                  <li><a href="/kdha/en/education/system/">Education system</a></li>
+                  <li><a href="/kdha/en/education/schools/">School with department of dental hygiene</a></li>
+                  <li><a href="/kdha/en/education/institute/">Institute</a></li>
+                </ul>
+              </li>
+              <li class="en-menu__single"><a href="/kdha/en/news/">News</a></li>
+              <li class="en-menu__single">
+                <a href="/kdha/main/" target="_blank" rel="noopener noreferrer">
+                  Korean Site
+                  <span class="sr-only">(new window)</span>
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </header>
-      <main id="main-content">
-        <section class="english-page-hero">
-          <div class="layout-container">
-            <p>KOREAN DENTAL HYGIENISTS ASSOCIATION</p>
-            <h1>The History of KDHA</h1>
+
+      <!-- EN-US-HIS-01-01 The History of KDHA(피그마 2000~ 4783:13417 · 1977~1999 4783:13669 · MO 4791:16431 · 4791:16668) -->
+      <main id="main-content" class="en-main">
+        <header class="en-hero">
+          <ol class="en-breadcrumb" aria-label="Breadcrumb">
+            <li>
+              <a href="/kdha/en/">
+                <span class="material-symbols-rounded" aria-hidden="true">home</span>
+                <span class="en-breadcrumb__home-text sr-only">Home</span>
+              </a>
+            </li>
+            <li>About KDHA</li>
+            <li aria-current="page">The History of KDHA</li>
+          </ol>
+          <h1>The History of KDHA</h1>
+        </header>
+        <div class="en-history" data-en-history>
+          <!-- 연도 구간 탭(키보드 좌우 화살표·Home·End 지원, en-history.js) -->
+          <div class="en-history__tabs" role="tablist" aria-label="History period">
+            <button
+              type="button"
+              class="en-history__tab"
+              id="en-history-tab-2000"
+              role="tab"
+              aria-selected="true"
+              aria-controls="en-history-panel-2000"
+            >
+              2000~
+              <span class="sr-only">present</span>
+            </button>
+            <button
+              type="button"
+              class="en-history__tab"
+              id="en-history-tab-1977"
+              role="tab"
+              aria-selected="false"
+              aria-controls="en-history-panel-1977"
+              tabindex="-1"
+            >
+              1977~1999
+            </button>
           </div>
-        </section>
-        <div class="english-page layout-container">
-          <nav class="english-breadcrumb">
-            <a href="/kdha/en/">HOME</a>
-            <span>/</span>
-            <a href="/kdha/en/about/message/">About KDHA</a>
-            <span>/</span>
-            <strong>The History of KDHA</strong>
-          </nav>
-          <nav class="english-local-nav">
-            <a class="" href="/kdha/en/about/message/">President's Message</a>
-            <a class="" href="/kdha/en/about/introduction/">Introduction to KDHA</a>
-            <a class="is-active" href="/kdha/en/about/history/">The History of KDHA</a>
-            <a class="" href="/kdha/en/about/organization/">Organizational Structure</a>
-            <a class="" href="/kdha/en/about/ci/">CI</a>
-            <a class="" href="/kdha/en/about/contact/">Contact</a>
-          </nav>
-          <article class="english-content english-content--legacy">
-            <div class="row mb30">
-              <div class="col-10">
-                <div class="tab-container">
-                  <input type="radio" name="tabs" id="tab01" checked />
-                  <label for="tab01">2000~</label>
-                  <input type="radio" name="tabs" id="tab02" />
-                  <label for="tab02">1977~1999</label>
-
-                  <div id="content01" class="tab-content">
-                    <table class="table">
-                      <colgroup>
-                        <col style="width: 10%" />
-                        <col style="width: auto" />
-                      </colgroup>
-                      <thead>
-                        <tr>
-                          <th>Year</th>
-                          <th>History</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td class="td01" rowspan="4">2022</td>
-                          <td class="td02">
-                            <span>
-                              Helded temporary general meeting of delegates in 2022 (19th president Hwang Yoon-sook
-                              elected)
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2022, and House
-                              of Delegates Business Meeting(Dublin, Ireland)
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Opened public hearing to introduce specialized dental hygienist system</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Signed an MOU with Seoul Metropolitan Office of Education, Action for Prevention of Dental
-                              Diseases, and Lotte Confectionery for the education to prevent children’s cavities
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="3">2021</td>
-                          <td class="td02">
-                            <span>Opened of instructor course in dental hygiene ethics education</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Cooperated with the Korea Disease Control and Prevention Agency with the poster, ‘How to
-                              take care of oral health wearing a mask.’
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Researched the development(proposal) model linked to oral health care service in community
-                              care projects and role and function of dental hygienist
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="3">2020</td>
-                          <td class="td02">
-                            <span>Published a textbook "Ethics in Dental Hygiene"</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Donated to the vulnerable social groups in COVID-19</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Created the character 'Teerong'</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">2019</td>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2019, and House
-                              of Delegates Business Meeting(Sydney, Australia)
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="2">2017</td>
-                          <td class="td02">
-                            <span>
-                              The 39th academic conference to commemorate the 40th anniversary of foundation - invited
-                              the president of the International Federation of Dental Hygienists(IFDH)
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Visited the Japan Dental Hygienists' Association and consulted on the formation of the
-                              Asia-Pacific Dental Hygienists Association
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">2016</td>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2016, and House
-                              of Delegates Business Meeting(Basel, Switzerland)
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="2">2015</td>
-                          <td class="td02">
-                            <span>First dental consultation in the Gaeseong Industrial Region of North Korea</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Held the 37th academic conference celebrating the 50 years of Korean dental hygienists
-                              education
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">2014</td>
-                          <td class="td02">
-                            <span>
-                              Opened the Dental Hygienists Center(located in Jegae-dong, Dongdaemun-gu, Seoul)
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="2">2013</td>
-                          <td class="td02">
-                            <span>Participated in the 100th anniversary of dental hygiene in the U.S.</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2013, and House
-                              of Delegates Business Meeting(Cape Town, South Africa)
-                            </span>
-                          </td>
-                        </tr>
-                        <tr></tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">2011</td>
-                          <td class="td02">
-                            <span>Opened the job center for the professional dental workforce</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="3">2010</td>
-                          <td class="td02">
-                            <span>
-                              Selected as a performing agency in 2010 national health promotion project by the Ministry
-                              of Health and Welfare
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2010, and House
-                              of Delegates Business Meeting(Edinburgh, Scotland)
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Opened a cyber training center</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">2008</td>
-                          <td class="td02">
-                            <span>Opened the 1st dental hygiene course to improve the oral health of the elderly</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="3">2007</td>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2007, and House
-                              of Delegates Business Meeting (Toronto, Canada)
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Celebrated the association's 30th anniversary and compiled its 30-year history</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Lectured at the 56th Japanese Society for Dental Health</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="3">2006</td>
-                          <td class="td02">
-                            <span>Launched South-North Korea Oral Health Medical Association and group activities</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Developed dental hygienist symbol and applied a trademark</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Participated in the 55th anniversary of the establishment of the Japan Society for dental
-                              hygiene and its commemoration event
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">2005</td>
-                          <td class="td02">
-                            <span>Founded the Oral health and education committee</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="5">2004</td>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2004, and House
-                              of Delegates Business Meeting (Madrid, Spain)
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Founded Korean Male Dental Hygienists' Society</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Revised dental hygienists code of ethics</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Special lecture for the academic conference on the 50th anniversary of the Tashkent State
-                              Dental Institute, Uzbekistan, and met with the president of the Medical school - discussed
-                              the establishment of a dental hygienist education institution
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Launched Ethics Committee</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="2">2003</td>
-                          <td class="td02">
-                            <span>Application for trademark registration of dental hygienists character</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Opened a course for scaling-specialized dental hygienists</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="3">2002</td>
-                          <td class="td02">
-                            <span>Established the 4-year-course dental hygiene department</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Participated in the 23rd Asia Pacific Dental Congress symposium on dental hygienist
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Opened dental manager course for specialized dental hygienists</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="3">2001</td>
-                          <td class="td02">
-                            <span>Marked Dental hygienists’ Day</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2001, and House
-                              of Delegates Business Meeting (Sydney, Australia)
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Selected the dental hygienist character and promoted the dental hygienist character goods
-                              project
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="2">2000</td>
-                          <td class="td02">
-                            <span>
-                              Published Job Description of Dental Hygienist (Korea Health Personnel Licensing
-                              Examination Institute)
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Opened a course for scaling-specialized dental hygienists</span>
-                          </td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-
-                  <div id="content02" class="tab-content">
-                    <table class="table">
-                      <colgroup>
-                        <col style="width: 10%" />
-                        <col style="width: auto" />
-                      </colgroup>
-                      <thead>
-                        <tr>
-                          <th>Year</th>
-                          <th>History</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td class="td01" rowspan="2">1999</td>
-                          <td class="td02">
-                            <span>Opened an orthodontic course for specialized dental hygienists</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Opened a dental implant course for specialized dental hygienists</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="3">1998</td>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 1998, and House
-                              of Delegates Business Meeting (Florence, Italy)
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Launched Korean Dental Hygienists Education Association</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Opened web site of KDHA</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="2">1997</td>
-                          <td class="td02">
-                            <span>The 20th anniversary of the association</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Visited the 3rd International Dental Conference and Japanese educational institutions
-                              including health centers
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="3">1995</td>
-                          <td class="td02">
-                            <span>
-                              Published the Association’s official newspaper "Chi-wi-hyeob-bo" and registered in the
-                              Bureau of Public Information
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Founded the Health and Dental Society, Industrial Dental Hygienists Society, and the
-                              Hospital Dental Hygienist Society as affiliated organizations of the KDHA
-                            </span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 1995, and House
-                              of Delegates Business Meeting (Tokyo, Japan)
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="2">1994</td>
-                          <td class="td02">
-                            <span>Extended the Department of Dental Hygiene to be a 3-year course</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>Established the Korean Academy of Dental Hygiene under the Association</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">1992</td>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 1992, and House
-                              of Delegates Business Meeting (Hague, Netherlands)
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">1991</td>
-                          <td class="td02">
-                            <span>
-                              Participated the 3rd International Conference of Preventive Dentistry as
-                              delegation(Fukuoka, Japan)
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="2">1989</td>
-                          <td class="td02">
-                            <span>Published the quarterly dental hygienist newsletter</span>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td class="td02">
-                            <span>
-                              Sent the delegation to the IFDH, International Symposium on Dental Hygiene 1989, and House
-                              of Delegates Business Meeting (Ottawa, Canada)
-                              <br />
-                              - Korea was recognized as an official member of the IFDH
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">1982</td>
-                          <td class="td02">
-                            <span>
-                              The establishment of the Korean Dental Hygienists Association was approved(No. 833, by the
-                              Minister of Health and Social Affairs)
-                            </span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">1981</td>
-                          <td class="td02">
-                            <span>Announced the enactment of dental hygienist written oath and code of ethics</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">1978</td>
-                          <td class="td02">
-                            <span>Held the 1st academic conference</span>
-                          </td>
-                        </tr>
-
-                        <tr>
-                          <td class="td01" rowspan="">1977</td>
-                          <td class="td02">
-                            <span>
-                              General meeting of founders of Korean Dental Hygienists Association(elected first
-                              president Kim Sook-Hyang)
-                            </span>
-                          </td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
+          <div
+            class="en-history__panel"
+            id="en-history-panel-2000"
+            role="tabpanel"
+            aria-labelledby="en-history-tab-2000"
+            tabindex="0"
+          >
+            <h2 class="sr-only">2000 to present</h2>
+            <ol class="en-history__list">
+              <li class="en-history__year">
+                <h3>2022</h3>
+                <ul>
+                  <li>
+                    Helded temporary general meeting of delegates in 2022 (19th president Hwang Yoon-sook elected)
+                  </li>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2022, and House of
+                    Delegates Business Meeting(Dublin, Ireland)
+                  </li>
+                  <li>Opened public hearing to introduce specialized dental hygienist system</li>
+                  <li>
+                    Signed an MOU with Seoul Metropolitan Office of Education, Action for Prevention of Dental Diseases,
+                    and Lotte Confectionery for the education to prevent children’s cavities
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2021</h3>
+                <ul>
+                  <li>Opened of instructor course in dental hygiene ethics education</li>
+                  <li>
+                    Cooperated with the Korea Disease Control and Prevention Agency with the poster, ‘How to take care
+                    of oral health wearing a mask.’
+                  </li>
+                  <li>
+                    Researched the development(proposal) model linked to oral health care service in community care
+                    projects and role and function of dental hygienist
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2020</h3>
+                <ul>
+                  <li>Published a textbook "Ethics in Dental Hygiene"</li>
+                  <li>Donated to the vulnerable social groups in COVID-19</li>
+                  <li>Created the character 'Teerong'</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2019</h3>
+                <ul>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2019, and House of
+                    Delegates Business Meeting(Sydney, Australia)
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2017</h3>
+                <ul>
+                  <li>
+                    The 39th academic conference to commemorate the 40th anniversary of foundation - invited the
+                    president of the International Federation of Dental Hygienists(IFDH)
+                  </li>
+                  <li>
+                    Visited the Japan Dental Hygienists' Association and consulted on the formation of the Asia-Pacific
+                    Dental Hygienists Association
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2016</h3>
+                <ul>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2016, and House of
+                    Delegates Business Meeting(Basel, Switzerland)
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2015</h3>
+                <ul>
+                  <li>First dental consultation in the Gaeseong Industrial Region of North Korea</li>
+                  <li>
+                    Held the 37th academic conference celebrating the 50 years of Korean dental hygienists education
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2014</h3>
+                <ul>
+                  <li>Opened the Dental Hygienists Center(located in Jegae-dong, Dongdaemun-gu, Seoul)</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2013</h3>
+                <ul>
+                  <li>Participated in the 100th anniversary of dental hygiene in the U.S.</li>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2013, and House of
+                    Delegates Business Meeting(Cape Town, South Africa)
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2011</h3>
+                <ul>
+                  <li>Opened the job center for the professional dental workforce</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2010</h3>
+                <ul>
+                  <li>
+                    Selected as a performing agency in 2010 national health promotion project by the Ministry of Health
+                    and Welfare
+                  </li>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2010, and House of
+                    Delegates Business Meeting(Edinburgh, Scotland)
+                  </li>
+                  <li>Opened a cyber training center</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2008</h3>
+                <ul>
+                  <li>Opened the 1st dental hygiene course to improve the oral health of the elderly</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2007</h3>
+                <ul>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2007, and House of
+                    Delegates Business Meeting (Toronto, Canada)
+                  </li>
+                  <li>Celebrated the association's 30th anniversary and compiled its 30-year history</li>
+                  <li>Lectured at the 56th Japanese Society for Dental Health</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2006</h3>
+                <ul>
+                  <li>Launched South-North Korea Oral Health Medical Association and group activities</li>
+                  <li>Developed dental hygienist symbol and applied a trademark</li>
+                  <li>
+                    Participated in the 55th anniversary of the establishment of the Japan Society for dental hygiene
+                    and its commemoration event
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2005</h3>
+                <ul>
+                  <li>Founded the Oral health and education committee</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2004</h3>
+                <ul>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2004, and House of
+                    Delegates Business Meeting (Madrid, Spain)
+                  </li>
+                  <li>Founded Korean Male Dental Hygienists' Society</li>
+                  <li>Revised dental hygienists code of ethics</li>
+                  <li>
+                    Special lecture for the academic conference on the 50th anniversary of the Tashkent State Dental
+                    Institute, Uzbekistan, and met with the president of the Medical school - discussed the
+                    establishment of a dental hygienist education institution
+                  </li>
+                  <li>Launched Ethics Committee</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2003</h3>
+                <ul>
+                  <li>Application for trademark registration of dental hygienists character</li>
+                  <li>Opened a course for scaling-specialized dental hygienists</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2002</h3>
+                <ul>
+                  <li>Established the 4-year-course dental hygiene department</li>
+                  <li>Participated in the 23rd Asia Pacific Dental Congress symposium on dental hygienist</li>
+                  <li>Opened dental manager course for specialized dental hygienists</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2001</h3>
+                <ul>
+                  <li>Marked Dental hygienists’ Day</li>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 2001, and House of
+                    Delegates Business Meeting (Sydney, Australia)
+                  </li>
+                  <li>
+                    Selected the dental hygienist character and promoted the dental hygienist character goods project
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>2000</h3>
+                <ul>
+                  <li>
+                    Published Job Description of Dental Hygienist (Korea Health Personnel Licensing Examination
+                    Institute)
+                  </li>
+                  <li>Opened a course for scaling-specialized dental hygienists</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+          <div
+            class="en-history__panel"
+            id="en-history-panel-1977"
+            role="tabpanel"
+            aria-labelledby="en-history-tab-1977"
+            tabindex="0"
+            hidden
+          >
+            <h2 class="sr-only">1977 to 1999</h2>
+            <ol class="en-history__list">
+              <li class="en-history__year">
+                <h3>1999</h3>
+                <ul>
+                  <li>Opened an orthodontic course for specialized dental hygienists</li>
+                  <li>Opened a dental implant course for specialized dental hygienists</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1998</h3>
+                <ul>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 1998, and House of
+                    Delegates Business Meeting (Florence, Italy)
+                  </li>
+                  <li>Launched Korean Dental Hygienists Education Association</li>
+                  <li>Opened web site of KDHA</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1997</h3>
+                <ul>
+                  <li>The 20th anniversary of the association</li>
+                  <li>
+                    Visited the 3rd International Dental Conference and Japanese educational institutions including
+                    health centers
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1995</h3>
+                <ul>
+                  <li>
+                    Published the Association’s official newspaper "Chi-wi-hyeob-bo" and registered in the Bureau of
+                    Public Information
+                  </li>
+                  <li>
+                    Founded the Health and Dental Society, Industrial Dental Hygienists Society, and the Hospital Dental
+                    Hygienist Society as affiliated organizations of the KDHA
+                  </li>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 1995, and House of
+                    Delegates Business Meeting (Tokyo, Japan)
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1994</h3>
+                <ul>
+                  <li>Extended the Department of Dental Hygiene to be a 3-year course</li>
+                  <li>Established the Korean Academy of Dental Hygiene under the Association</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1992</h3>
+                <ul>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 1992, and House of
+                    Delegates Business Meeting (Hague, Netherlands)
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1991</h3>
+                <ul>
+                  <li>
+                    Participated the 3rd International Conference of Preventive Dentistry as delegation(Fukuoka, Japan)
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1989</h3>
+                <ul>
+                  <li>Published the quarterly dental hygienist newsletter</li>
+                  <li>
+                    Sent the delegation to the IFDH, International Symposium on Dental Hygiene 1989, and House of
+                    Delegates Business Meeting (Ottawa, Canada)
+                  </li>
+                  <li>- Korea was recognized as an official member of the IFDH</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1982</h3>
+                <ul>
+                  <li>
+                    The establishment of the Korean Dental Hygienists Association was approved(No. 833, by the Minister
+                    of Health and Social Affairs)
+                  </li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1981</h3>
+                <ul>
+                  <li>Announced the enactment of dental hygienist written oath and code of ethics</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1978</h3>
+                <ul>
+                  <li>Held the 1st academic conference</li>
+                </ul>
+              </li>
+              <li class="en-history__year">
+                <h3>1977</h3>
+                <ul>
+                  <li>
+                    General meeting of founders of Korean Dental Hygienists Association(elected first president Kim
+                    Sook-Hyang)
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </div>
         </div>
       </main>
-      <footer class="site-footer">
-        <div class="site-footer__inner layout-container">
-          <a class="site-logo site-logo--footer" href="/kdha/main/" aria-label="대한치과위생사협회 홈">
-            <img
-              class="site-logo__image"
-              width="290"
-              height="55"
-              alt="대한치과위생사협회"
-              src="/kdha/assets/brand/logo-footer.svg"
-            />
-          </a>
-          <address class="site-footer__address">
-            <span class="site-footer__info-row">
-              <span>
-                105-82-07361
-                <span class="site-footer__break">(통신판매번호 : 제2010-서울동대문-0959호)</span>
-              </span>
-              <span>대표자 : 박정란</span>
+      <!-- 영문 공통 푸터(피그마 EN / Footer / PC · MO) -->
+      <footer class="en-footer">
+        <div class="en-footer__inner">
+          <p class="en-logo en-logo--footer">
+            <img class="en-logo__symbol" src="/kdha/assets/brand/en-symbol.svg" width="40" height="40" alt="" />
+            <span class="en-logo__wordmark">
+              KOREAN DENTAL
+              <br class="en-mo-only" />
+              HYGIENISTS ASSOCIATION
             </span>
-            <span class="site-footer__info-row">서울특별시 동대문구 고산자로 566(제기동, 치과위생사회관)</span>
-          </address>
-          <p class="site-footer__contact">
-            <span>TEL. 02-2236-0914</span>
-            <span>FAX. 02-2236-0915</span>
           </p>
-          <div class="site-footer__nav-row">
-            <nav class="site-footer__legal-links" aria-label="푸터 메뉴">
-              <a href="/kdha/related-sites/">관련사이트</a>
-              <a href="/kdha/community/faq/#faq-remote-support">원격지원</a>
-              <a href="/kdha/privacy/">개인정보처리방침</a>
-            </nav>
-            <div class="site-footer__site-selects">
-              <select aria-label="시도회 홈페이지 (선택 시 새 창)" data-custom-select data-related-site>
-                <option value="">시도회 홈페이지</option>
-                <option value="https://seoul.kdha.or.kr/">서울특별시회</option>
-                <option value="https://gg.kdha.or.kr/">경기도회</option>
-                <option value="http://incheon.kdha.or.kr/">인천광역시회</option>
-                <option value="https://gangwon.kdha.or.kr/">강원특별자치도회</option>
-                <option value="https://ds.kdha.or.kr/">대전·세종회</option>
-                <option value="https://chungbuk.kdha.or.kr/">충청북도회</option>
-                <option value="https://cn.kdha.or.kr/">충청남도회</option>
-                <option value="https://busan.kdha.or.kr/">부산광역시회</option>
-                <option value="https://dg.kdha.or.kr/">대구·경북회</option>
-                <option value="https://gyeongnam.kdha.or.kr/">경상남도회</option>
-                <option value="https://ulsan.kdha.or.kr/">울산광역시회</option>
-                <option value="https://jeonbuk.kdha.or.kr/">전북특별자치도회</option>
-                <option value="https://gj.kdha.or.kr/">광주·전남회</option>
-                <option value="https://jeju.kdha.or.kr/">제주특별자치도회</option>
-              </select>
-            </div>
-          </div>
-          <div class="site-footer__bottom">
-            <p class="site-footer__copyright">Copyright ⓒ 2026 KDHA. All rights Reserved</p>
-            <div class="social-links">
-              <a
-                class="social-links__item"
-                href="https://www.youtube.com/channel/UCP-l6HQ3t955ms7iNr2186w"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="대한치과위생사협회 공식 유튜브(새 창)"
-              >
-                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-youtube.png" />
-              </a>
-              <a
-                class="social-links__item"
-                href="https://ko-kr.facebook.com/koreadha/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="대한치과위생사협회 페이스북(새 창)"
-              >
-                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-facebook.png" />
-              </a>
-              <a
-                class="social-links__item"
-                href="https://www.instagram.com/krdha77/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="대한치과위생사협회 인스타그램(새 창)"
-              >
-                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-instagram.png" />
-              </a>
-            </div>
+          <div class="en-footer__body">
+            <p class="en-footer__name">
+              KOREAN DENTAL
+              <br />
+              HYGIENISTS ASSOCIATION
+            </p>
+            <address class="en-footer__info">
+              <p>Korean Dental Hygienists Building 566 3rd floor, Gosanjaro, Dongdaemun-Gu, Seoul, Korea</p>
+              <p class="en-footer__contact">
+                <span>Phone : 02-2236-0914</span>
+                <span class="en-footer__slash" aria-hidden="true">/</span>
+                <span>
+                  E-mail :
+                  <a href="mailto:kdha@kdha.or.kr">kdha@kdha.or.kr</a>
+                </span>
+              </p>
+              <p class="en-footer__copy">Copyright (C) 2015 KDHA. All rights Reserved.</p>
+            </address>
           </div>
         </div>
       </footer>
@@ -704,5 +529,8 @@
     <script src="/kdha/assets/js/vendor/datepicker-ko.js"></script>
     <script src="/kdha/assets/js/common.js"></script>
     <script src="/kdha/assets/js/site-menu.js"></script>
+
+    <script src="/kdha/assets/js/en-site.js"></script>
+    <script src="/kdha/assets/js/en-history.js"></script>
   </body>
 </html>

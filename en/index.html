@@ -1,198 +1,354 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/kdha/assets/css/swiper.css" />
     <link rel="stylesheet" href="/kdha/assets/css/style.css" />
 
-    <title>대한치과위생사협회</title>
+    <title>Korean Dental Hygienists Association</title>
   </head>
-  <body class="">
-    <a class="skip-link" href="#main-content">본문 바로가기</a>
-    <div class="english-site english-home">
-      <header class="english-header">
-        <div class="english-header__inner layout-container">
-          <a class="english-logo" href="/kdha/en/">
-            <strong>KDHA</strong>
-            <span>Korean Dental Hygienists Association</span>
-          </a>
-          <nav class="english-nav" aria-label="Primary navigation">
-            <div class="english-nav__item">
-              <a class="" href="/kdha/en/about/message/">About KDHA</a>
-              <div class="english-nav__submenu">
-                <a href="/kdha/en/about/message/">President's Message</a>
-                <a href="/kdha/en/about/introduction/">Introduction to KDHA</a>
-                <a href="/kdha/en/about/history/">The History of KDHA</a>
-                <a href="/kdha/en/about/organization/">Organizational Structure</a>
-                <a href="/kdha/en/about/ci/">CI</a>
-                <a href="/kdha/en/about/contact/">Contact</a>
-              </div>
-            </div>
-            <div class="english-nav__item"><a class="" href="/kdha/en/project/">Project</a></div>
-            <div class="english-nav__item">
-              <a class="" href="/kdha/en/job/licensure/">Job Information</a>
-              <div class="english-nav__submenu">
-                <a href="/kdha/en/job/licensure/">Licensure</a>
-                <a href="/kdha/en/job/scope-of-work/">Scope of Work</a>
-                <a href="/kdha/en/job/code-of-ethics/">Code of Ethics</a>
-              </div>
-            </div>
-            <div class="english-nav__item">
-              <a class="" href="/kdha/en/education/system/">Education</a>
-              <div class="english-nav__submenu">
-                <a href="/kdha/en/education/system/">Education System</a>
-                <a href="/kdha/en/education/schools/">Schools of Dental Hygiene</a>
-                <a href="/kdha/en/education/institute/">Institute</a>
-              </div>
-            </div>
-            <div class="english-nav__item"><a class="" href="/kdha/en/news/">News</a></div>
+  <body class="en-body">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="en-site">
+      <!-- 영문 공통 헤더(피그마 EN / GNB / PC · MO, 하위 메뉴 EN / PC / Subnavigation · EN / MO / Navigation) -->
+      <header class="en-header">
+        <div class="en-header__inner">
+          <nav class="en-utility" aria-label="Utility menu">
+            <a href="/kdha/main/" target="_blank" rel="noopener noreferrer">
+              KOREAN
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+              <span class="sr-only">(new window)</span>
+            </a>
+            <a href="https://www.facebook.com/koreadha" target="_blank" rel="noopener noreferrer">
+              Facebook
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+              <span class="sr-only">(new window)</span>
+            </a>
+            <a
+              href="https://www.youtube.com/channel/UCP-l6HQ3t955ms7iNr2186w"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              YouTube
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+              <span class="sr-only">(new window)</span>
+            </a>
           </nav>
-          <a class="english-header__korean" href="/kdha/main/">KOREAN</a>
+          <div class="en-header__bar">
+            <a class="en-logo" href="/kdha/en/">
+              <img class="en-logo__symbol" src="/kdha/assets/brand/en-symbol.svg" width="40" height="40" alt="" />
+              <span class="en-logo__wordmark">
+                KOREAN DENTAL
+                <br class="en-mo-only" />
+                HYGIENISTS ASSOCIATION
+              </span>
+            </a>
+            <nav class="en-gnb" aria-label="Main menu">
+              <a href="/kdha/en/about/message/" data-en-menu-trigger>About KDHA</a>
+              <a href="/kdha/en/project/">Project</a>
+              <a href="/kdha/en/job/licensure/" data-en-menu-trigger>Job Information</a>
+              <a href="/kdha/en/education/system/" data-en-menu-trigger>Education</a>
+              <a href="/kdha/en/news/">News</a>
+            </nav>
+            <button
+              class="en-header__toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="en-menu"
+              data-en-menu-toggle
+            >
+              <span class="material-symbols-rounded" aria-hidden="true">dehaze</span>
+              <span class="sr-only">Open menu</span>
+            </button>
+          </div>
+        </div>
+        <div class="en-menu" id="en-menu" data-en-menu hidden>
+          <div class="en-menu__panel" role="dialog" aria-modal="false" aria-labelledby="en-menu-title">
+            <div class="en-menu__head">
+              <p class="en-menu__title" id="en-menu-title">Menu</p>
+              <button class="en-menu__close" type="button" data-en-menu-close>Close</button>
+            </div>
+            <ul class="en-menu__list">
+              <li class="en-menu__single"><a href="/kdha/en/">Home</a></li>
+              <li class="en-menu__group">
+                <p class="en-menu__group-title">About KDHA</p>
+                <ul>
+                  <li><a href="/kdha/en/about/message/">President's Message</a></li>
+                  <li><a href="/kdha/en/about/introduction/">Introduction to KDHA</a></li>
+                  <li><a href="/kdha/en/about/history/">The History of KDHA</a></li>
+                  <li><a href="/kdha/en/about/organization/">Organizational Structure</a></li>
+                  <li><a href="/kdha/en/about/ci/">CI</a></li>
+                  <li><a href="/kdha/en/about/contact/">Contact</a></li>
+                </ul>
+              </li>
+              <li class="en-menu__single"><a href="/kdha/en/project/">Project</a></li>
+              <li class="en-menu__group">
+                <p class="en-menu__group-title">Job Information</p>
+                <ul>
+                  <li><a href="/kdha/en/job/licensure/">Licensure</a></li>
+                  <li><a href="/kdha/en/job/scope-of-work/">Scope of work</a></li>
+                  <li><a href="/kdha/en/job/code-of-ethics/">Code of Ethics</a></li>
+                </ul>
+              </li>
+              <li class="en-menu__group">
+                <p class="en-menu__group-title">Education</p>
+                <ul>
+                  <li><a href="/kdha/en/education/system/">Education system</a></li>
+                  <li><a href="/kdha/en/education/schools/">School with department of dental hygiene</a></li>
+                  <li><a href="/kdha/en/education/institute/">Institute</a></li>
+                </ul>
+              </li>
+              <li class="en-menu__single"><a href="/kdha/en/news/">News</a></li>
+              <li class="en-menu__single">
+                <a href="/kdha/main/" target="_blank" rel="noopener noreferrer">
+                  Korean Site
+                  <span class="sr-only">(new window)</span>
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </header>
-      <main id="main-content">
-        <section class="english-home-hero">
-          <div class="layout-container">
-            <p>DENTAL HYGIENIST, THE KEY TO ORAL HEALTH CARE</p>
-            <h1>
-              Healthy Smiles.
-              <br />
-              Professional Care.
-              <br />
-              A Better Future.
+
+      <!-- EN-US-MAI-01-01 Main(피그마 PC 4709:13849 · 갤러리 상태 4709:13677 · MO 디자인 없음) -->
+      <main id="main-content" class="en-main en-main--home">
+        <div class="en-home">
+          <section class="en-home__hero" aria-labelledby="en-home-title">
+            <h1 id="en-home-title" class="en-home__headline">
+              <span>Dental Hygienist,</span>
+              <span class="en-home__headline-accent">the Key to Oral Health Care</span>
             </h1>
-            <span>KDHA advances the dental hygiene profession and promotes oral health for everyone.</span>
-            <a href="/kdha/en/about/introduction/">Discover KDHA →</a>
-          </div>
-        </section>
-        <section class="english-home-links layout-container">
-          <a href="/kdha/en/about/message/">
-            <span>01</span>
-            <h2>President’s Message</h2>
-            <p>Learn about the vision and commitment of KDHA.</p>
-            <b>→</b>
-          </a>
-          <a href="/kdha/en/about/introduction/">
-            <span>02</span>
-            <h2>Introduction to KDHA</h2>
-            <p>Discover our history, organization and global network.</p>
-            <b>→</b>
-          </a>
-          <a href="/kdha/en/job/licensure/">
-            <span>03</span>
-            <h2>Job Information</h2>
-            <p>Explore licensure, professional duties and ethics.</p>
-            <b>→</b>
-          </a>
-          <a href="/kdha/en/education/system/">
-            <span>04</span>
-            <h2>Education</h2>
-            <p>Find dental hygiene education and academic institutes.</p>
-            <b>→</b>
-          </a>
-          <a href="/kdha/en/news/">
-            <span>05</span>
-            <h2>Latest News</h2>
-            <p>Read the latest activities and international news from KDHA.</p>
-            <b>→</b>
-          </a>
-        </section>
-        <section class="english-home-about">
-          <div class="layout-container">
-            <div>
-              <p>ABOUT KDHA</p>
-              <h2>Leading the future of dental hygiene in Korea</h2>
+            <div class="en-home__intro">
+              <p class="en-home__intro-label">
+                KOREAN DENTAL
+                <br />
+                HYGIENISTS ASSOCIATION
+              </p>
+              <p class="en-home__intro-text">Dental hygienist will always be there to take care of your oral health.</p>
             </div>
-            <p>
-              Founded in 1977, the Korean Dental Hygienists Association represents dental hygienists throughout Korea
-              and works with the international community to advance education, research, policy and public oral health.
-            </p>
+          </section>
+
+          <section class="en-home__gallery" aria-labelledby="en-home-gallery-title" data-en-gallery>
+            <div
+              class="en-home__gallery-media"
+              id="en-home-gallery-panel"
+              role="tabpanel"
+              aria-labelledby="en-home-gallery-tab-1"
+              tabindex="0"
+            >
+              <img
+                src="/kdha/assets/en/main/activity-international-exchange.jpg"
+                width="338"
+                height="336"
+                alt="KDHA delegates in Korean traditional dress at the International Symposium on Dental Hygiene"
+                data-en-gallery-image
+              />
+            </div>
+            <div class="en-home__gallery-nav">
+              <div class="en-home__gallery-count">
+                <h2 id="en-home-gallery-title">KDHA IN ACTION</h2>
+                <p>
+                  <span data-en-gallery-current>01</span>
+                  / 04
+                </p>
+              </div>
+              <p class="en-home__gallery-title" data-en-gallery-title>International exchange</p>
+              <div
+                class="en-home__gallery-tabs"
+                role="tablist"
+                aria-label="Choose activity"
+                aria-orientation="vertical"
+              >
+                <button
+                  type="button"
+                  class="en-home__gallery-tab"
+                  id="en-home-gallery-tab-1"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="en-home-gallery-panel"
+                  data-src="/kdha/assets/en/main/activity-international-exchange.jpg"
+                  data-width="338"
+                  data-height="336"
+                  data-alt="KDHA delegates in Korean traditional dress at the International Symposium on Dental Hygiene"
+                >
+                  <span class="en-home__gallery-num">01</span>
+                  <span class="en-home__gallery-label">International exchange</span>
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                </button>
+                <button
+                  type="button"
+                  class="en-home__gallery-tab"
+                  id="en-home-gallery-tab-2"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="en-home-gallery-panel"
+                  tabindex="-1"
+                  data-src="/kdha/assets/en/main/activity-clinical-practice.jpg"
+                  data-width="194"
+                  data-height="336"
+                  data-alt="A dental hygienist wearing loupes providing clinical care to a patient"
+                >
+                  <span class="en-home__gallery-num">02</span>
+                  <span class="en-home__gallery-label">Clinical practice</span>
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                </button>
+                <button
+                  type="button"
+                  class="en-home__gallery-tab"
+                  id="en-home-gallery-tab-3"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="en-home-gallery-panel"
+                  tabindex="-1"
+                  data-src="/kdha/assets/en/main/activity-oral-health-care.jpg"
+                  data-width="340"
+                  data-height="164"
+                  data-alt="Dental hygienists checking a patient's oral health in the dental chair"
+                >
+                  <span class="en-home__gallery-num">03</span>
+                  <span class="en-home__gallery-label">Oral health care</span>
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                </button>
+                <button
+                  type="button"
+                  class="en-home__gallery-tab"
+                  id="en-home-gallery-tab-4"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="en-home-gallery-panel"
+                  tabindex="-1"
+                  data-src="/kdha/assets/en/main/activity-oral-health-education.jpg"
+                  data-width="340"
+                  data-height="162"
+                  data-alt="A dental hygienist teaching oral health to young children in a classroom"
+                >
+                  <span class="en-home__gallery-num">04</span>
+                  <span class="en-home__gallery-label">Oral health education</span>
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <div class="en-home__features">
+            <section class="en-home__feature" aria-labelledby="en-home-feature-message">
+              <div class="en-home__feature-head">
+                <span class="en-home__feature-num">01</span>
+                <img src="/kdha/assets/en/main/icon-president-message.png" width="64" height="64" alt="" />
+              </div>
+              <h2 id="en-home-feature-message">President’s Message</h2>
+              <div class="en-home__feature-action">
+                <a class="en-home__feature-link" href="/kdha/en/about/message/">President’s Message</a>
+              </div>
+            </section>
+            <section class="en-home__feature" aria-labelledby="en-home-feature-job">
+              <div class="en-home__feature-head">
+                <span class="en-home__feature-num">02</span>
+                <img src="/kdha/assets/en/main/icon-job-information.png" width="64" height="64" alt="" />
+              </div>
+              <h2 id="en-home-feature-job">Job Information</h2>
+              <div class="en-home__feature-action">
+                <a class="en-home__feature-link" href="/kdha/en/job/licensure/">Job Information</a>
+              </div>
+            </section>
           </div>
-        </section>
+
+          <section class="en-home__resources" aria-labelledby="en-home-resources-title">
+            <div class="en-home__resources-intro">
+              <h2 id="en-home-resources-title">EXPLORE KDHA</h2>
+              <p>CI / Institute / News</p>
+            </div>
+            <ul class="en-home__resources-list">
+              <li>
+                <a class="en-home__resource" href="/kdha/en/about/ci/">
+                  <span class="en-home__resource-num">03</span>
+                  <img src="/kdha/assets/en/main/icon-ci.png" width="48" height="48" alt="" />
+                  <span class="en-home__resource-title">CI</span>
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                </a>
+              </li>
+              <li>
+                <a class="en-home__resource" href="/kdha/en/education/institute/">
+                  <span class="en-home__resource-num">04</span>
+                  <img src="/kdha/assets/en/main/icon-institute.png" width="48" height="48" alt="" />
+                  <span class="en-home__resource-title">Institute</span>
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                </a>
+              </li>
+              <li>
+                <a class="en-home__resource" href="/kdha/en/news/">
+                  <span class="en-home__resource-num">05</span>
+                  <img src="/kdha/assets/en/main/icon-news.png" width="48" height="48" alt="" />
+                  <span class="en-home__resource-title">News</span>
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+
+          <section class="en-home__social" aria-label="Social channels">
+            <ul>
+              <li>
+                <a href="https://www.facebook.com/koreadha" target="_blank" rel="noopener noreferrer">
+                  <img src="/kdha/assets/en/main/sns-facebook.png" width="32" height="32" alt="" />
+                  <span>Facebook</span>
+                  <span class="sr-only">(new window)</span>
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/krdha77/" target="_blank" rel="noopener noreferrer">
+                  <img src="/kdha/assets/en/main/sns-instagram.png" width="32" height="32" alt="" />
+                  <span>Instagram</span>
+                  <span class="sr-only">(new window)</span>
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.youtube.com/channel/UCP-l6HQ3t955ms7iNr2186w"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="/kdha/assets/en/main/sns-youtube.png" width="32" height="32" alt="" />
+                  <span>YouTube</span>
+                  <span class="sr-only">(new window)</span>
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+        </div>
       </main>
-      <footer class="site-footer">
-        <div class="site-footer__inner layout-container">
-          <a class="site-logo site-logo--footer" href="/kdha/main/" aria-label="대한치과위생사협회 홈">
-            <img
-              class="site-logo__image"
-              width="290"
-              height="55"
-              alt="대한치과위생사협회"
-              src="/kdha/assets/brand/logo-footer.svg"
-            />
-          </a>
-          <address class="site-footer__address">
-            <span class="site-footer__info-row">
-              <span>
-                105-82-07361
-                <span class="site-footer__break">(통신판매번호 : 제2010-서울동대문-0959호)</span>
-              </span>
-              <span>대표자 : 박정란</span>
+      <!-- 영문 공통 푸터(피그마 EN / Footer / PC · MO) -->
+      <footer class="en-footer">
+        <div class="en-footer__inner">
+          <p class="en-logo en-logo--footer">
+            <img class="en-logo__symbol" src="/kdha/assets/brand/en-symbol.svg" width="40" height="40" alt="" />
+            <span class="en-logo__wordmark">
+              KOREAN DENTAL
+              <br class="en-mo-only" />
+              HYGIENISTS ASSOCIATION
             </span>
-            <span class="site-footer__info-row">서울특별시 동대문구 고산자로 566(제기동, 치과위생사회관)</span>
-          </address>
-          <p class="site-footer__contact">
-            <span>TEL. 02-2236-0914</span>
-            <span>FAX. 02-2236-0915</span>
           </p>
-          <div class="site-footer__nav-row">
-            <nav class="site-footer__legal-links" aria-label="푸터 메뉴">
-              <a href="/kdha/related-sites/">관련사이트</a>
-              <a href="/kdha/community/faq/#faq-remote-support">원격지원</a>
-              <a href="/kdha/privacy/">개인정보처리방침</a>
-            </nav>
-            <div class="site-footer__site-selects">
-              <select aria-label="시도회 홈페이지 (선택 시 새 창)" data-custom-select data-related-site>
-                <option value="">시도회 홈페이지</option>
-                <option value="https://seoul.kdha.or.kr/">서울특별시회</option>
-                <option value="https://gg.kdha.or.kr/">경기도회</option>
-                <option value="http://incheon.kdha.or.kr/">인천광역시회</option>
-                <option value="https://gangwon.kdha.or.kr/">강원특별자치도회</option>
-                <option value="https://ds.kdha.or.kr/">대전·세종회</option>
-                <option value="https://chungbuk.kdha.or.kr/">충청북도회</option>
-                <option value="https://cn.kdha.or.kr/">충청남도회</option>
-                <option value="https://busan.kdha.or.kr/">부산광역시회</option>
-                <option value="https://dg.kdha.or.kr/">대구·경북회</option>
-                <option value="https://gyeongnam.kdha.or.kr/">경상남도회</option>
-                <option value="https://ulsan.kdha.or.kr/">울산광역시회</option>
-                <option value="https://jeonbuk.kdha.or.kr/">전북특별자치도회</option>
-                <option value="https://gj.kdha.or.kr/">광주·전남회</option>
-                <option value="https://jeju.kdha.or.kr/">제주특별자치도회</option>
-              </select>
-            </div>
-          </div>
-          <div class="site-footer__bottom">
-            <p class="site-footer__copyright">Copyright ⓒ 2026 KDHA. All rights Reserved</p>
-            <div class="social-links">
-              <a
-                class="social-links__item"
-                href="https://www.youtube.com/channel/UCP-l6HQ3t955ms7iNr2186w"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="대한치과위생사협회 공식 유튜브(새 창)"
-              >
-                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-youtube.png" />
-              </a>
-              <a
-                class="social-links__item"
-                href="https://ko-kr.facebook.com/koreadha/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="대한치과위생사협회 페이스북(새 창)"
-              >
-                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-facebook.png" />
-              </a>
-              <a
-                class="social-links__item"
-                href="https://www.instagram.com/krdha77/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="대한치과위생사협회 인스타그램(새 창)"
-              >
-                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-instagram.png" />
-              </a>
-            </div>
+          <div class="en-footer__body">
+            <p class="en-footer__name">
+              KOREAN DENTAL
+              <br />
+              HYGIENISTS ASSOCIATION
+            </p>
+            <address class="en-footer__info">
+              <p>Korean Dental Hygienists Building 566 3rd floor, Gosanjaro, Dongdaemun-Gu, Seoul, Korea</p>
+              <p class="en-footer__contact">
+                <span>Phone : 02-2236-0914</span>
+                <span class="en-footer__slash" aria-hidden="true">/</span>
+                <span>
+                  E-mail :
+                  <a href="mailto:kdha@kdha.or.kr">kdha@kdha.or.kr</a>
+                </span>
+              </p>
+              <p class="en-footer__copy">Copyright (C) 2015 KDHA. All rights Reserved.</p>
+            </address>
           </div>
         </div>
       </footer>
@@ -203,5 +359,8 @@
     <script src="/kdha/assets/js/vendor/datepicker-ko.js"></script>
     <script src="/kdha/assets/js/common.js"></script>
     <script src="/kdha/assets/js/site-menu.js"></script>
+
+    <script src="/kdha/assets/js/en-site.js"></script>
+    <script src="/kdha/assets/js/en-main.js"></script>
   </body>
 </html>
