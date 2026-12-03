@@ -15902,7 +15902,7 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
   display: none;
 }
 
-.regional-content-stack > .ds-tabs {
+.regional-content-stack > .ds-tabs:not(.ds-tabs--box) {
   gap: 32px;
 }
 
@@ -16219,7 +16219,7 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
     font-size: 16px;
     line-height: 1.5;
   }
-  .regional-content-stack > .ds-tabs {
+  .regional-content-stack > .ds-tabs:not(.ds-tabs--box) {
     gap: 16px;
   }
   .regional-timeline > div {
@@ -16297,10 +16297,10 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
   .regional-sub .about-policy p {
     line-height: 1.5;
   }
-  .regional-sub .about-dental__intro-panel > .ds-tabs {
+  .regional-sub .about-dental__intro-panel > .ds-tabs:not(.ds-tabs--box) {
     gap: 16px;
   }
-  .regional-sub .about-dental__intro-panel > .ds-tabs .ds-tabs__item {
+  .regional-sub .about-dental__intro-panel > .ds-tabs:not(.ds-tabs--box) .ds-tabs__item {
     font-size: 18px;
   }
   .regional-sub .about-dental__intro {
@@ -16434,7 +16434,7 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
     font-size: 36px;
     line-height: 1.25;
   }
-  .regional-content-stack > .ds-tabs .ds-tabs__item {
+  .regional-content-stack > .ds-tabs:not(.ds-tabs--box) .ds-tabs__item {
     font-size: 20px;
   }
   .regional-sub .about-oath {
@@ -17154,7 +17154,6 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
 }
 
 .community-page.regional-board-page:has(.regional-exec-board) {
-  padding-top: 20px;
   padding-bottom: 166px;
 }
 .community-page.regional-board-page:has(.regional-exec-board) .regional-board-tabs .ds-tabs__item:not([aria-current]) {
@@ -30633,7 +30632,7 @@ main:has(> .page-banner) > .main-body > .about-page {
   flex-direction: column;
   gap: 40px;
 }
-.about-dental__intro-panel > .ds-tabs {
+.about-dental__intro-panel > .ds-tabs:not(.ds-tabs--box) {
   gap: 24px;
   margin: 0;
 }
@@ -30789,7 +30788,7 @@ main:has(> .page-banner) > .main-body > .about-page {
     gap: 32px;
     padding-top: 40px;
   }
-  .about-dental__intro-panel > .ds-tabs {
+  .about-dental__intro-panel > .ds-tabs:not(.ds-tabs--box) {
     gap: 20px;
   }
   .about-dental__intro {
@@ -31592,7 +31591,7 @@ main:has(.about-page) > .page-banner {
   .about-dental__intro-panel {
     gap: 40px;
   }
-  .about-dental__intro-panel > .ds-tabs {
+  .about-dental__intro-panel > .ds-tabs:not(.ds-tabs--box) {
     gap: 16px;
     min-height: 0;
   }
