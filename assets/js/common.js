@@ -1,3 +1,43 @@
+/* 시안 확인용 이미지 로테이션: [data-image-rotate="이름"] 안의 [data-image-rotate-src="경로|경로|…"]를
+ * 접속(새로고침)할 때마다 다음 이미지로 바꿉니다. img는 src, picture의 source는 srcset을 바꿉니다.
+ * 주소에 ?image=번호(1부터)를 붙이면 해당 이미지로 고정해 볼 수 있습니다.
+ */
+(function () {
+  var groups = document.querySelectorAll('[data-image-rotate]');
+  if (!groups.length) return;
+
+  var fixed = parseInt(new URLSearchParams(window.location.search).get('image'), 10);
+
+  Array.prototype.forEach.call(groups, function (group) {
+    var targets = Array.prototype.slice.call(group.querySelectorAll('[data-image-rotate-src]'));
+    if (group.hasAttribute('data-image-rotate-src')) targets.unshift(group);
+    if (!targets.length) return;
+
+    var count = targets[0].getAttribute('data-image-rotate-src').split('|').length;
+    var key = 'kdha-image-rotate-' + group.getAttribute('data-image-rotate');
+    var index;
+
+    if (fixed >= 1 && fixed <= count) {
+      index = fixed - 1;
+    } else {
+      try {
+        var last = parseInt(window.localStorage.getItem(key), 10);
+        index = isNaN(last) ? 0 : (last + 1) % count;
+        window.localStorage.setItem(key, String(index));
+      } catch (error) {
+        index = Math.floor(Math.random() * count);
+      }
+    }
+
+    targets.forEach(function (target) {
+      var src = target.getAttribute('data-image-rotate-src').split('|')[index];
+      if (!src) return;
+      target.setAttribute(target.tagName === 'SOURCE' ? 'srcset' : 'src', src);
+    });
+    group.setAttribute('data-image-rotate-index', String(index + 1));
+  });
+})();
+
 $(function () {
   var $menuItems = $('.primary-nav__item');
   var currentPath = window.location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '') || '/';
