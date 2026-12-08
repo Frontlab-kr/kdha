@@ -1,6 +1,17 @@
 $(function () {
   'use strict';
 
+  // 대표 이미지 슬라이드(시안 확인용): 스와이프·이전/다음·점으로 넘겨 봄
+  if (document.querySelector('.edu-main-hero__slider')) {
+    new Swiper('.edu-main-hero__slider', {
+      loop: true,
+      speed: 600,
+      navigation: { prevEl: '.edu-main-hero__nav--prev', nextEl: '.edu-main-hero__nav--next' },
+      pagination: { el: '.edu-main-hero__pagination', clickable: true },
+      a11y: { paginationBulletMessage: '{{index}}번째 이미지로 이동' },
+    });
+  }
+
   $('[data-edu-main-slider]').each(function () {
     var $section = $(this);
     var slider = new Swiper($section.find('.edu-main-slider')[0], {

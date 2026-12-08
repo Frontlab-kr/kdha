@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/kdha/assets/css/swiper.css?v=13a615a7" />
-    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=3986439f" />
+    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=2270a541" />
 
     <title>치위생교육원</title>
   </head>
@@ -195,13 +195,40 @@
               <span>국민의 구강건강을 지키는 힘,</span>
               <span>치과위생사의 전문성에서 시작됩니다.</span>
             </h1>
-            <!-- 시안 확인용: 대표 이미지 6종을 접속할 때마다 순서대로 표시(?image=1~6으로 고정, Figma 외부 공유용 20261203_메인 이미지 교육원 01~06) -->
-            <img
-              src="/kdha/assets/edu-main/hero-rotate-01.jpg?v=f4b2c3a8"
-              alt=""
-              data-image-rotate="edu-hero"
-              data-image-rotate-src="/kdha/assets/edu-main/hero-rotate-01.jpg?v=f4b2c3a8|/kdha/assets/edu-main/hero-rotate-02.jpg?v=f9ad677b|/kdha/assets/edu-main/hero-rotate-03.jpg?v=ef4cfcd9|/kdha/assets/edu-main/hero-rotate-04.jpg?v=98647af0|/kdha/assets/edu-main/hero-rotate-05.jpg?v=5cb38b87|/kdha/assets/edu-main/hero-rotate-06.jpg?v=f8c33ad3"
-            />
+            <!-- 시안 확인용: 대표 이미지 6종 슬라이드(Figma 외부 공유용 20261203_메인 이미지 교육원 01~06) -->
+            <div class="edu-main-hero__media" aria-roledescription="carousel" aria-label="교육원 대표 이미지">
+              <div class="swiper edu-main-hero__slider">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 / 6">
+                    <img src="/kdha/assets/edu-main/hero-rotate-01.jpg?v=f4b2c3a8" alt="" />
+                  </div>
+                  <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 / 6">
+                    <img src="/kdha/assets/edu-main/hero-rotate-02.jpg?v=f9ad677b" alt="" loading="lazy" />
+                  </div>
+                  <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 / 6">
+                    <img src="/kdha/assets/edu-main/hero-rotate-03.jpg?v=ef4cfcd9" alt="" loading="lazy" />
+                  </div>
+                  <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 / 6">
+                    <img src="/kdha/assets/edu-main/hero-rotate-04.jpg?v=98647af0" alt="" loading="lazy" />
+                  </div>
+                  <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 / 6">
+                    <img src="/kdha/assets/edu-main/hero-rotate-05.jpg?v=5cb38b87" alt="" loading="lazy" />
+                  </div>
+                  <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 / 6">
+                    <img src="/kdha/assets/edu-main/hero-rotate-06.jpg?v=f8c33ad3" alt="" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+              <div class="edu-main-hero__controls">
+                <button class="edu-main-hero__nav edu-main-hero__nav--prev" type="button" aria-label="이전 이미지">
+                  <span class="material-symbols-rounded" aria-hidden="true">chevron_left</span>
+                </button>
+                <div class="edu-main-hero__pagination"></div>
+                <button class="edu-main-hero__nav edu-main-hero__nav--next" type="button" aria-label="다음 이미지">
+                  <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </div>
           </div>
           <div class="edu-main-hero__cards" data-edu-main-guest>
             <a class="edu-main-banner" href="/kdha/main/">
@@ -811,11 +838,11 @@
     <script src="/kdha/assets/js/vendor/swiper.js?v=20bd05e0"></script>
     <script src="/kdha/assets/js/vendor/datepicker.js?v=7392e08c"></script>
     <script src="/kdha/assets/js/vendor/datepicker-ko.js?v=3be9400b"></script>
-    <script src="/kdha/assets/js/common.js?v=37fa7a3b"></script>
+    <script src="/kdha/assets/js/common.js?v=f0ad6d6d"></script>
     <script src="/kdha/assets/js/site-menu.js?v=8f898e83"></script>
 
     <script src="/kdha/assets/js/education.js?v=e7a3db21"></script>
-    <script src="/kdha/assets/js/edu-main.js?v=b07790e5"></script>
+    <script src="/kdha/assets/js/edu-main.js?v=2dd8ae47"></script>
     <script src="/kdha/assets/js/layer-popup.js?v=d8568754"></script>
   </body>
 </html>
