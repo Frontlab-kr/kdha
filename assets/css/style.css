@@ -4522,28 +4522,28 @@ body.main-page .site .site-header__inner {
   mask: var(--icon) center/contain no-repeat;
 }
 .main-floating__icon--pencil {
-  --icon: url('/kdha/assets/main/floating/pencil.svg');
+  --icon: url('/kdha/assets/main/floating/pencil.svg?v=0a345425');
 }
 .main-floating__icon--book {
-  --icon: url('/kdha/assets/main/floating/book.svg');
+  --icon: url('/kdha/assets/main/floating/book.svg?v=a4fb0daa');
 }
 .main-floating__icon--job {
-  --icon: url('/kdha/assets/main/floating/job.svg');
+  --icon: url('/kdha/assets/main/floating/job.svg?v=666add1d');
 }
 .main-floating__icon--talk {
-  --icon: url('/kdha/assets/main/floating/talk.svg');
+  --icon: url('/kdha/assets/main/floating/talk.svg?v=c1e0b13f');
 }
 .main-floating__icon--bell {
-  --icon: url('/kdha/assets/main/floating/bell.svg');
+  --icon: url('/kdha/assets/main/floating/bell.svg?v=f1b1a44d');
 }
 .main-floating__icon--board {
-  --icon: url('/kdha/assets/main/floating/board.svg');
+  --icon: url('/kdha/assets/main/floating/board.svg?v=e8ce563a');
 }
 .main-floating__icon--chatbot {
-  --icon: url('/kdha/assets/main/floating/chatbot.svg');
+  --icon: url('/kdha/assets/main/floating/chatbot.svg?v=b444199f');
 }
 .main-floating__icon--mobile-open {
-  --icon: url('/kdha/assets/main/floating/mobile-open.svg');
+  --icon: url('/kdha/assets/main/floating/mobile-open.svg?v=766546e5');
 }
 .main-floating__top {
   display: grid;
@@ -14569,7 +14569,7 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
 .regional-intro-card {
   padding: 40px 40px 30px;
   border-radius: 16px;
-  background: #545afb url("/kdha/assets/main/banner-tooth.jpg") center/cover no-repeat;
+  background: #545afb url("/kdha/assets/main/banner-tooth.jpg?v=800842fd") center/cover no-repeat;
 }
 .regional-intro-card__label {
   font-size: 16px;
@@ -22461,7 +22461,7 @@ main:not(:has(> .page-banner)) .community-detail__actions {
   min-height: 400px;
   padding: 60px 40px;
   border-radius: 24px;
-  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("/kdha/assets/images/community/volunteer-hero.png") center/cover;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("/kdha/assets/images/community/volunteer-hero.png?v=854be552") center/cover;
   color: #fff;
   text-align: center;
 }
@@ -29182,7 +29182,7 @@ main:has(.news-page) > .page-banner {
   pointer-events: none;
 }
 .news-fund__intro::before {
-  background: url("/kdha/assets/images/news/fund/hero.jpg") center/cover no-repeat;
+  background: url("/kdha/assets/images/news/fund/hero.jpg?v=317612f1") center/cover no-repeat;
   opacity: 0.7;
 }
 .news-fund__intro::after {
@@ -30886,7 +30886,7 @@ main:has(> .page-banner) > .main-body > .about-page {
 .about-ci__visual::before {
   inset: 0 -66px auto;
   height: 542px;
-  background: url("/kdha/assets/images/about/ci/ci-background.jpg") center/100% 100% no-repeat;
+  background: url("/kdha/assets/images/about/ci/ci-background.jpg?v=ef151a82") center/100% 100% no-repeat;
   opacity: 0.7;
 }
 .about-ci__visual::after {
@@ -31942,7 +31942,7 @@ main:has(.about-page) > .page-banner {
 .edu-main-banner--tooth {
   padding: 40px 28px;
   border: 0;
-  background: linear-gradient(90deg, #1356c4 0%, rgba(19, 86, 196, 0.08) 76%, rgba(19, 86, 196, 0) 100%), url("/kdha/assets/main/banner-tooth.jpg") right -64px bottom -22px/auto 220px no-repeat, linear-gradient(90deg, #539bfd 0%, #78b8fc 13%, #96d1fd 35%, #bde6fd 62%, #ecfbfe 100%);
+  background: linear-gradient(90deg, #1356c4 0%, rgba(19, 86, 196, 0.08) 76%, rgba(19, 86, 196, 0) 100%), url("/kdha/assets/main/banner-tooth.jpg?v=800842fd") right -64px bottom -22px/auto 220px no-repeat, linear-gradient(90deg, #539bfd 0%, #78b8fc 13%, #96d1fd 35%, #bde6fd 62%, #ecfbfe 100%);
 }
 .edu-main-banner--tooth > span {
   color: #fff;
@@ -33976,7 +33976,7 @@ main:has(.about-member) > .page-banner {
   overflow: hidden;
   color: #232a31;
   word-break: keep-all;
-  background: #fff image-set(url("/kdha/assets/intro/intro-bg.jpg") 1x, url("/kdha/assets/intro/intro-bg-2x.jpg") 2x) center top/cover no-repeat;
+  background: #fff image-set(url("/kdha/assets/intro/intro-bg.jpg?v=c658506e") 1x, url("/kdha/assets/intro/intro-bg-2x.jpg?v=30e77d4f") 2x) center top/cover no-repeat;
 }
 .intro :where(h1, h2, p, ul) {
   margin: 0;
@@ -34000,7 +34000,7 @@ main:has(.about-member) > .page-banner {
   position: absolute;
   width: 920px;
   height: 920px;
-  background: url("/kdha/assets/intro/glow-purple.svg") center/100% 100% no-repeat;
+  background: url("/kdha/assets/intro/glow-purple.svg?v=7a7da861") center/100% 100% no-repeat;
 }
 .intro__glow--purple-1 {
   top: -354px;
@@ -34021,7 +34021,7 @@ main:has(.about-member) > .page-banner {
 .intro__glow--blue-1, .intro__glow--blue-2 {
   width: 800px;
   height: 800px;
-  background-image: url("/kdha/assets/intro/glow-blue.svg");
+  background-image: url("/kdha/assets/intro/glow-blue.svg?v=a85cb808");
 }
 .intro__glow--blue-1 {
   top: 617px;
@@ -34462,7 +34462,7 @@ main:has(.about-member) > .page-banner {
 @media (max-width: 767px) {
   .intro {
     padding: 0 16px 40px;
-    background: #f8f5ff image-set(url("/kdha/assets/intro/intro-bg.jpg") 1x, url("/kdha/assets/intro/intro-bg-2x.jpg") 2x) 80% top/auto 100% no-repeat;
+    background: #f8f5ff image-set(url("/kdha/assets/intro/intro-bg.jpg?v=c658506e") 1x, url("/kdha/assets/intro/intro-bg-2x.jpg?v=30e77d4f") 2x) 80% top/auto 100% no-repeat;
     background-blend-mode: multiply;
   }
   .intro__visual {
@@ -34656,11 +34656,11 @@ main:has(.about-member) > .page-banner {
 
 @media (max-width: 767px) {
   .intro__backdrop-image--edu {
-    background: #f8f5ff url("/kdha/assets/intro/intro-bg-edu.jpg") 85% top/auto 100% no-repeat;
+    background: #f8f5ff url("/kdha/assets/intro/intro-bg-edu.jpg?v=962ba119") 85% top/auto 100% no-repeat;
     background-blend-mode: multiply;
   }
   .intro__backdrop-image--mypage {
-    background: #f8f5ff url("/kdha/assets/intro/intro-bg-mypage.jpg") 88% top/auto 100% no-repeat;
+    background: #f8f5ff url("/kdha/assets/intro/intro-bg-mypage.jpg?v=d4cc43fa") 88% top/auto 100% no-repeat;
     background-blend-mode: multiply;
   }
 }
@@ -34674,16 +34674,16 @@ main:has(.about-member) > .page-banner {
     transform: translate3d(calc(var(--intro-px) * -16px), calc(var(--intro-py) * -12px), 0);
   }
   .intro__backdrop-image {
-    background: image-set(url("/kdha/assets/intro/intro-bg.jpg") 1x, url("/kdha/assets/intro/intro-bg-2x.jpg") 2x) center top/cover no-repeat;
+    background: image-set(url("/kdha/assets/intro/intro-bg.jpg?v=c658506e") 1x, url("/kdha/assets/intro/intro-bg-2x.jpg?v=30e77d4f") 2x) center top/cover no-repeat;
     transform: scale(1.03);
     transform-origin: 60% 50%;
     animation: intro-bg-drift 26s ease-in-out infinite alternate;
   }
   .intro__backdrop-image--edu {
-    background: #fff url("/kdha/assets/intro/intro-bg-edu.jpg") center top/cover no-repeat;
+    background: #fff url("/kdha/assets/intro/intro-bg-edu.jpg?v=962ba119") center top/cover no-repeat;
   }
   .intro__backdrop-image--mypage {
-    background: #fff url("/kdha/assets/intro/intro-bg-mypage.jpg") center top/cover no-repeat;
+    background: #fff url("/kdha/assets/intro/intro-bg-mypage.jpg?v=d4cc43fa") center top/cover no-repeat;
   }
   .intro--hero .intro__visual {
     translate: calc(var(--intro-px) * 28px) calc(var(--intro-py) * 20px);
@@ -34814,13 +34814,13 @@ main:has(.about-member) > .page-banner {
 }
 @media (min-width: 768px) {
   .intro--vivid .intro__backdrop-image {
-    background-image: url("/kdha/assets/intro/intro-bg-main-vivid.jpg");
+    background-image: url("/kdha/assets/intro/intro-bg-main-vivid.jpg?v=af9c94b6");
   }
   .intro--vivid .intro__backdrop-image--edu {
-    background-image: url("/kdha/assets/intro/intro-bg-edu-vivid.jpg");
+    background-image: url("/kdha/assets/intro/intro-bg-edu-vivid.jpg?v=d277d9bb");
   }
   .intro--vivid .intro__backdrop-image--mypage {
-    background-image: url("/kdha/assets/intro/intro-bg-mypage-vivid.jpg");
+    background-image: url("/kdha/assets/intro/intro-bg-mypage-vivid.jpg?v=a15b1889");
   }
 }
 @media (max-width: 767px) {
@@ -34830,10 +34830,10 @@ main:has(.about-member) > .page-banner {
     background-blend-mode: normal;
   }
   .intro--vivid .intro__backdrop-image--edu {
-    background-image: linear-gradient(rgba(248, 245, 255, 0.5), rgba(248, 245, 255, 0.5)), url("/kdha/assets/intro/intro-bg-edu-vivid.jpg");
+    background-image: linear-gradient(rgba(248, 245, 255, 0.5), rgba(248, 245, 255, 0.5)), url("/kdha/assets/intro/intro-bg-edu-vivid.jpg?v=d277d9bb");
   }
   .intro--vivid .intro__backdrop-image--mypage {
-    background-image: linear-gradient(rgba(248, 245, 255, 0.5), rgba(248, 245, 255, 0.5)), url("/kdha/assets/intro/intro-bg-mypage-vivid.jpg");
+    background-image: linear-gradient(rgba(248, 245, 255, 0.5), rgba(248, 245, 255, 0.5)), url("/kdha/assets/intro/intro-bg-mypage-vivid.jpg?v=a15b1889");
   }
 }
 
@@ -34900,19 +34900,19 @@ main:has(.about-member) > .page-banner {
   filter: drop-shadow(0 0 5px var(--object-shadow));
 }
 .intro-card__object--main {
-  background-image: url("/kdha/assets/intro/object-main.webp");
+  background-image: url("/kdha/assets/intro/object-main.webp?v=ee47b215");
 }
 .intro-card__object--main:not(.is-spinning) {
-  background-image: url("/kdha/assets/intro/object-main-rest.webp");
+  background-image: url("/kdha/assets/intro/object-main-rest.webp?v=e15b9160");
   background-size: 100% 100%;
 }
 .intro-card__object--edu {
   --object-shadow: #b4b0fd;
-  background-image: url("/kdha/assets/intro/object-edu.webp");
+  background-image: url("/kdha/assets/intro/object-edu.webp?v=18d545a7");
 }
 .intro-card__object--mypage {
   --object-shadow: #e4c0ff;
-  background-image: url("/kdha/assets/intro/object-mypage.webp");
+  background-image: url("/kdha/assets/intro/object-mypage.webp?v=891b70a2");
 }
 .intro-card__object.is-spinning {
   animation: intro-object-spin 0.88s step-end 1;
@@ -35042,13 +35042,13 @@ main:has(.about-member) > .page-banner {
   opacity: 0;
 }
 .intro--photo .intro-card[data-intro-bg=main]::before {
-  background-image: url("/kdha/assets/intro/card-main.jpg");
+  background-image: url("/kdha/assets/intro/card-main.jpg?v=b0cdddfc");
 }
 .intro--photo .intro-card[data-intro-bg=edu]::before {
-  background-image: url("/kdha/assets/intro/card-edu.jpg");
+  background-image: url("/kdha/assets/intro/card-edu.jpg?v=47dfb066");
 }
 .intro--photo .intro-card[data-intro-bg=mypage]::before {
-  background-image: url("/kdha/assets/intro/card-mypage.jpg");
+  background-image: url("/kdha/assets/intro/card-mypage.jpg?v=b07860e6");
 }
 .intro--photo .intro-card:is(:hover, :focus-visible) {
   transform: none;
