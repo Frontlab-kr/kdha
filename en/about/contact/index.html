@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=c7912c27" />
+    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=3986439f" />
 
     <title>Contact | Korean Dental Hygienists Association</title>
   </head>
@@ -126,7 +126,14 @@
           <h1>Contact</h1>
         </header>
         <div class="en-contact">
-          <div class="en-contact__map">
+          <!-- 네이버 지도(임시): data-naver-map-key에 NCP Maps Client ID를 넣으면 지도로 바뀌고, 키가 없거나 인증 실패 시 아래 이미지를 그대로 표시 -->
+          <div
+            class="en-contact__map"
+            data-naver-map
+            data-naver-map-key="w42s9j2gvb"
+            data-lat="37.589771"
+            data-lng="127.0367731"
+          >
             <img
               src="/kdha/assets/en/contact-map.jpg?v=ce78ac69"
               width="980"
@@ -203,5 +210,6 @@
     <script src="/kdha/assets/js/site-menu.js?v=8f898e83"></script>
 
     <script src="/kdha/assets/js/en-site.js?v=38125a72"></script>
+    <script src="/kdha/assets/js/en-contact.js?v=6be85ebf"></script>
   </body>
 </html>

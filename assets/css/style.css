@@ -43507,13 +43507,16 @@ main:has(.mypage-membership) > .page-banner {
   flex-direction: column;
   gap: 60px;
 }
-.en-contact__map img {
+.en-contact__map img, .en-contact__naver {
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 1440/582;
   border-radius: 20px;
   object-fit: cover;
+}
+.en-contact__naver {
+  overflow: hidden;
 }
 .en-contact__info {
   display: flex;
@@ -43643,7 +43646,7 @@ main:has(.mypage-membership) > .page-banner {
   .en-contact {
     gap: 32px;
   }
-  .en-contact__map img {
+  .en-contact__map img, .en-contact__naver {
     aspect-ratio: 336/224;
     border-radius: 12px;
   }
