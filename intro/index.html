@@ -7,18 +7,22 @@
     <meta property="og:image:height" content="630" />
     <link rel="icon" href="/kdha/assets/icons/kdha.ico?v=212df944" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=2270a541" />
+    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=83c901d4" />
 
+    <!-- 인트로 확정(12/09 고객 요청 "01 진한 보라색 배경 + 카드 컬러 연하게"): 12/02 시안 A(/intro/soft/, Figma 4748:51850)와 같음. 배경은 01(대표 사이트) 보라 배경 고정, 강조 카드는 옅은 보라 -->
     <title>대한치과위생사협회</title>
   </head>
   <body class="intro-page">
     <a class="skip-link" href="#main-content">본문 바로가기</a>
-    <div class="intro intro--hero intro--vivid" data-intro-motion>
+    <div
+      class="intro intro--hero intro--motion intro--vivid intro--soft"
+      data-intro-motion
+      data-intro-still
+      data-intro-fixed-bg
+    >
       <div class="intro__backdrop" aria-hidden="true">
         <div class="intro__backdrop-layer">
           <span class="intro__backdrop-image"></span>
-          <span class="intro__backdrop-image intro__backdrop-image--edu"></span>
-          <span class="intro__backdrop-image intro__backdrop-image--mypage"></span>
         </div>
       </div>
       <div class="intro__visual" aria-hidden="true">
@@ -54,17 +58,8 @@
                 aria-labelledby="intro-main-title intro-main-more"
                 aria-describedby="intro-main-desc"
               >
-                <span class="intro-card__watermark" aria-hidden="true">
-                  <img src="/kdha/assets/intro/watermark-01.svg?v=002a29f6" width="125" height="192" alt="" />
-                  <img src="/kdha/assets/intro/watermark-02.svg?v=1c43b7ab" width="69" height="171" alt="" />
-                  <img src="/kdha/assets/intro/watermark-03.svg?v=f6de6c72" width="125" height="192" alt="" />
-                  <img src="/kdha/assets/intro/watermark-04.svg?v=d10f81fa" width="69" height="171" alt="" />
-                  <img src="/kdha/assets/intro/watermark-05.svg?v=34a984bd" width="26" height="54" alt="" />
-                  <img src="/kdha/assets/intro/watermark-06.svg?v=d2d8ef58" width="89" height="144" alt="" />
-                  <img src="/kdha/assets/intro/watermark-07.svg?v=cf581ec6" width="22" height="40" alt="" />
-                  <img src="/kdha/assets/intro/watermark-08.svg?v=daf4f588" width="89" height="157" alt="" />
-                </span>
                 <span class="intro-card__number">01</span>
+                <span class="intro-card__object intro-card__object--main" aria-hidden="true"></span>
                 <h2 class="intro-card__title" id="intro-main-title">대표 사이트</h2>
                 <p class="intro-card__desc" id="intro-main-desc">
                   협회 소식과 회원 서비스를
@@ -85,17 +80,8 @@
                 aria-labelledby="intro-edu-title intro-edu-more"
                 aria-describedby="intro-edu-desc"
               >
-                <span class="intro-card__watermark" aria-hidden="true">
-                  <img src="/kdha/assets/intro/watermark-01.svg?v=002a29f6" width="125" height="192" alt="" />
-                  <img src="/kdha/assets/intro/watermark-02.svg?v=1c43b7ab" width="69" height="171" alt="" />
-                  <img src="/kdha/assets/intro/watermark-03.svg?v=f6de6c72" width="125" height="192" alt="" />
-                  <img src="/kdha/assets/intro/watermark-04.svg?v=d10f81fa" width="69" height="171" alt="" />
-                  <img src="/kdha/assets/intro/watermark-05.svg?v=34a984bd" width="26" height="54" alt="" />
-                  <img src="/kdha/assets/intro/watermark-06.svg?v=d2d8ef58" width="89" height="144" alt="" />
-                  <img src="/kdha/assets/intro/watermark-07.svg?v=cf581ec6" width="22" height="40" alt="" />
-                  <img src="/kdha/assets/intro/watermark-08.svg?v=daf4f588" width="89" height="157" alt="" />
-                </span>
                 <span class="intro-card__number">02</span>
+                <span class="intro-card__object intro-card__object--edu" aria-hidden="true"></span>
                 <h2 class="intro-card__title" id="intro-edu-title">교육원 사이트</h2>
                 <p class="intro-card__desc" id="intro-edu-desc">
                   현장·사이버 교육과 학습 현황을
@@ -116,17 +102,8 @@
                 aria-labelledby="intro-mypage-title intro-mypage-more"
                 aria-describedby="intro-mypage-desc"
               >
-                <span class="intro-card__watermark" aria-hidden="true">
-                  <img src="/kdha/assets/intro/watermark-01.svg?v=002a29f6" width="125" height="192" alt="" />
-                  <img src="/kdha/assets/intro/watermark-02.svg?v=1c43b7ab" width="69" height="171" alt="" />
-                  <img src="/kdha/assets/intro/watermark-03.svg?v=f6de6c72" width="125" height="192" alt="" />
-                  <img src="/kdha/assets/intro/watermark-04.svg?v=d10f81fa" width="69" height="171" alt="" />
-                  <img src="/kdha/assets/intro/watermark-05.svg?v=34a984bd" width="26" height="54" alt="" />
-                  <img src="/kdha/assets/intro/watermark-06.svg?v=d2d8ef58" width="89" height="144" alt="" />
-                  <img src="/kdha/assets/intro/watermark-07.svg?v=cf581ec6" width="22" height="40" alt="" />
-                  <img src="/kdha/assets/intro/watermark-08.svg?v=daf4f588" width="89" height="157" alt="" />
-                </span>
                 <span class="intro-card__number">03</span>
+                <span class="intro-card__object intro-card__object--mypage" aria-hidden="true"></span>
                 <h2 class="intro-card__title" id="intro-mypage-title">마이페이지</h2>
                 <p class="intro-card__desc" id="intro-mypage-desc">
                   강의·회원정보·상담내역을
