@@ -7,14 +7,15 @@
     <meta property="og:image:height" content="630" />
     <link rel="icon" href="/kdha/assets/icons/kdha.ico?v=212df944" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=83c901d4" />
+    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=274968fa" />
 
     <title>관련사이트 | 서울특별시치과위생사회</title>
   </head>
   <body class="regional-body">
     <a class="skip-link" href="#main-content">본문 바로가기</a>
     <div class="site">
-      <!-- 시도회 공통 헤더(피그마 RG_GNB_PC): 대표 사이트 헤더(site-header)·전체 메뉴(site-menu) 구조를 그대로 쓰고 로고 옆 시도회명 배지만 추가 -->
+      <!-- 시도회 공통 헤더(피그마 RG_GNB_PC): 대표 사이트 헤더(site-header)·전체 메뉴(site-menu) 구조를 그대로 쓰고 로고 옆 시도회명 배지만 추가
+     시도회별 값: regionName(시도회명), regionSlug(소개 메뉴 주소) — 넘기지 않으면 서울특별시회. 나머지 메뉴 주소는 서울특별시회 예시 -->
       <header class="site-header site-header--regional">
         <div class="site-header__inner layout-container">
           <a class="site-logo site-logo--header site-logo--regional" href="/kdha/regional/seoul/">
@@ -387,7 +388,8 @@
   · [시도회별] 기관 정보  : 고유번호, 대표자, 주소, 전화, 이메일, 찾아오시는 길 링크
   · [시도회별] SNS       : 운영 채널만 출력(없는 채널은 항목 자체를 출력하지 않음), 실제 주소 + 새 창
   · [시도회별] 다른 시도회 바로가기 : 현재 시도회는 목록에서 제외
-  현재 값은 서울특별시회 예시입니다.
+  시도회별 값: regionName(배지), regionSlug(홈 주소 · includes/regional-footer/{slug}-info.html 기관 정보 · {slug}-sites.html 다른 시도회 목록)
+  넘기지 않으면 서울특별시회. 찾아오시는 길·SNS는 서울특별시회 예시입니다.
 -->
       <footer class="site-footer site-footer--regional">
         <div class="site-footer__inner layout-container">
@@ -414,6 +416,7 @@
             <span>TEL. 02-714-8212</span>
             <span>E. seoul@kdha.or.kr</span>
           </p>
+
           <div class="site-footer__nav-row">
             <nav class="site-footer__legal-links" aria-label="푸터 메뉴">
               <a href="/kdha/main/">대표사이트 바로가기</a>

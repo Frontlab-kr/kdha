@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta property="og:image" content="https://frontlab-kr.github.io/kdha/assets/brand/og-image.png?v=acebc244" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <link rel="icon" href="/kdha/assets/icons/kdha.ico?v=212df944" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=274968fa" />
+
+    <title>회칙 | 경기도치과위생사회</title>
+  </head>
+  <body class="regional-body">
+    <a class="skip-link" href="#main-content">본문 바로가기</a>
+    <div class="site">
+      <!-- 시도회 공통 헤더(피그마 RG_GNB_PC): 대표 사이트 헤더(site-header)·전체 메뉴(site-menu) 구조를 그대로 쓰고 로고 옆 시도회명 배지만 추가
+     시도회별 값: regionName(시도회명), regionSlug(소개 메뉴 주소) — 넘기지 않으면 서울특별시회. 나머지 메뉴 주소는 서울특별시회 예시 -->
+      <header class="site-header site-header--regional">
+        <div class="site-header__inner layout-container">
+          <a class="site-logo site-logo--header site-logo--regional" href="/kdha/regional/seoul/">
+            <img
+              class="site-logo__image"
+              width="260"
+              height="49"
+              alt="대한치과위생사협회"
+              src="/kdha/assets/brand/logo-header-b.svg?v=d0ae1c8f"
+            />
+            <span class="site-logo__badge">경기도회</span>
+          </a>
+          <div class="site-header__navigation">
+            <nav class="utility-nav" aria-label="유틸리티 메뉴">
+              <div class="utility-nav__external">
+                <a class="utility-nav__link" href="/kdha/main/" target="_blank" rel="noopener noreferrer">
+                  중앙회
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                  <span class="sr-only">(새 창)</span>
+                </a>
+                <a class="utility-nav__link" href="/kdha/edu/" target="_blank" rel="noopener noreferrer">
+                  치위생교육원
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                  <span class="sr-only">(새 창)</span>
+                </a>
+                <a
+                  class="utility-nav__link"
+                  href="http://kdhamall.or.kr/member/login.php?prev=%2F"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  치과위생사 MALL
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                  <span class="sr-only">(새 창)</span>
+                </a>
+              </div>
+            </nav>
+            <nav class="primary-nav" aria-label="주 메뉴">
+              <div class="primary-nav__links primary-nav__links--main">
+                <div class="primary-nav__item">
+                  <a class="primary-nav__link" href="/kdha/regional/gyeonggi/introduction/greeting/">경기도회 소개</a>
+                </div>
+                <div class="primary-nav__item">
+                  <a class="primary-nav__link" href="/kdha/regional/seoul/education/about/">보수교육</a>
+                </div>
+                <div class="primary-nav__item">
+                  <a class="primary-nav__link" href="/kdha/regional/seoul/news/notices/">협회소식</a>
+                </div>
+                <div class="primary-nav__item">
+                  <a class="primary-nav__link" href="/kdha/regional/seoul/community/faq/">소통광장</a>
+                </div>
+              </div>
+              <div class="site-menu__account">
+                <a href="/kdha/account/login/">로그인</a>
+                <a href="/kdha/account/join/">회원가입</a>
+              </div>
+              <button
+                class="primary-nav__icon-button"
+                type="button"
+                aria-label="전체 메뉴"
+                data-site-menu-toggle
+                aria-expanded="false"
+                aria-controls="site-menu"
+              >
+                <span
+                  class="material-symbols-rounded material-icon"
+                  aria-hidden="true"
+                  style="font-size: 40px; width: 40px; height: 40px"
+                >
+                  dehaze
+                </span>
+              </button>
+            </nav>
+          </div>
+        </div>
+        <nav class="site-menu" id="site-menu" aria-label="전체 메뉴" hidden>
+          <div class="site-menu__inner layout-container">
+            <div class="site-menu__top">
+              <button class="site-menu__close" type="button" aria-label="전체 메뉴 닫기">
+                <span class="material-symbols-rounded" aria-hidden="true">close</span>
+              </button>
+            </div>
+            <div class="site-menu__mobile-tools">
+              <div class="site-menu__external">
+                <a href="/kdha/main/" target="_blank" rel="noopener noreferrer">
+                  중앙회
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                  <span class="sr-only">(새 창)</span>
+                </a>
+                <a href="/kdha/edu/" target="_blank" rel="noopener noreferrer">
+                  치위생교육원
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                  <span class="sr-only">(새 창)</span>
+                </a>
+                <a href="http://kdhamall.or.kr/member/login.php?prev=%2F" target="_blank" rel="noopener noreferrer">
+                  치과위생사 MALL
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                  <span class="sr-only">(새 창)</span>
+                </a>
+              </div>
+              <div class="site-menu__account">
+                <a href="/kdha/account/login/">로그인</a>
+                <a href="/kdha/account/join/">회원가입</a>
+              </div>
+            </div>
+            <div class="site-menu__groups">
+              <section class="site-menu__group is-expanded">
+                <h2>
+                  <button
+                    class="site-menu__heading"
+                    type="button"
+                    aria-expanded="true"
+                    aria-controls="site-menu-group-0"
+                  >
+                    경기도회 소개
+                    <span class="material-symbols-rounded" aria-hidden="true">keyboard_arrow_down</span>
+                  </button>
+                </h2>
+                <ul id="site-menu-group-0">
+                  <li><a href="/kdha/regional/gyeonggi/introduction/greeting/">인사말</a></li>
+                  <li><a href="/kdha/regional/gyeonggi/introduction/history/">연혁</a></li>
+                  <li><a href="/kdha/regional/gyeonggi/introduction/rules/">회칙</a></li>
+                  <li><a href="/kdha/regional/gyeonggi/introduction/organization/">조직도</a></li>
+                  <li><a href="/kdha/regional/seoul/introduction/committees/">위원회별 업무</a></li>
+                  <li><a href="/kdha/regional/seoul/introduction/policies/">주요정책사업</a></li>
+                  <li><a href="/kdha/regional/seoul/introduction/hygienist/">치과위생사 소개</a></li>
+                  <li><a href="/kdha/regional/seoul/introduction/ethics/">윤리강령</a></li>
+                  <li><a href="/kdha/regional/seoul/introduction/fund/">회관기금</a></li>
+                  <li><a href="/kdha/regional/seoul/introduction/sites/">관련사이트</a></li>
+                  <li><a href="/kdha/regional/seoul/introduction/location/">찾아오시는 길</a></li>
+                </ul>
+              </section>
+              <section class="site-menu__group">
+                <h2>
+                  <button
+                    class="site-menu__heading"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="site-menu-group-1"
+                  >
+                    보수교육
+                    <span class="material-symbols-rounded" aria-hidden="true">keyboard_arrow_down</span>
+                  </button>
+                </h2>
+                <ul id="site-menu-group-1">
+                  <li><a href="/kdha/regional/seoul/education/about/">보수교육이란?</a></li>
+                  <li><a href="/kdha/regional/seoul/education/institute/">치위생교육원</a></li>
+                  <li><a href="/kdha/regional/seoul/education/programs/">보수교육 일정</a></li>
+                  <li><a href="/kdha/regional/seoul/education/calendar/">연간교육 일정</a></li>
+                  <li><a href="/kdha/regional/seoul/education/license/">면허신고 안내</a></li>
+                </ul>
+              </section>
+              <section class="site-menu__group">
+                <h2>
+                  <button
+                    class="site-menu__heading"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="site-menu-group-2"
+                  >
+                    협회소식
+                    <span class="material-symbols-rounded" aria-hidden="true">keyboard_arrow_down</span>
+                  </button>
+                </h2>
+                <ul id="site-menu-group-2">
+                  <li><a href="/kdha/regional/seoul/news/notices/">공지사항</a></li>
+                  <li><a href="/kdha/regional/seoul/news/press/">보도자료</a></li>
+                  <li><a href="/kdha/regional/seoul/news/schedule/">주요 일정</a></li>
+                  <li><a href="/kdha/regional/seoul/news/activities/">활동사항</a></li>
+                  <li><a href="/kdha/regional/seoul/news/gallery/">포토갤러리</a></li>
+                  <li><a href="/kdha/regional/seoul/news/newsletter/">치위협보</a></li>
+                </ul>
+              </section>
+              <section class="site-menu__group">
+                <h2>
+                  <button
+                    class="site-menu__heading"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="site-menu-group-3"
+                  >
+                    소통광장
+                    <span class="material-symbols-rounded" aria-hidden="true">keyboard_arrow_down</span>
+                  </button>
+                </h2>
+                <ul id="site-menu-group-3">
+                  <li><a href="/kdha/regional/seoul/community/faq/">자주하는 질문</a></li>
+                  <li><a href="/kdha/regional/seoul/community/executives/">임원게시판</a></li>
+                  <li><a href="/kdha/regional/seoul/community/volunteer/">봉사활동</a></li>
+                  <li><a href="/kdha/regional/seoul/community/surveys/">설문조사</a></li>
+                  <li><a href="/kdha/regional/seoul/community/dental-news/">치과계 소식</a></li>
+                  <li><a href="/kdha/mypage/consulting/contact/">1:1 상담</a></li>
+                </ul>
+              </section>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <!-- 경기도회 소개 · 회칙(서울특별시회 화면 기준 · 내용: 시도회별 필요 화면 정리_20261209) -->
+      <main id="main-content" class="regional-sub">
+        <header class="page-hero">
+          <nav aria-label="현재 위치">
+            <a href="/kdha/regional/gyeonggi/" aria-label="홈">
+              <span class="material-symbols-rounded" aria-hidden="true">home</span>
+            </a>
+            <span class="material-symbols-rounded" aria-hidden="true">arrow_forward_ios</span>
+            <span>경기도회 소개</span>
+            <span class="material-symbols-rounded" aria-hidden="true">arrow_forward_ios</span>
+            <span aria-current="page">회칙</span>
+          </nav>
+          <h1>회칙</h1>
+        </header>
+        <div id="main-body" class="main-body">
+          <div class="regional-content-stack">
+            <nav class="ds-tabs ds-tabs--box ds-tabs--fill" aria-label="회칙 관련 메뉴">
+              <a class="ds-tabs__item" href="/kdha/regional/gyeonggi/introduction/history/">연혁</a>
+              <a class="ds-tabs__item" href="/kdha/regional/gyeonggi/introduction/rules/" aria-current="page">회칙</a>
+              <a class="ds-tabs__item" href="/kdha/regional/gyeonggi/introduction/organization/">조직 및 업무</a>
+            </nav>
+            <section class="regional-section regional-rules" aria-labelledby="regional-rules-title">
+              <h2 id="regional-rules-title">경기도회 회칙</h2>
+              <!-- 개정 이력: 선택 시 해당 회칙 표시(개발 연동), 현재 보고 있는 회칙에 aria-current="true" -->
+              <ul class="regional-revisions" aria-label="개정 이력">
+                <li>
+                  <a href="#none" aria-current="true">
+                    <span>2023년</span>
+                    <span>04월 13일 개정</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#none">
+                    <span>2020년</span>
+                    <span>01월 29일 개정</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#none">
+                    <span>2019년</span>
+                    <span>01월 24일 개정</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#none">
+                    <span>2012년</span>
+                    <span>12월 05일 전문개정</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#none">
+                    <span>2010년</span>
+                    <span>01월 05일 개정</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#none">
+                    <span>2008년</span>
+                    <span>01월 18일 개정</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#none">
+                    <span>2000년</span>
+                    <span>01월 09일 개정</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#none">
+                    <span>1995년</span>
+                    <span>06월 24일 제정</span>
+                  </a>
+                </li>
+              </ul>
+              <article class="regional-box regional-rule">
+                <h3>제1장 총칙</h3>
+                <section>
+                  <h4>제1조(설치 및 근거)</h4>
+                  <p>본회는 사단법인 대한치과위생사협회 정관 49조에 의하여 설치한다.</p>
+                </section>
+                <section>
+                  <h4>제2조(명칭 및 사무소)</h4>
+                  <p>
+                    본회는 “사단법인 대한치과위생사 협회 경기도회“(이하 ”본회“라 한다.)라 칭하고 본회의 사무소는
+                    경기도에 둔다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제3조(목적)</h4>
+                  <p>
+                    본회는 국민의 구강건강 증진 및 공중구강보건의 연구·발전을 도모하고 회원의 권익보호와 복지향상, 윤리
+                    확립을 목적으로 한다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제4조(사업)</h4>
+                  <p>본회는 제 3조의 목적을 달성하기 위하여 다음 각 호의 사업을 한다.</p>
+                  <p>1. 국민구강건강증진 및 지역주민의 구강보건 향상에 관한사항</p>
+                  <p>2. 치과위생사 교육 및 학술발전에 관한 사항</p>
+                  <p>3. 치과위생사 윤리 확립 및 권익보호에 관한 사항</p>
+                  <p>4. 본회 회원의 권익 옹호와 복리증진에 관한 사항</p>
+                  <p>5.~8. &lt;삭제&gt; 2020.1.29.개정</p>
+                  <p>
+                    9. 그 밖에 본회의 목적달성에 필요한 수익사업으로서 사단법인 대한치과위생사협회 (이하 “중앙회”라
+                    한다)의 승인을 받은 사항
+                  </p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>제2장 회 원</h3>
+                <section>
+                  <h4>제5조(회원 구성)</h4>
+                  <p>
+                    본회는 대한민국 치과위생사 면허를 소지한 자로서 경기도에 취업하고 있는 회원 또는 거주하고 있는
+                    미취업 회원으로 구성한다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제6조(회원 자격)</h4>
+                  <p>
+                    ① 본회 회원이 되고자 하는 사람은 경기도에 취업하고 있는 치과위생사 또는 거주하고 있는 미취업
+                    치과위생사오서 본회에 신고하고 입회수속을 한 사람이어야 한다.
+                  </p>
+                  <p>
+                    ② 경기도에 거주하는 회원이 타 광역시·도에 취업하였을 때에는 지체 없이 해당 시·도회원에 회원으로 입회
+                    신고를 하여야 한다. &lt;2020.1.29.개정&gt;
+                  </p>
+                </section>
+                <section>
+                  <h4>제7조(회원 의무)</h4>
+                  <p>
+                    ① 회원은 법령, 중앙회의 정관, 본회 회칙 및 세칙, 본회 총회 및 이사회의 의결사항과 치과위생사
+                    윤리강령을 준수하여야 한다.
+                  </p>
+                  <p>② 회원은 신상정보과 취업사항이 변경된 경우 지체 없이 본회에 신고하여야 한다.</p>
+                  <p>
+                    ③ 회원은 법률, 중앙회 및 본회가 정하는 바에 따라 보수교육을 받아야 하며 입회비, 연회비, 기타
+                    총회에서 의결하는 부담금을 납부하여야 한다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제8조(회원 권리)</h4>
+                  <p>
+                    회원은 회칙 또는 규정이 정하는 바에 따라 발의권, 의결권, 선거권 및 피선거권을 가지며 회원자격에 대한
+                    증명발급을 요구할 수 있다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제9조(회원 권리의 제한)</h4>
+                  <p>회원이 다음 각호의 사항에 해당하는 경우 제 8조의 권리행사를 제한할 수 있다.</p>
+                  <p>① 제7조의 의무사항을 위반한 경우</p>
+                  <p>② 중앙회 정관 및 규정에 의하여 징계를 받은 경우</p>
+                </section>
+                <section>
+                  <h4>제10조(회원 상벌)</h4>
+                  <p>
+                    1. 본회의 발전에 기여한 회원에 대하여는 포상할 수 있다.(구강보건향상 및 계몽지도, 학술의 연구발전,
+                    회무수행 및 기타 발전 등 공적이 현저한 자)
+                  </p>
+                  <p>
+                    2. 본회의 목적에 위배되는 행위 또는 제7조의 의무를 이행하지 아니한 회원에 대하여 법제위원회의 심의를
+                    거쳐 이사회의 결의로써 중앙회 징계를 요청할 수 있다.
+                  </p>
+                  <p>3. 회장은 중앙회의 의결을 거쳐 회원의 징계가 결정되었을 때는 이를 통보하여야 한다.</p>
+                  <p>▪ 치과위생사의 윤리 및 의료관계 법규를 위반하여 본 회의 명예를 훼손시킨 자</p>
+                  <p>▪ 본회의 정관, 제 규정 및 총회 또는 이사회의 의결사항을 위반한 자</p>
+                  <p>▪ 회원의 친목과 단합을 저해하거나, 본 회의 질서와 기강을 문란케 한 자</p>
+                  <p>▪ 본회의 재산상 손해를 끼친 자</p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>제3장 임 원</h3>
+                <section>
+                  <h4>제11조(임원 구성)</h4>
+                  <p>본회는 다음 각 호의 임원을 둔다.</p>
+                  <p>1. 회장 1명</p>
+                  <p>2. 부회장 2명</p>
+                  <p>3. 이사 5명이상 15명 이내(회장단 포함)</p>
+                  <p>4. 감사 2명</p>
+                </section>
+                <section>
+                  <h4>제12조(임원 직무)</h4>
+                  <p>① 회장은 본 회를 대표하고 회무를 통할하며 이사회의 의장이 된다.</p>
+                  <p>② 부회장은 회장을 보좌하며 회장의 유고시 위촉 당시 지정된 직무서열에 따라 회장직을 대행한다.</p>
+                  <p>③ 이사는 회장이 지정한 소관 분과위원회의 직무를 수행한다.</p>
+                  <p>
+                    ④ 감사는 매 회계년도의 재정 및 회무에 대하여 연 1회 이상 감사하고 총회에 보고하며 이사회에 출석하여
+                    발언할 수 있다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제13조(임원 임기)</h4>
+                  <p>1. 회장, 부회장 및 이사의 임기는 3년으로, 감사의 임기는 2년으로 하며 연임할 수 있다.</p>
+                  <p>2. 보선에 의하여 취임한 임원의 임기는 전임자의 잔여기간으로 한다.</p>
+                  <p>3. 임원은 후임자가 결정될 때가지는 그 직무를 수행하여야 한다.</p>
+                </section>
+                <section>
+                  <h4>제14조(임원 선임)</h4>
+                  <p>1. 회장, 감사는 대의원 총회에서 선출하며 부회장과 이사는 회장이 위촉한다.</p>
+                  <p>2. 임원이 선임되면 즉시 중앙회에 보고하여야 한다.</p>
+                </section>
+                <section>
+                  <h4>제15조(임원 선출)</h4>
+                  <p>
+                    ① 회장은 총회에서 무기명 투표에 의하여 출석대의원 과반수의 찬성을 얻은 사람을 당선자로 한다. 다만,
+                    과반수 득표자가 없는 때에는 다수 득표자가 나올 때까지 재투표 한다.
+                  </p>
+                  <p>② 임원은 제6조의 회원 자격을 갖추어야 한다.</p>
+                  <p>③ 임원이 선출 또는 임명된 때에는 즉시 중앙회에 보고하여야 한다.</p>
+                  <p>④ 임원 선출에 관하여 필요한 사항은 세칙으로 정한다.</p>
+                </section>
+                <section>
+                  <h4>제16조(감사 선출)</h4>
+                  <p>감사는 총회에서 무기명 투표로 선출하되 최고 득표순으로 2명을 선출한다.</p>
+                </section>
+                <section>
+                  <h4>제17조(임원 보선)</h4>
+                  <p>
+                    ① 본회의 임원 중 회장, 부회장 또는 감사의 결원시에는 3개월 이내에 보선하여야 한다. 단 본회의
+                    업무수행에 지장이 없는 경우에는 이사회의 의결을 거쳐 정기총회까지 연기할 수 있다.
+                  </p>
+                  <p>② 이사 중 결원이 생길 때에는 회장이 위촉한다.</p>
+                  <p>③ 보선된 임원의 임기는 전임자의 잔여기간으로 한다.</p>
+                </section>
+                <section>
+                  <h4>제18조(고문)</h4>
+                  <p>
+                    본회에 약간명의 고문을 둘 수 있다. 고문은 회장의 추천으로 이사회의 인준을 받아 회장이 위촉하며 그
+                    임기는 회장의 임기와 동일하다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제19조(명예회장)</h4>
+                  <p>
+                    본회에 명예회장을 둘 수 있다. 명예회장은 직전회장으로 하고 직전회장이 없을 때에는 전 회장 중에서
+                    회장이 지명하며 회장을 자문한다.
+                  </p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>제4장 대 의 원</h3>
+                <section>
+                  <h4>제20조(대의원 임무)</h4>
+                  <p>대의원은 본회 최고 의결기관인 총회 구성원으로서 전체 회원의 의사를 대변한다.</p>
+                </section>
+                <section>
+                  <h4>제21조(대의원 자격)</h4>
+                  <p>
+                    대의원의 자격은 제7조의 의무를 다하고 중앙회 회원등록 후 3 년이 경과된 자로 한다. 단, 보수교육은
+                    당해연도 포함 3년 이수자로 한다. &lt;2023.4.13.개정&gt;
+                  </p>
+                </section>
+                <section>
+                  <h4>제22조(대의원 선임)</h4>
+                  <p>① 대의원은 당연직 대의원과 선출 대의원으로 구분하여 선임한다.</p>
+                  <p>② 당연직 대의원은 명예회장으로 한다.</p>
+                  <p>③ 선출 대의원은 이사회에서 회칙 제23조에 따라 대의원수를 배정하여 선출한다.</p>
+                </section>
+                <section>
+                  <h4>제23조(대의원 수의 배정)</h4>
+                  <p>
+                    선출 대의원의 수는 정회원의 자격을 갖춘 자를 기준으로 40명당 1명의 비율로 배정하고, 초과회원 15명
+                    이상은 1명을 추가하여 배정한다. &lt;2023.4.13.개정&gt;
+                  </p>
+                </section>
+                <section>
+                  <h4>제24조(대의원 임기)</h4>
+                  <p>선출 대의원의 임기는 1년으로 한다. 보선된 대의원의 임기는 전임자의 잔여기간으로 한다.</p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>제5장 총 회</h3>
+                <section>
+                  <h4>제25조(총회 설치 및 구성)</h4>
+                  <p>① 본회의 최고 의결기관으로 총회를 둔다.</p>
+                  <p>② 총회는 대의원으로 구성되며 정기총회 및 임시총회로 구분한다.</p>
+                </section>
+                <section>
+                  <h4>제26조(정기총회)</h4>
+                  <p>① 정기총회는 연1회 중앙회 정기총회 전 1개월 이내에 개최하며 회장이 소집한다.</p>
+                  <p>
+                    ② 정기총회는 회의 개최 15일 전에 회의의 목적, 안건, 일시 및 장소 등을 공고하고 이를 각 분회와 전
+                    대의원에게 통지하여야 한다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제27조(임시총회)</h4>
+                  <p>① 임시총회는 다음 각 호의 사유가 있을 때 회장이 소집한다.</p>
+                  <p>- 회장이 필요하다고 인정한 때</p>
+                  <p>- 이사회에서 총회의 소집을 요구할 때</p>
+                  <p>- 재적회원 또는 재적대의원 3분의 1이상이 총회 소집을 요구한 때</p>
+                  <p>- 감사가 감사결과 중요사항 등을 보고하기 위해 총회의 소집을 요구한 때</p>
+                  <p>
+                    ② 임시총회는 회의 개최 7일 전에 회의의 목적, 일시 및 장소 등을 공고하고 이를 대의원에게 통지하여야
+                    한다.
+                  </p>
+                  <p>③ 임시총회에서는 총회 소집 안건 이외는 의결할 수 없다.</p>
+                </section>
+                <section>
+                  <h4>제28조(총회 의결)</h4>
+                  <p>
+                    총회는 제적대의원 과반수의 출석으로 성립하고 출석대의원 과반수의 찬성으로 의결하며 가부동수일
+                    경우에는 의장이 결정한다. 단, 회칙의 개정 및 회장, 부회장의 불신임은 출석대의원 2/3이상의 찬성으로
+                    의결한다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제29조(총회 의결사항)</h4>
+                  <p>총회에서는 각 호의 사항을 의결한다.</p>
+                  <p>① 회칙개정에 관한 사항</p>
+                  <p>② 회장, 감사의 선출 및 불신임에 관한 사항</p>
+                  <p>③ 사업계획에 관한 사항</p>
+                  <p>④ 예산, 결산에 관한 사항</p>
+                  <p>⑤ 이사회에서 부익, 회부되는 사항</p>
+                  <p>⑥ 기타 의장이 필요하다고 인정하는 사항</p>
+                  <p>
+                    정기총회에서 긴급 토의 사항으로 제안된 안건은 출석 대의원 2/3이상의 찬성이 있어야 의안으로 채택되며
+                    출석 대의원 3/4 이상의 찬성으로 의결한다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제30조(총회 발언)</h4>
+                  <p>1. 사무장은 회장의 허가를 받아 총회에 참석하여 발언할 수 있다.</p>
+                  <p>2. 총회는 필요하다고 인정할 때에는 회원으로 하여금 회의에 출석하여 발언하게 할 수 있다.</p>
+                </section>
+                <section>
+                  <h4>제31조(총회 의결 제척사유)</h4>
+                  <p>다음 각 호의 어느 하나에 해당하는 당사자인 대의원은 그 의결에 참여하지 못한다.</p>
+                  <p>1. 임원의 불신임에 있어서 자신에 관한 사항</p>
+                  <p>2. 금전 및 재산의 수수를 수반하는 사항으로서 대의원 자신과 본회의 이해가 상반되는 사항</p>
+                </section>
+                <section>
+                  <h4>제32조(총회 의사록)</h4>
+                  <p>1. 총회의 의사는 의사록에 기재하고 출석한 임원이 서명 날인한다.</p>
+                  <p>2. 제1항의 의사록은 차기 총회에 보고하고 승인을 받아야 한다.</p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>제6장 이 사 회</h3>
+                <section>
+                  <h4>제33조(설치 및 구성)</h4>
+                  <p>1. 본회는 회무에 관한 중요사항을 심의 의결하기 위하여 이사회를 둔다.</p>
+                  <p>2. 이사회는 회장, 부회장 및 이사로 구성하며 정기이사회와 임시이사회로 구분하여 개최한다.</p>
+                </section>
+                <section>
+                  <h4>제34조(소집 및 의결)</h4>
+                  <p>
+                    1. 정기이사회는 월1회, 임시이사회는 회장이 필요하다고 인정할 때와 재적이사 과반수이상의 요청에
+                    의하여 수시로 소집한다.
+                  </p>
+                  <p>
+                    2. 이사회는 재적이사 과반수의 출석으로 개의하고 출석이사 과반수의 찬성으로 의결한다. 가부동수인
+                    경우에는 의장이 결정한다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제35조(이사회 의결사항)</h4>
+                  <p>1. 이사회는 다음 각 호의 사항을 심의 의결한다.</p>
+                  <p>▪ 본회의 목적과 사업수행에 관한 사항</p>
+                  <p>▪ 총회에서 위임된 사항</p>
+                  <p>▪ 총회에 제출할 사업계획, 예산, 결산에 관한 사항</p>
+                  <p>▪ 총회 개최에 관한 사항</p>
+                  <p>▪ 중앙회에서 하달된 사항</p>
+                  <p>▪ 임원보선 및 대의원 선출 관한 사항</p>
+                  <p>▪ 본회 운영에 필요한 각종 규칙의 제정 및 개정에 관한 사항</p>
+                  <p>▪ 사무장 인준에 관한 사항</p>
+                  <p>▪ 기타 본회의 운영을 위한 중요 사항</p>
+                  <p>2. 이사회의 의사는 의사록에 작성하고 출석이사가 서명 날인한다.</p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>제7장 위 원 회</h3>
+                <section>
+                  <h4>제36조(위원회)</h4>
+                  <p>
+                    1.본회에 관한 사항을 조사, 연구 또는 심의하기 위하여 다음 각 호의 분과 위원회를 두며 위원회별로 해당
+                    목의 업무를 분장한다.
+                  </p>
+                  <p>▪ 총무위원회</p>
+                  <p>가. 업무계획의 종합적 분석과 조정 및 기획에 관한 사항</p>
+                  <p>나. 분회육성에 관한 사항</p>
+                  <p>다. 총회 등 각종회의 및 행사의 준비와 진행에 관한 사항</p>
+                  <p>라. 행정기관의 시책에 관한 사항</p>
+                  <p>마. 회원 등록 및 신상에 관한 사항</p>
+                  <p>바. 사무국 관장 및 사무처리에 관한 사항</p>
+                  <p>사. 회원복지에 관한 사항</p>
+                  <p>▪ 법제위원회</p>
+                  <p>가. 회칙 및 규칙에 관한 사항</p>
+                  <p>나. 각 분회 및 산하단체의 회칙에 관한 사항</p>
+                  <p>다. 회원의 권리옹호에 관한 사항</p>
+                  <p>라. 회원의 업적조사 및 상벌, 윤리에 관한 사항</p>
+                  <p>▪ 재무위원회</p>
+                  <p>가. 예산과 결산에 관한사항</p>
+                  <p>- 매년 총회 전 사업계획안과 예산안을 작성하며, 이사회에 제출한다.</p>
+                  <p>- 이사회의 사업보고와 재정보고를 한다.</p>
+                  <p>- 총회 전에 결산보고를 이사회에 제출한다.</p>
+                  <p>나. 회비 및 찬조금에 관한 사항</p>
+                  <p>다. 기타 본회의 자산관리에 관한 사항</p>
+                  <p>▪ 학술위원회</p>
+                  <p>가. 보수교육 및 장학에 관한 사항</p>
+                  <p>나. 치과위생사의 교육제도 및 치과위생사 인력의 조사 연구에 관한 사항</p>
+                  <p>▪ 공보위원회</p>
+                  <p>가. 기관지 및 서적 편찬에 관한 사항</p>
+                  <p>나. 홍보에 관한 사항</p>
+                  <p>다. 대외적 보도 및 대변에 관한 사항</p>
+                  <p>▪ 정보통신위원회</p>
+                  <p>가. 홈페이지 관리 및 운영에 관한 사항</p>
+                  <p>나. 정보자료 확보 및 자료실 운영에 관한 사항</p>
+                  <p>▪ 기획위원회</p>
+                  <p>가. 업무계획의 종합적 분석과 조정 및 기획에 관한 사항</p>
+                  <p>나. 사업 진행에 따른 기획 및 운영에 관한 사항</p>
+                  <p>▪ 대외협력위원회</p>
+                  <p>가. 지회 발전을 위한 대외적 업무활동 전반에 관한 사항</p>
+                  <p>나. 대외 섭외 활동에 관한 사항</p>
+                  <p>▪ 재능 기부 위원회</p>
+                  <p>가. 재능 기부를 통한 사회 환원 및 봉사활동 전반에 관한 사항</p>
+                  <p>나. 회원복지에 관한 사항</p>
+                  <p>2. 각 분과 위원회는 5인 내외의 위원으로 구성한다.</p>
+                  <p>
+                    3. 회장은 본회 이사를 각 분과 위원회의 위원장으로 보직하고 분과위원회 위원은 위원장의 추천으로
+                    회장이 위촉하며 임기는 3년으로 한다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제37조(특별위원회)</h4>
+                  <p>① 본회의 목적 달성을 위하여 필요한 경우에는 특별위원회를 둘 수 있다.</p>
+                  <p>
+                    ② 특별위원회의 구성과 담당 업무내용 등 특별위원회의 운영에 필요한 사항은 이사회에서 결정하며 당해
+                    업무 종료 즉시 해체한다.
+                  </p>
+                  <p>③ 특별위원회의 위원장과 위원은 특별한 경우를 제외하고 이사회의 의결에 따라 회장이 위촉한다.</p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>제8장 재 정</h3>
+                <section>
+                  <h4>제38조(재정)</h4>
+                  <p>본회의 재정은 중앙회 보조금과 찬조금, 사업수입금, 기타수입금 등으로 충당한다.</p>
+                </section>
+                <section>
+                  <h4>제39조(회계연도)</h4>
+                  <p>본회의 회계 연도는 매년 1월1일부터 12월31일로 한다.</p>
+                </section>
+                <section>
+                  <h4>제40조(예산 및 결산)</h4>
+                  <p>① 본 회의 모든 수입과 지출은 예산에 편성하여야 한다.</p>
+                  <p>
+                    ② 매 회계연도의 세입 세출 예산 및 사업계획과 세입 세출 결산은 총회의 승인을 받아야 하며 중앙회에
+                    보고한다.
+                  </p>
+                  <p>
+                    ③ 부득이한 사정으로 회계년도 개시 전까지 예산안이 의결되지 못한 때에는 예산이 의결될 때까지 다음 각
+                    호의 경비를 전년도 예산에 준하여 이사회의 결정에 따라 집행할 수 있다.
+                  </p>
+                  <p>▪ 본회 사무국 등 기관 또는 시설의 유지․운영</p>
+                  <p>▪ 법령 또는 중앙회 정관 상 지출의무의 이행</p>
+                  <p>▪ 이미 예산으로 승인된 계속사업비</p>
+                  <p>▪ 긴급히 지출하지 않으면 사무 또는 사업에 막대한 지장을 초래할 우려가 있는 경비</p>
+                </section>
+                <section>
+                  <h4>제41조(추가경정예산 등)</h4>
+                  <p>① 사업계획 변경 및 추가경정예산은 이사회의 의결을 거쳐 집행하되 차기 총회의 승인을 받아야 한다.</p>
+                  <p>
+                    ② 본회의 목적과 사업 수행을 위하여 부득이한 경우에는 이사회의 승인을 받아 예산 과목을 상호 전용할 수
+                    있으며 예산과목의 전용내역은 차기 총회의 승인을 받아야 한다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제42조(자산 관리)</h4>
+                  <p>① 본회의 자금은 투기목적으로 사용할 수 없으며 금융기관에 예치하여야 한다.</p>
+                  <p>
+                    ② 부동산의 매매, 증여, 교환, 담보 제공 또는 예산외 채무부당행위 등은 총회에서 의결을 거쳐 중앙회의
+                    승인을 받아야 한다.
+                  </p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>제9장 분 회</h3>
+                <section>
+                  <h4>제43조(분회 구성)</h4>
+                  <p>
+                    ① 본회는 관내의 시·군 또는 구에 각각 분회를 둘 수 있으며 명칭은 “사단법인 대한치과위생사협회
+                    경기도회 000분회”로 한다.
+                  </p>
+                  <p>② 분회를 결성할 때는 제7조의 의무를 다한 회원 20명 이상으로 구성하여야 한다.</p>
+                </section>
+                <section>
+                  <h4>제44조(분회 회칙)</h4>
+                  <p>
+                    각 분회는 본회 회칙의 범위 내에서 분회 운영을 위한 회칙을 정할 수 있으며 본회의 인준을 받아야 한다.
+                  </p>
+                </section>
+                <section>
+                  <h4>제45조(분회장 임명)</h4>
+                  <p>각 분회의 회장은 분회의 추천에 따라 본회의 회장이 임명한다.</p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>제10장 사 무 국</h3>
+                <section>
+                  <h4>제46조(사무국 설치)</h4>
+                  <p>① 본회의 사무를 집행하기 위하여 필요한 경우 사무국을 둔다.</p>
+                  <p>② 사무국에는 사무장과 필요한 직원을 둔다.</p>
+                </section>
+                <section>
+                  <h4>제47조(사무장)</h4>
+                  <p>① 사무장은 회장이 이사회의 인준을 받아 임명한다.</p>
+                  <p>② 사무장은 회장의 명을 받아 본회의 일반사무를 관장한다.</p>
+                  <p>③ 사무장은 이사회에 참석하여 사업 및 재정 등을 보고한다.</p>
+                  <p>④ 사무장은 매년 총회 전 결산보고와 사업계획 및 예산안을 작성하여 제출한다.</p>
+                </section>
+                <section>
+                  <h4>제48조(사무국 운영)</h4>
+                  <p>사무국의 직제⋅문서⋅급여 등 사무국 운영에 관하여 필요한 사항은 별도 규칙으로 정한다.</p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>제11장 보 칙</h3>
+                <section>
+                  <h4>제49조(해산)</h4>
+                  <p>
+                    ① 본회를 해산하고자 할 때는 재적대의원 4분의 3 이상의 의결을 거쳐 대한치과위생사협회 회장의 허가를
+                    받아 해산할 수 있다.
+                  </p>
+                  <p>② 본회가 해산할 때의 잔여재산은 총회의 의결을 거쳐 중앙회에 귀속된다.</p>
+                </section>
+                <section>
+                  <h4>제50조(규칙)</h4>
+                  <p>이 회칙에 정한 것 외에 본회의 운영에 관하여 필요한 사항은 규칙으로 정한다.</p>
+                </section>
+                <section>
+                  <h4>제51조(준용 규정)</h4>
+                  <p>이 회칙에 특별히 정하지 않은 사항은 중앙회의 정관 및 제규정을 준용한다.</p>
+                </section>
+              </article>
+              <article class="regional-box regional-rule">
+                <h3>부칙</h3>
+                <section>
+                  <h4>제1조(시행일)</h4>
+                  <p>본 회칙은 총회의 의결을 거쳐 사단법인 대한치과위생사협회의 인준을 받은 날부터 시행한다.</p>
+                </section>
+              </article>
+            </section>
+            <!-- 회칙 전문 파일·페이지 연결(개발) -->
+            <a class="ds-button ds-button--outline ds-button--large" href="#none">현행 회칙 보기</a>
+          </div>
+        </div>
+      </main>
+      <!--
+  시도회 공통 푸터(피그마 RG_Footer_PC) — 마크업·클래스는 모든 시도회 공통, 아래 [시도회별] 표시 값만 시도회 데이터로 교체
+  · [시도회별] 로고      : 시도회 홈 주소(href), 로고 옆 시도회명 배지(헤더와 동일)
+  · [시도회별] 기관 정보  : 고유번호, 대표자, 주소, 전화, 이메일, 찾아오시는 길 링크
+  · [시도회별] SNS       : 운영 채널만 출력(없는 채널은 항목 자체를 출력하지 않음), 실제 주소 + 새 창
+  · [시도회별] 다른 시도회 바로가기 : 현재 시도회는 목록에서 제외
+  시도회별 값: regionName(배지), regionSlug(홈 주소 · includes/regional-footer/{slug}-info.html 기관 정보 · {slug}-sites.html 다른 시도회 목록)
+  넘기지 않으면 서울특별시회. 찾아오시는 길·SNS는 서울특별시회 예시입니다.
+-->
+      <footer class="site-footer site-footer--regional">
+        <div class="site-footer__inner layout-container">
+          <!-- [시도회별] 로고 -->
+          <a class="site-logo site-logo--footer site-logo--regional" href="/kdha/regional/gyeonggi/">
+            <img
+              class="site-logo__image"
+              width="260"
+              height="49"
+              alt="대한치과위생사협회"
+              src="/kdha/assets/brand/logo-footer.svg?v=219aa923"
+            />
+            <span class="site-logo__badge">경기도회</span>
+          </a>
+          <!-- [시도회별] 기관 정보 -->
+          <address class="site-footer__address">
+            <span class="site-footer__info-row">
+              <span>고유번호 : 701-80-00032</span>
+              <span>대표자 : 김순례</span>
+            </span>
+            <span class="site-footer__info-row">
+              경기도 성남시 중원구 도촌남로 22, 117동 202호(도촌동, 휴먼시아 섬마을)
+            </span>
+          </address>
+          <p class="site-footer__contact">
+            <span>TEL. 031-747-4340</span>
+            <span>H.P. 010-7941-2804</span>
+          </p>
+
+          <div class="site-footer__nav-row">
+            <nav class="site-footer__legal-links" aria-label="푸터 메뉴">
+              <a href="/kdha/main/">대표사이트 바로가기</a>
+              <a href="/kdha/regional/seoul/introduction/location/">찾아오시는 길</a>
+              <a href="/kdha/privacy/">개인정보처리방침</a>
+            </nav>
+            <div class="site-footer__site-selects">
+              <!-- [시도회별] 다른 시도회 바로가기: 현재 시도회 제외 -->
+              <select aria-label="다른 시도회 바로가기 (선택 시 새 창)" data-custom-select data-related-site>
+                <option value="">다른 시도회 바로가기</option>
+                <option value="https://seoul.kdha.or.kr/">서울특별시회</option>
+                <option value="http://incheon.kdha.or.kr/">인천광역시회</option>
+                <option value="https://gangwon.kdha.or.kr/">강원특별자치도회</option>
+                <option value="https://ds.kdha.or.kr/">대전·세종회</option>
+                <option value="https://chungbuk.kdha.or.kr/">충청북도회</option>
+                <option value="https://cn.kdha.or.kr/">충청남도회</option>
+                <option value="https://busan.kdha.or.kr/">부산광역시회</option>
+                <option value="https://dg.kdha.or.kr/">대구·경북회</option>
+                <option value="https://gyeongnam.kdha.or.kr/">경상남도회</option>
+                <option value="https://ulsan.kdha.or.kr/">울산광역시회</option>
+                <option value="https://jeonbuk.kdha.or.kr/">전북특별자치도회</option>
+                <option value="https://gj.kdha.or.kr/">광주·전남회</option>
+                <option value="https://jeju.kdha.or.kr/">제주특별자치도회</option>
+              </select>
+            </div>
+          </div>
+          <div class="site-footer__bottom">
+            <p class="site-footer__copyright">Copyright ⓒ 2026 KDHA. All rights Reserved</p>
+            <!-- [시도회별] SNS: 운영 채널만 반복 출력, href 실제 주소 + target="_blank" title="새 창" -->
+            <div class="social-links">
+              <a class="social-links__item" href="#" aria-label="유튜브">
+                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-youtube.png?v=28f5226d" />
+              </a>
+              <a class="social-links__item" href="#" aria-label="페이스북">
+                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-facebook.png?v=f56e2be5" />
+              </a>
+              <a class="social-links__item" href="#" aria-label="인스타그램">
+                <img class="social-links__image" width="20" height="20" alt="" src="/kdha/assets/social/sns-instagram.png?v=708c857f" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="/kdha/assets/js/vendor/jquery.js?v=1a86433c"></script>
+    <script src="/kdha/assets/js/vendor/swiper.js?v=20bd05e0"></script>
+    <script src="/kdha/assets/js/vendor/datepicker.js?v=7392e08c"></script>
+    <script src="/kdha/assets/js/vendor/datepicker-ko.js?v=3be9400b"></script>
+    <script src="/kdha/assets/js/common.js?v=f0ad6d6d"></script>
+    <script src="/kdha/assets/js/site-menu.js?v=8f898e83"></script>
+  </body>
+</html>

@@ -17712,6 +17712,47 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
     font-size: 13px;
   }
 }
+.regional-profiles--round .regional-profile img {
+  width: 88px;
+  height: 88px;
+  border: 1px solid #d0d8e2;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .regional-profiles--round .regional-profile img {
+    width: min(152px, 100%);
+    height: auto;
+    aspect-ratio: 1;
+    margin: 0 auto;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+}
+.regional-timeline__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.regional-timeline__list li {
+  position: relative;
+  padding-left: 14px;
+}
+.regional-timeline__list li::before {
+  content: "";
+  position: absolute;
+  top: 0.75em;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #6f7a89;
+}
+
 .preview-index,
 .preview-viewer {
   margin: 0;
