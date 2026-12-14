@@ -20429,9 +20429,8 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
   .ofe-mobile-apply .ds-button {
     width: 100%;
   }
-  body:has(.ofe-mobile-apply) {
-    padding-bottom: 80px;
-    background: #101418;
+  body:has(.ofe-mobile-apply) .site-footer {
+    padding-bottom: 120px;
   }
   body:has(.ofe-mobile-apply) .account-layer-menu {
     bottom: 92px;
