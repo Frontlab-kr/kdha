@@ -35,6 +35,10 @@ button {
   outline-offset: 2px;
 }
 
+dialog[tabindex="-1"]:focus {
+  outline: none;
+}
+
 :where(.account-layer-menu summary,
 .english-local-nav a,
 .jobs-stepper button,
@@ -3292,6 +3296,16 @@ body:not(.regional-site):not(.english-site) .primary-nav__icon-button {
   object-fit: contain;
 }
 
+@media (max-width: 767px) {
+  .social-links__image {
+    width: 14px;
+    height: 14px;
+  }
+  .social-links__image[src*=sns-youtube] {
+    width: 16px;
+    height: 16px;
+  }
+}
 .index-page {
   min-height: 100vh;
   padding: 80px 24px;
@@ -18460,9 +18474,10 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
     line-height: 1.5;
   }
   .newsletter-latest__cover {
+    align-self: center;
     width: calc(100% + 12px);
     max-width: 300px;
-    margin-inline: -6px auto;
+    margin-inline: 0;
   }
   .newsletter-latest__actions {
     order: 1;
@@ -29765,6 +29780,25 @@ main:has(.news-page) > .page-banner {
   margin-bottom: 40px;
 }
 
+.edu-dialog.news-fund-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+.edu-dialog.news-fund-dialog[open] > h2 {
+  flex: none;
+}
+
+.news-fund-dialog__form {
+  flex: 0 1 auto;
+  min-height: 0;
+  margin: -4px;
+  padding: 4px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-padding: 4px;
+  scrollbar-width: thin;
+}
+
 .news-fund-donors__amount {
   text-align: right;
 }
@@ -29790,7 +29824,8 @@ main:has(.news-page) > .page-banner {
     padding: 40px 20px;
   }
   .news-fund__intro::before {
-    background-position: 72% center;
+    background-position: 52% center;
+    background-size: auto 100%;
     opacity: 0.4;
   }
   .news-fund__intro::after {

@@ -383,11 +383,33 @@ $(function () {
     });
   }
 
+  // 터치·마우스로 팝업을 열면 첫 요소(닫기 버튼)에 포커스 테두리가 보이지 않도록 팝업 자체에 포커스를 둡니다.
+  // 키보드로 열면 기존처럼 첫 요소로 이동합니다. (12/15 코멘트: 모바일 닫기 버튼 라인 숨기기)
+  var lastInputIsPointer = true;
+  document.addEventListener(
+    'pointerdown',
+    function () {
+      lastInputIsPointer = true;
+    },
+    true,
+  );
+  document.addEventListener(
+    'keydown',
+    function () {
+      lastInputIsPointer = false;
+    },
+    true,
+  );
+
   if (window.HTMLDialogElement && !HTMLDialogElement.prototype.showModal.__kdhaScrollRegions) {
     var nativeShowModal = HTMLDialogElement.prototype.showModal;
     HTMLDialogElement.prototype.showModal = function () {
       nativeShowModal.apply(this, arguments);
       makeDialogScrollRegionsFocusable(this);
+      if (lastInputIsPointer && !this.querySelector('[autofocus]')) {
+        if (!this.hasAttribute('tabindex')) this.setAttribute('tabindex', '-1');
+        this.focus({ preventScroll: true });
+      }
     };
     HTMLDialogElement.prototype.showModal.__kdhaScrollRegions = true;
   }
