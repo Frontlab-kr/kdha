@@ -15899,7 +15899,12 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
 }
 
 .regional-mo-heading {
-  display: none;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 .regional-content-stack > .ds-tabs:not(.ds-tabs--box) {
@@ -16205,7 +16210,12 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
     padding: 24px 20px;
   }
   .regional-mo-heading {
-    display: block;
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
     margin-bottom: -8px;
   }
   .regional-mo-heading h2 {

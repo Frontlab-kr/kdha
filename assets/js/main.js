@@ -193,7 +193,8 @@ $(function () {
       fadeEffect: { crossFade: true },
       autoplay: { delay: 5000, disableOnInteraction: false },
       pagination: { el: '.main-b-promo__pagination', clickable: true },
-      a11y: { paginationBulletMessage: '{{index}}번째 안내로 이동' },
+      // 슬라이드가 article 요소라 group 역할을 주지 않음(article 기본 역할 유지)
+      a11y: { paginationBulletMessage: '{{index}}번째 안내로 이동', slideRole: null },
     });
     bindAutoplayToggle(
       promoSwiper,

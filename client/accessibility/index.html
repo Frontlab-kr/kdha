@@ -7,7 +7,7 @@
     <meta property="og:image:height" content="630" />
     <link rel="icon" href="/kdha/assets/icons/kdha.ico?v=212df944" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=e389f85f" />
+    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=d3517d6e" />
     <link rel="stylesheet" href="/kdha/assets/css/system.css?v=5b63b14f" />
     <title>웹접근성 검수 결과 | 대한치과위생사협회</title>
   </head>
@@ -24,7 +24,7 @@
               접근성 지침(KWCAG) 2.2 항목 기준으로 정리했습니다.
             </p>
             <ul class="a11y-hero__chips" aria-label="검수 정보">
-              <li>검수일 2026.10.20</li>
+              <li>검수일 2026.12.15</li>
               <li>KWCAG 2.2 · WCAG 2.1 A/AA</li>
               <li>PC 1920 · MO 360</li>
             </ul>
@@ -40,20 +40,19 @@
             <h2 id="overview-title">1. 검수 개요</h2>
             <dl class="sg-meta a11y-meta">
               <dt>검수일</dt>
-              <dd>2026년 10월 20일</dd>
+              <dd>2026년 12월 15일</dd>
               <dt>검수 기준</dt>
               <dd>한국형 웹 콘텐츠 접근성 지침(KWCAG) 2.2 · WCAG 2.1 A/AA</dd>
               <dt>검수 대상</dt>
               <dd>
-                공통(로그인·회원가입) 15개 · 대표 사이트 107개 · 교육원 사이트 33개 화면 (페이지 147개 + 팝업 167개)
-                <br />
-                영문 사이트·시도회 사이트는 작업 진행 중으로 이번 검수에서 제외
+                공통 15개 · 대표 사이트 108개 · 교육원 사이트 33개 · 영문 사이트 16개 · 시도회 사이트 88개 화면 (화면
+                260개 + 팝업 178개)
               </dd>
               <dt>검수 환경</dt>
               <dd>Google Chrome · PC 1920×1080 / MO 360×800</dd>
               <dt>검수 도구</dt>
               <dd>
-                axe-core 4.13.0(국제 표준 자동 검사 엔진), 퍼블리싱 자체 검사(본문 바로가기·제목·lang·id 중복 등), 전
+                axe-core 4.14.1(국제 표준 자동 검사 엔진), 퍼블리싱 자체 검사(본문 바로가기·제목·lang·id 중복 등), 전
                 화면 키보드(Tab) 순회 점검
               </dd>
               <dt>검사 제외</dt>
@@ -66,14 +65,14 @@
               <div>
                 <dt>검수 화면</dt>
                 <dd>
-                  155
+                  260
                   <small>개</small>
                 </dd>
               </div>
               <div class="a11y-stat--success">
                 <dt>PC·MO 모두 적합</dt>
                 <dd>
-                  155
+                  260
                   <small>개</small>
                 </dd>
               </div>
@@ -101,8 +100,18 @@
               </div>
             </dl>
             <ul class="sg-rules a11y-notes">
-              <li>자동 검사에서 화면 오류는 없으며, 권고 1건(회원가입)은 12/02 조치했습니다.</li>
+              <li>
+                12/15 재검수에서 화면 오류 2건(메인 회원 지원 슬라이드 역할, 서울특별시회 위원회 제목 순서)을 발견해
+                당일 조치했습니다.
+              </li>
               <li>개선 필요였던 메인 자동 슬라이드 정지 기능은 12/02 정지/재생 버튼과 일시정지를 반영했습니다.</li>
+              <li>
+                숫자 페이지 버튼 등 일부 버튼은 화면 글자보다 자세한 이름을 제공합니다(예: "1" → "1페이지"). 국제
+                지침(WCAG 2.5.3) 권고 사항으로 KWCAG 2.2 검사 항목에는 해당하지 않아 적합으로 판정했습니다.
+              </li>
+              <li>
+                출결정보 입력(/edu/offline/attendance/)은 화면 전체가 팝업으로 열려 본문 바로가기 대상이 없습니다.
+              </li>
               <li>
                 ‘수동 검수 예정’ 항목은 최종 검수 단계에서 화면별로 확인합니다. ‘서버 연동 시 확인’ 항목은 개발 연동 후
                 확인합니다.
@@ -454,6 +463,22 @@
                     <td data-label="내용">포커스 테두리가 스크롤 영역에 잘려 보임</td>
                     <td data-label="조치">테두리 여유·안쪽 표시로 수정(10/19)</td>
                   </tr>
+                  <tr>
+                    <td data-label="No">6</td>
+                    <td data-label="관련 항목">1.3.2 콘텐츠의 선형 구조</td>
+                    <td data-label="상태"><span class="ds-badge ds-badge--success">적합(조치 완료)</span></td>
+                    <td data-label="대상">서울특별시회 위원회 (/regional/seoul/introduction/committees/)</td>
+                    <td data-label="내용">PC에서 소제목(h2)이 숨겨져 제목 단계가 h1 다음 h3로 건너뜀</td>
+                    <td data-label="조치">PC에서는 화면에만 숨기고 읽기 순서에는 남도록 수정(12/15)</td>
+                  </tr>
+                  <tr>
+                    <td data-label="No">7</td>
+                    <td data-label="관련 항목">4.2.1 웹 애플리케이션 접근성</td>
+                    <td data-label="상태"><span class="ds-badge ds-badge--success">적합(조치 완료)</span></td>
+                    <td data-label="대상">대표 사이트 메인 회원 지원 안내 슬라이드 (/main/)</td>
+                    <td data-label="내용">슬라이드(article 요소)에 허용되지 않는 group 역할이 지정됨</td>
+                    <td data-label="조치">슬라이드 역할 지정을 제거해 기본 역할 유지(12/15)</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
@@ -467,6 +492,8 @@
                 <button type="button" aria-pressed="false" data-site-filter="공통">공통</button>
                 <button type="button" aria-pressed="false" data-site-filter="대표 사이트">대표 사이트</button>
                 <button type="button" aria-pressed="false" data-site-filter="교육원 사이트">교육원 사이트</button>
+                <button type="button" aria-pressed="false" data-site-filter="시도회 사이트">시도회 사이트</button>
+                <button type="button" aria-pressed="false" data-site-filter="영문 사이트">영문 사이트</button>
               </div>
               <label class="a11y-filter__check">
                 <input type="checkbox" data-issue-filter />
@@ -519,7 +546,7 @@
                     <td data-label="화면 ID">KD-US-JOI-01-01</td>
                     <td data-label="화면명">회원가입·유형선택</td>
                     <td data-label="URL"><a href="/kdha/account/join/">/account/join</a></td>
-                    <td data-label="팝업 수">0</td>
+                    <td data-label="팝업 수">1</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -552,8 +579,8 @@
                       <a href="/kdha/account/join/information/dental/">/account/join/information/dental/</a>
                     </td>
                     <td data-label="팝업 수">1</td>
-                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합(조치 완료)</span></td>
-                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합(조치 완료)</span></td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
                   <tr data-site="공통">
                     <td data-label="사이트">공통</td>
@@ -649,6 +676,1270 @@
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-MAI-01-01</td>
+                    <td data-label="화면명">English Main</td>
+                    <td data-label="URL"><a href="/kdha/en/">/en/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-MES-01-01</td>
+                    <td data-label="화면명">President's Message</td>
+                    <td data-label="URL"><a href="/kdha/en/about/message/">/en/about/message/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-INT-01-01</td>
+                    <td data-label="화면명">Introduction to KDHA</td>
+                    <td data-label="URL"><a href="/kdha/en/about/introduction/">/en/about/introduction/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-HIS-01-01</td>
+                    <td data-label="화면명">The History of KDHA</td>
+                    <td data-label="URL"><a href="/kdha/en/about/history/">/en/about/history/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-ORG-01-01</td>
+                    <td data-label="화면명">Organizational Structure</td>
+                    <td data-label="URL"><a href="/kdha/en/about/organization/">/en/about/organization/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-CIB-01-01</td>
+                    <td data-label="화면명">CI</td>
+                    <td data-label="URL"><a href="/kdha/en/about/ci/">/en/about/ci/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-CON-01-01</td>
+                    <td data-label="화면명">Contact</td>
+                    <td data-label="URL"><a href="/kdha/en/about/contact/">/en/about/contact/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-PRO-01-01</td>
+                    <td data-label="화면명">Project</td>
+                    <td data-label="URL"><a href="/kdha/en/project/">/en/project/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-LIC-01-01</td>
+                    <td data-label="화면명">Licensure</td>
+                    <td data-label="URL"><a href="/kdha/en/job/licensure/">/en/job/licensure/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-SCO-01-01</td>
+                    <td data-label="화면명">Scope of work</td>
+                    <td data-label="URL"><a href="/kdha/en/job/scope-of-work/">/en/job/scope-of-work/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-COD-01-01</td>
+                    <td data-label="화면명">Code of Ethics</td>
+                    <td data-label="URL"><a href="/kdha/en/job/code-of-ethics/">/en/job/code-of-ethics/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-EDU-01-01</td>
+                    <td data-label="화면명">Education system</td>
+                    <td data-label="URL"><a href="/kdha/en/education/system/">/en/education/system/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-DEN-01-01</td>
+                    <td data-label="화면명">School with department of dental hygiene</td>
+                    <td data-label="URL"><a href="/kdha/en/education/schools/">/en/education/schools/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-INS-01-01</td>
+                    <td data-label="화면명">Institute</td>
+                    <td data-label="URL"><a href="/kdha/en/education/institute/">/en/education/institute/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-NEW-01-01</td>
+                    <td data-label="화면명">News</td>
+                    <td data-label="URL"><a href="/kdha/en/news/">/en/news/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="영문 사이트">
+                    <td data-label="사이트">영문 사이트</td>
+                    <td data-label="메뉴"></td>
+                    <td data-label="화면 ID">EN-US-NEW-01-02</td>
+                    <td data-label="화면명">News Details</td>
+                    <td data-label="URL"><a href="/kdha/en/news/detail/">/en/news/detail/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">메인</td>
+                    <td data-label="화면 ID">KD-US-MAI-01-01</td>
+                    <td data-label="화면명">서울특별시회 메인</td>
+                    <td data-label="URL"><a href="/kdha/regional/seoul/">/regional/seoul/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/greeting/">/regional/seoul/introduction/greeting/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/history/">/regional/seoul/introduction/history/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/rules/">/regional/seoul/introduction/rules/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/organization/">
+                        /regional/seoul/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (경기도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gyeonggi/introduction/organization/">
+                        /regional/gyeonggi/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (인천광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/incheon/introduction/organization/">
+                        /regional/incheon/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (강원특별자치도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gangwon/introduction/organization/">
+                        /regional/gangwon/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (대전·세종회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/daejeon-sejong/introduction/organization/">
+                        /regional/daejeon-sejong/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (충청북도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/chungbuk/introduction/organization/">
+                        /regional/chungbuk/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (충청남도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/chungnam/introduction/organization/">
+                        /regional/chungnam/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (부산광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/busan/introduction/organization/">
+                        /regional/busan/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (대구·경북회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/daegu-gyeongbuk/introduction/organization/">
+                        /regional/daegu-gyeongbuk/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (경상남도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gyeongnam/introduction/organization/">
+                        /regional/gyeongnam/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (울산광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/ulsan/introduction/organization/">
+                        /regional/ulsan/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">조직도 (광주·전남회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gwangju-jeonnam/introduction/organization/">
+                        /regional/gwangju-jeonnam/introduction/organization/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (경기도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gyeonggi/introduction/greeting/">/regional/gyeonggi/introduction/greeting/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (인천광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/incheon/introduction/greeting/">/regional/incheon/introduction/greeting/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (강원특별자치도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gangwon/introduction/greeting/">/regional/gangwon/introduction/greeting/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (대전·세종회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/daejeon-sejong/introduction/greeting/">
+                        /regional/daejeon-sejong/introduction/greeting/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (충청북도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/chungbuk/introduction/greeting/">/regional/chungbuk/introduction/greeting/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (충청남도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/chungnam/introduction/greeting/">/regional/chungnam/introduction/greeting/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (부산광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/busan/introduction/greeting/">/regional/busan/introduction/greeting/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (대구·경북회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/daegu-gyeongbuk/introduction/greeting/">
+                        /regional/daegu-gyeongbuk/introduction/greeting/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (경상남도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gyeongnam/introduction/greeting/">
+                        /regional/gyeongnam/introduction/greeting/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (울산광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/ulsan/introduction/greeting/">/regional/ulsan/introduction/greeting/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (전북특별자치도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/jeonbuk/introduction/greeting/">/regional/jeonbuk/introduction/greeting/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (광주·전남회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gwangju-jeonnam/introduction/greeting/">
+                        /regional/gwangju-jeonnam/introduction/greeting/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">인사말 (제주특별자치도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/jeju/introduction/greeting/">/regional/jeju/introduction/greeting/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (경기도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gyeonggi/introduction/history/">/regional/gyeonggi/introduction/history/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (인천광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/incheon/introduction/history/">/regional/incheon/introduction/history/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (강원특별자치도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gangwon/introduction/history/">/regional/gangwon/introduction/history/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (대전·세종회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/daejeon-sejong/introduction/history/">
+                        /regional/daejeon-sejong/introduction/history/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (충청북도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/chungbuk/introduction/history/">/regional/chungbuk/introduction/history/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (충청남도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/chungnam/introduction/history/">/regional/chungnam/introduction/history/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (부산광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/busan/introduction/history/">/regional/busan/introduction/history/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (대구·경북회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/daegu-gyeongbuk/introduction/history/">
+                        /regional/daegu-gyeongbuk/introduction/history/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (경상남도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gyeongnam/introduction/history/">/regional/gyeongnam/introduction/history/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (울산광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/ulsan/introduction/history/">/regional/ulsan/introduction/history/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (광주·전남회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gwangju-jeonnam/introduction/history/">
+                        /regional/gwangju-jeonnam/introduction/history/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연혁 (제주특별자치도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/jeju/introduction/history/">/regional/jeju/introduction/history/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (경기도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gyeonggi/introduction/rules/">/regional/gyeonggi/introduction/rules/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (인천광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/incheon/introduction/rules/">/regional/incheon/introduction/rules/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (강원특별자치도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gangwon/introduction/rules/">/regional/gangwon/introduction/rules/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (대전·세종회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/daejeon-sejong/introduction/rules/">
+                        /regional/daejeon-sejong/introduction/rules/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (충청북도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/chungbuk/introduction/rules/">/regional/chungbuk/introduction/rules/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (충청남도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/chungnam/introduction/rules/">/regional/chungnam/introduction/rules/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (부산광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/busan/introduction/rules/">/regional/busan/introduction/rules/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (대구·경북회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/daegu-gyeongbuk/introduction/rules/">
+                        /regional/daegu-gyeongbuk/introduction/rules/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (경상남도회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gyeongnam/introduction/rules/">/regional/gyeongnam/introduction/rules/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (울산광역시회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/ulsan/introduction/rules/">/regional/ulsan/introduction/rules/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회칙 (광주·전남회)</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/gwangju-jeonnam/introduction/rules/">
+                        /regional/gwangju-jeonnam/introduction/rules/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">위원회</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/committees/">/regional/seoul/introduction/committees/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">정책 및 주요사업</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/policies/">/regional/seoul/introduction/policies/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">치과위생사란</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/hygienist/">/regional/seoul/introduction/hygienist/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">윤리강령</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/ethics/">/regional/seoul/introduction/ethics/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">회관건립기금</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/fund/">/regional/seoul/introduction/fund/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">관련사이트</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/sites/">/regional/seoul/introduction/sites/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">서울특별시회 소개</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">찾아오시는 길</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/introduction/location/">/regional/seoul/introduction/location/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">보수교육</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">보수교육이란 · 현장교육</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/education/about/">/regional/seoul/education/about/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">보수교육</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">보수교육이란 · 사이버교육</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/education/about/online/">/regional/seoul/education/about/online/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">보수교육</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">치위생교육원</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/education/institute/">/regional/seoul/education/institute/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">보수교육</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">보수교육 일정 및 등록</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/education/programs/">/regional/seoul/education/programs/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">보수교육</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">보수교육 일정 및 등록 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/education/programs/detail/">
+                        /regional/seoul/education/programs/detail/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">보수교육</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연간 보수교육 일정</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/education/calendar/">/regional/seoul/education/calendar/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">보수교육</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">연간 보수교육 일정 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/education/calendar/detail/">
+                        /regional/seoul/education/calendar/detail/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">보수교육</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">면허신고</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/education/license/">/regional/seoul/education/license/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">공지사항 목록</td>
+                    <td data-label="URL"><a href="/kdha/regional/seoul/news/notices/">/regional/seoul/news/notices/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">서울특별시회 공지사항 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/news/notices/detail/">/regional/seoul/news/notices/detail/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">협회 공지사항 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/news/notices/association/detail/">
+                        /regional/seoul/news/notices/association/detail/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">보도자료 목록</td>
+                    <td data-label="URL"><a href="/kdha/regional/seoul/news/press/">/regional/seoul/news/press/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">보도자료 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/news/press/detail/">/regional/seoul/news/press/detail/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">시회 일정</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/news/schedule/">/regional/seoul/news/schedule/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">시회 활동 목록</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/news/activities/">/regional/seoul/news/activities/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">시회 활동 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/news/activities/detail/">/regional/seoul/news/activities/detail/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">포토갤러리</td>
+                    <td data-label="URL"><a href="/kdha/regional/seoul/news/gallery/">/regional/seoul/news/gallery/</a></td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">포토갤러리 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/news/gallery/detail/">/regional/seoul/news/gallery/detail/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">치위협보 목록</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/news/newsletter/">/regional/seoul/news/newsletter/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">협회소식</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">치위협보 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/news/newsletter/detail/">/regional/seoul/news/newsletter/detail/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">소통광장</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">자주 묻는 질문</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/community/faq/">/regional/seoul/community/faq/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">소통광장</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">임원게시판 목록</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/community/executives/">/regional/seoul/community/executives/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">소통광장</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">임원게시판 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/community/executives/detail/">
+                        /regional/seoul/community/executives/detail/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">소통광장</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">봉사활동 목록</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/community/volunteer/">/regional/seoul/community/volunteer/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">소통광장</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">봉사활동 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/community/volunteer/detail/">
+                        /regional/seoul/community/volunteer/detail/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">소통광장</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">설문조사 목록</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/community/surveys/">/regional/seoul/community/surveys/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">소통광장</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">설문조사 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/community/surveys/detail/">/regional/seoul/community/surveys/detail/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">소통광장</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">치과계 소식 목록</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/community/dental-news/">/regional/seoul/community/dental-news/</a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="시도회 사이트">
+                    <td data-label="사이트">시도회 사이트</td>
+                    <td data-label="메뉴">소통광장</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">치과계 소식 상세</td>
+                    <td data-label="URL">
+                      <a href="/kdha/regional/seoul/community/dental-news/detail/">
+                        /regional/seoul/community/dental-news/detail/
+                      </a>
+                    </td>
+                    <td data-label="팝업 수">0</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
                   <tr data-site="대표 사이트">
                     <td data-label="사이트">대표 사이트</td>
                     <td data-label="메뉴">공통·메인</td>
@@ -663,7 +1954,7 @@
                     <td data-label="사이트">대표 사이트</td>
                     <td data-label="메뉴">공통·메인</td>
                     <td data-label="화면 ID">미정</td>
-                    <td data-label="화면명">인트로</td>
+                    <td data-label="화면명">인트로 (12/02 시안 A · 배경 고정·옅은 카드)</td>
                     <td data-label="URL"><a href="/kdha/intro/">/intro/</a></td>
                     <td data-label="팝업 수">0</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
@@ -675,7 +1966,17 @@
                     <td data-label="화면 ID">KD-US-MAI-01-01</td>
                     <td data-label="화면명">대한치과위생사협회 메인</td>
                     <td data-label="URL"><a href="/kdha/main/">/main</a></td>
-                    <td data-label="팝업 수">0</td>
+                    <td data-label="팝업 수">1</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="대표 사이트">
+                    <td data-label="사이트">대표 사이트</td>
+                    <td data-label="메뉴">공통·메인</td>
+                    <td data-label="화면 ID">미정</td>
+                    <td data-label="화면명">메인 (페이드업 시안)</td>
+                    <td data-label="URL"><a href="/kdha/main/motion/">/main/motion/</a></td>
+                    <td data-label="팝업 수">1</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -729,7 +2030,7 @@
                         /introduce/organization/#organization-executives
                       </a>
                     </td>
-                    <td data-label="팝업 수">—</td>
+                    <td data-label="팝업 수">0</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -743,7 +2044,7 @@
                         /introduce/organization/#organization-committees
                       </a>
                     </td>
-                    <td data-label="팝업 수">—</td>
+                    <td data-label="팝업 수">0</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -757,7 +2058,7 @@
                         /introduce/organization/#organization-branches
                       </a>
                     </td>
-                    <td data-label="팝업 수">—</td>
+                    <td data-label="팝업 수">0</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -771,7 +2072,7 @@
                         /introduce/organization/#organization-groups
                       </a>
                     </td>
-                    <td data-label="팝업 수">—</td>
+                    <td data-label="팝업 수">0</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -785,7 +2086,7 @@
                         /introduce/organization/#organization-societies
                       </a>
                     </td>
-                    <td data-label="팝업 수">—</td>
+                    <td data-label="팝업 수">0</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -817,7 +2118,7 @@
                     <td data-label="URL">
                       <a href="/kdha/introduce/dentalhygienist/#oath">/introduce/dentalhygienist/#oath</a>
                     </td>
-                    <td data-label="팝업 수">—</td>
+                    <td data-label="팝업 수">0</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -1431,7 +2732,7 @@
                     <td data-label="URL">
                       <a href="/kdha/community/volunteer/recruit/detail/">/community/volunteer/recruit/detail/</a>
                     </td>
-                    <td data-label="팝업 수">0</td>
+                    <td data-label="팝업 수">1</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -1443,7 +2744,7 @@
                     <td data-label="URL">
                       <a href="/kdha/community/volunteer/recruit/write/">/community/volunteer/recruit/write/</a>
                     </td>
-                    <td data-label="팝업 수">0</td>
+                    <td data-label="팝업 수">4</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -1679,7 +2980,7 @@
                     <td data-label="화면 ID">ED-US-PAY-01-01</td>
                     <td data-label="화면명">결제관리 · 회비 내역</td>
                     <td data-label="URL"><a href="/kdha/mypage/payments/dues/">/mypage/payments/dues/</a></td>
-                    <td data-label="팝업 수">13</td>
+                    <td data-label="팝업 수">14</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
                     <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
                   </tr>
@@ -1900,19 +3201,14 @@
                   <tr data-site="교육원 사이트">
                     <td data-label="사이트">교육원 사이트</td>
                     <td data-label="메뉴">현장교육</td>
-                    <td data-label="화면 ID">ED-US-OFE-03-01</td>
-                    <td data-label="화면명">현장교육 결제 · 마일리지/쿠폰 사용불가</td>
-                    <td data-label="URL">
-                      <a href="/kdha/edu/offline/payment/#benefit-unavailable">/edu/offline/payment/#benefit-unavailable</a>
+                    <td data-label="화면 ID">
+                      ED-US-OFE-03-01&lt;/td&gt; &lt;td&gt; &lt;a
+                      href="/kdha/edu/offline/payment/#benefit-unavailable"&gt;현장교육 결제 · 마일리지/쿠폰
+                      사용불가&lt;/a&gt; &lt;/td&gt;
+                      &lt;td&gt;&lt;code&gt;/edu/offline/payment/#benefit-unavailable&lt;/code&gt;&lt;/td&gt; &lt;td
+                      class="index-table__status"&gt;&lt;span class="ds-badge"&gt;완료&lt;/span&gt;&lt;/td&gt;
+                      &lt;/tr&gt; &lt;tr&gt; &lt;td&gt;ED-US-OFE-04-01
                     </td>
-                    <td data-label="팝업 수">—</td>
-                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
-                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
-                  </tr>
-                  <tr data-site="교육원 사이트">
-                    <td data-label="사이트">교육원 사이트</td>
-                    <td data-label="메뉴">현장교육</td>
-                    <td data-label="화면 ID">ED-US-OFE-04-01</td>
                     <td data-label="화면명">신용카드·간편결제 결제완료</td>
                     <td data-label="URL"><a href="/kdha/edu/offline/complete/">/edu/offline/complete/</a></td>
                     <td data-label="팝업 수">1</td>
@@ -1946,6 +3242,30 @@
                     <td data-label="화면명">실시간 스트리밍 · 운영자</td>
                     <td data-label="URL">
                       <a href="/kdha/edu/offline/streaming/operator/">/edu/offline/streaming/operator/</a>
+                    </td>
+                    <td data-label="팝업 수">2</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="교육원 사이트">
+                    <td data-label="사이트">교육원 사이트</td>
+                    <td data-label="메뉴">현장교육</td>
+                    <td data-label="화면 ID">ED-AD-OFE-01-09P</td>
+                    <td data-label="화면명">출결정보 입력 · 출석</td>
+                    <td data-label="URL"><a href="/kdha/edu/offline/attendance/">/edu/offline/attendance/</a></td>
+                    <td data-label="팝업 수">2</td>
+                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
+                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
+                  </tr>
+                  <tr data-site="교육원 사이트">
+                    <td data-label="사이트">교육원 사이트</td>
+                    <td data-label="메뉴">현장교육</td>
+                    <td data-label="화면 ID">ED-AD-OFE-01-09P</td>
+                    <td data-label="화면명">출결정보 입력 · 퇴실</td>
+                    <td data-label="URL">
+                      <a href="/kdha/edu/offline/attendance/#attendance-out-dialog">
+                        /edu/offline/attendance/#attendance-out-dialog
+                      </a>
                     </td>
                     <td data-label="팝업 수">2</td>
                     <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
@@ -1994,21 +3314,14 @@
                   <tr data-site="교육원 사이트">
                     <td data-label="사이트">교육원 사이트</td>
                     <td data-label="메뉴">사이버교육</td>
-                    <td data-label="화면 ID">ED-US-CBE-03-01</td>
-                    <td data-label="화면명">사이버교육 단건 결제 · 마일리지/쿠폰 사용불가</td>
-                    <td data-label="URL">
-                      <a href="/kdha/edu/online/payment/single/#benefit-unavailable">
-                        /edu/online/payment/single/#benefit-unavailable
-                      </a>
+                    <td data-label="화면 ID">
+                      ED-US-CBE-03-01&lt;/td&gt; &lt;td&gt; &lt;a
+                      href="/kdha/edu/online/payment/single/#benefit-unavailable"&gt; 사이버교육 단건 결제 · 마일리지/쿠폰
+                      사용불가 &lt;/a&gt; &lt;/td&gt;
+                      &lt;td&gt;&lt;code&gt;/edu/online/payment/single/#benefit-unavailable&lt;/code&gt;&lt;/td&gt;
+                      &lt;td class="index-table__status"&gt;&lt;span class="ds-badge"&gt;완료&lt;/span&gt;&lt;/td&gt;
+                      &lt;/tr&gt; &lt;tr&gt; &lt;td&gt;ED-US-CBE-05-01
                     </td>
-                    <td data-label="팝업 수">—</td>
-                    <td data-label="PC"><span class="ds-badge ds-badge--success">적합</span></td>
-                    <td data-label="MO"><span class="ds-badge ds-badge--success">적합</span></td>
-                  </tr>
-                  <tr data-site="교육원 사이트">
-                    <td data-label="사이트">교육원 사이트</td>
-                    <td data-label="메뉴">사이버교육</td>
-                    <td data-label="화면 ID">ED-US-CBE-05-01</td>
                     <td data-label="화면명">사이버교육 결제완료</td>
                     <td data-label="URL"><a href="/kdha/edu/online/complete/">/edu/online/complete</a></td>
                     <td data-label="팝업 수">0</td>
