@@ -4193,13 +4193,13 @@ body.main-page .site .site-header__inner {
     top: auto;
     bottom: 0;
     height: 256px;
-    object-position: 69.9% center;
+    object-position: 69.9% top;
   }
   .main-b-hero__slide::after {
     position: absolute;
     inset: 0 0 auto;
     height: 297px;
-    background: linear-gradient(to bottom, rgba(237, 233, 226, 0) 0%, #eeeae5 87.5%, rgba(239, 235, 230, 0) 100%);
+    background: linear-gradient(to bottom, rgba(237, 237, 237, 0) 0%, #ededed 87.5%, rgba(237, 237, 237, 0) 100%);
     content: "";
   }
   .main-b-hero__inner {
@@ -32272,6 +32272,9 @@ main:has(.about-page) > .page-banner {
 }
 .edu-main-hero__visual h1 span {
   display: block;
+}
+.edu-main-hero__visual picture {
+  display: contents;
 }
 .edu-main-hero__visual img {
   display: block;
