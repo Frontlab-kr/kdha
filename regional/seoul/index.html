@@ -7,7 +7,7 @@
     <meta property="og:image:height" content="630" />
     <link rel="icon" href="/kdha/assets/icons/kdha.ico?v=212df944" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=abdbbead" />
+    <link rel="stylesheet" href="/kdha/assets/css/style.css?v=7dff3415" />
 
     <title>서울특별시치과위생사회</title>
   </head>
@@ -279,7 +279,11 @@
                 <time class="regional-edu-card__date" datetime="2026-10-31">10.31</time>
                 <p>
                   <strong>2026년 10월 31일(토) 10:00–17:00</strong>
-                  <span>SETEC 컨벤션센터 · 사전등록 10.25(일)까지</span>
+                  <span>
+                    SETEC 컨벤션센터
+                    <span class="regional-sep">·</span>
+                    <span class="regional-break">사전등록 10.25(일)까지</span>
+                  </span>
                 </p>
               </div>
               <div class="regional-edu-card__actions">
@@ -346,7 +350,7 @@
                   width="40"
                   height="40"
                 />
-                <span>
+                <span class="regional-services__label--long">
                   면허 재교부
                   <br />
                   및 조회
@@ -405,7 +409,14 @@
 
         <!-- 공지사항(서울특별시회·중앙회 탭)과 이달의 주요일정 -->
         <section class="regional-news layout-container" aria-labelledby="regional-news-title">
-          <h2 class="regional-section-title" id="regional-news-title">새로운 소식, 놓치지 마세요</h2>
+          <!-- 모바일은 탭 줄의 더보기 대신 제목 오른쪽 아이콘 링크(피그마 12/28 MO) -->
+          <div class="regional-news__title-row">
+            <h2 class="regional-section-title" id="regional-news-title">새로운 소식, 놓치지 마세요</h2>
+            <a class="regional-icon-link regional-mobile-only" href="/kdha/regional/seoul/news/notices/">
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_forward_ios</span>
+              <span class="sr-only">새로운 소식 더보기</span>
+            </a>
+          </div>
           <div class="regional-news__layout">
             <div class="regional-news__board" data-tabs-root>
               <div class="regional-news__head">
@@ -434,9 +445,10 @@
                     중앙회
                   </button>
                 </div>
-                <a class="regional-more" href="/kdha/regional/seoul/news/notices/">
-                  전체 소식 바로가기
-                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                <a class="regional-more regional-pc-only" href="/kdha/regional/seoul/news/notices/">
+                  <span class="sr-only">새로운 소식</span>
+                  더보기
+                  <span class="material-symbols-rounded" aria-hidden="true">arrow_forward_ios</span>
                 </a>
               </div>
               <div id="regional-news-panel-seoul" role="tabpanel" aria-labelledby="regional-news-tab-seoul">
@@ -503,9 +515,12 @@
             <section class="regional-month" aria-labelledby="regional-month-title">
               <div class="regional-month__head">
                 <h3 id="regional-month-title">2026년 10월 주요일정</h3>
-                <a class="regional-more" href="/kdha/regional/seoul/news/schedule/">
-                  전체 일정 보기
-                  <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+                <!-- PC '더보기 >', 모바일은 ↗ 아이콘만(피그마 12/28) -->
+                <a class="regional-more regional-more--icon-mobile" href="/kdha/regional/seoul/news/schedule/">
+                  <span class="sr-only">주요일정</span>
+                  <span class="regional-more__text">더보기</span>
+                  <span class="material-symbols-rounded regional-pc-only" aria-hidden="true">arrow_forward_ios</span>
+                  <span class="material-symbols-rounded regional-mobile-only" aria-hidden="true">arrow_outward</span>
                 </a>
               </div>
               <ul class="regional-month__list">
@@ -516,7 +531,11 @@
                   </time>
                   <p>
                     <strong>하반기 보수교육</strong>
-                    <span>10:00–17:00 · SETEC 컨벤션센터</span>
+                    <span>
+                      10:00–17:00
+                      <span class="regional-sep">·</span>
+                      <span class="regional-break">SETEC 컨벤션센터</span>
+                    </span>
                   </p>
                 </li>
                 <li>
@@ -526,7 +545,11 @@
                   </time>
                   <p>
                     <strong>제6회 학술제</strong>
-                    <span>10:00–17:00 · SETEC 컨벤션센터</span>
+                    <span>
+                      10:00–17:00
+                      <span class="regional-sep">·</span>
+                      <span class="regional-break">SETEC 컨벤션센터</span>
+                    </span>
                   </p>
                 </li>
               </ul>
@@ -542,8 +565,8 @@
                 <h2 class="regional-section-title" id="regional-activities-title">함께하는 순간, 더 커지는 우리</h2>
                 <p>배움과 나눔으로 이어가는 서울특별시회의 이야기</p>
               </div>
-              <a class="regional-more" href="/kdha/regional/seoul/news/gallery/">
-                활동 소식 바로가기
+              <a class="regional-more regional-more--icon-mobile" href="/kdha/regional/seoul/news/gallery/">
+                <span class="regional-more__text">활동 소식 바로가기</span>
                 <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
               </a>
             </div>
