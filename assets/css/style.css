@@ -15304,10 +15304,10 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
   background: #713acc;
 }
 .regional-org-chart__item--head::after, .regional-org-chart__item--center:not(:last-child)::after {
-  top: 100%;
+  top: calc(100% + 1px);
   left: 50%;
   width: 2px;
-  height: calc(var(--org-row-gap) + 1px);
+  height: var(--org-row-gap);
   margin-left: -1px;
 }
 .regional-org-chart__item--center:nth-child(4) {
@@ -16783,6 +16783,9 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
 @media (max-width: 767px) {
   .regional-org .ds-tabs__item:not([aria-selected=true]) {
     color: #a7b2bf;
+  }
+  .regional-org .ds-tabs {
+    border-bottom: 1px solid #e8ecf1;
   }
   .regional-org__section[data-tabs-root] {
     gap: 24px;
