@@ -15136,6 +15136,15 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
   color: #a7b2bf;
 }
 
+.regional-greeting__mo-br {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .regional-greeting__mo-br {
+    display: inline;
+  }
+}
 .regional-greeting {
   display: flex;
   flex-direction: column;
@@ -17023,9 +17032,11 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
   .community-page.regional-board-page .regional-board-tabs {
     align-items: center;
     gap: 8px;
+    min-height: 0;
     margin-bottom: 32px;
   }
   .community-page.regional-board-page .regional-board-tabs .ds-tabs__item {
+    min-height: 0;
     padding: 0;
     border: 0;
     color: #505a67;
@@ -17403,9 +17414,6 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
   color: #713acc;
 }
 
-.community-page.regional-board-page:has(.regional-exec-board) {
-  padding-bottom: 166px;
-}
 .community-page.regional-board-page:has(.regional-exec-board) .regional-board-tabs .ds-tabs__item:not([aria-current]) {
   color: #a7b2bf;
 }
@@ -17584,6 +17592,9 @@ main:has(> .page-banner) > .main-body > .user-page__inner {
     width: 100%;
     height: 48px;
     font-size: 16px;
+  }
+  .regional-program-detail .community-detail__meta > :first-child .community-detail__label {
+    display: none;
   }
   .regional-survey-detail .community-detail__body {
     min-height: 0;
@@ -25646,6 +25657,11 @@ main:has(.career-jobs) > .page-banner {
 .jobs-table--applications .ds-board__row > .jobs-table__action {
   padding-block: 16px;
 }
+@media (max-width: 767px) {
+  .jobs-table--applications .ds-board__row > .jobs-table__action {
+    padding-block: 0;
+  }
+}
 .jobs-table--applicants-list {
   --ds-board-columns: 80px minmax(0, 1fr) 120px 160px 120px;
 }
@@ -30795,7 +30811,7 @@ main:has(> .page-banner) > .main-body > .about-page {
     margin-top: 16px;
   }
   .about-org-chart__exec > .about-org-chart__node:first-child::after {
-    width: 12px;
+    width: 24px;
   }
   .about-org-chart__advisors {
     grid-column: 2;
@@ -31981,7 +31997,7 @@ main:has(.about-page) > .page-banner {
     font-size: 16px;
   }
   .about-org-chart__exec > .about-org-chart__node:first-child::after {
-    width: 8px;
+    width: 16px;
   }
   .about-org-chart__advisors {
     padding-left: 8px;
@@ -37392,7 +37408,7 @@ main:has(.license-report) > .page-banner {
     gap: 12px;
   }
   .license-report__requires li {
-    align-items: flex-start;
+    align-items: center;
     gap: 16px;
     padding: 20px;
     background: #fff;
@@ -38589,8 +38605,8 @@ main:has(.license-report) > .page-banner {
     gap: 24px;
   }
   .mypage .ds-tabs:not(.ds-tabs--box) > .ds-tabs__item {
-    min-height: 34px;
-    font-size: 20px;
+    min-height: 28px;
+    font-size: 16px;
   }
   .mypage-pc-only {
     display: none;

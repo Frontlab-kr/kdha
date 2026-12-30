@@ -8,6 +8,45 @@
   const groups = [...menu.querySelectorAll('.site-menu__group')];
   let previousOverflow = '';
   let pinned = false;
+  // 모바일 전체 메뉴: 현재 페이지가 속한 묶음만 펼침(해당 없으면 모두 접음).
+  // 메뉴 링크 중 현재 주소와 앞쪽 경로가 가장 많이 겹치는 링크의 묶음을 고릅니다(링크 하위 페이지 우선).
+  const segments = (path) =>
+    path
+      .replace(/\/index\.html$/, '')
+      .split('/')
+      .filter(Boolean);
+  const here = segments(location.pathname);
+  const menuLinks = groups.flatMap((group) =>
+    [...group.querySelectorAll('ul a[href]')]
+      .filter((link) => link.origin === location.origin)
+      .map((link) => ({ group, path: segments(link.pathname) })),
+  );
+  // 사이트 공통 앞부분(미리보기 서버 /kdha, 교육원 /edu, 시도회 /regional/지역)은 비교에서 뺍니다.
+  // 로고(홈) 주소의 앞부분 중 메뉴 링크 절반 이상이 함께 쓰는 데까지를 공통으로 봅니다.
+  const logo = header.querySelector('.site-logo[href]');
+  const home = logo ? segments(logo.pathname) : [];
+  let base = 0;
+  while (
+    base < home.length &&
+    menuLinks.filter((item) => item.path.slice(0, base + 1).join('/') === home.slice(0, base + 1).join('/')).length *
+      2 >=
+      menuLinks.length
+  )
+    base += 1;
+  let current = null;
+  let best = 0;
+  menuLinks.forEach(({ group, path }) => {
+    let same = base;
+    while (same < path.length && path[same] === here[same]) same += 1;
+    const match = same - base;
+    if (match < 1 || here.slice(0, base).join('/') !== path.slice(0, base).join('/')) return;
+    const score = same === path.length ? 100 + match : match;
+    if (score > best) {
+      best = score;
+      current = group;
+    }
+  });
+  groups.forEach((group) => group.classList.toggle('is-expanded', group === current));
   function sync() {
     groups.forEach((group) => {
       const button = group.querySelector('.site-menu__heading');
