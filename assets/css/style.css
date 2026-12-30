@@ -25056,25 +25056,18 @@ main:has(.career-jobs) > .page-banner {
     right: 18px;
   }
   .jobs-featured__toggle {
-    right: 12px;
+    display: none;
   }
   .jobs-featured__list {
-    flex-direction: row;
+    flex-direction: column;
     gap: 8px;
     padding: 0 20px;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scroll-padding-inline: 20px;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-  }
-  .jobs-featured__list::-webkit-scrollbar {
-    display: none;
   }
   .jobs-featured__list > li {
     display: flex;
-    flex: 0 0 85%;
-    scroll-snap-align: start;
+  }
+  .jobs-featured__list > li:nth-child(n+5) {
+    display: none;
   }
   .jobs-featured__item {
     flex: 1 1 auto;
@@ -27355,25 +27348,18 @@ textarea,
     right: 18px;
   }
   .jobs-featured__toggle {
-    right: 12px;
+    display: none;
   }
   .jobs-featured__list {
-    flex-direction: row;
+    flex-direction: column;
     gap: 8px;
     padding: 0 20px;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scroll-padding-inline: 20px;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-  }
-  .jobs-featured__list::-webkit-scrollbar {
-    display: none;
   }
   .jobs-featured__list > li {
     display: flex;
-    flex: 0 0 85%;
-    scroll-snap-align: start;
+  }
+  .jobs-featured__list > li:nth-child(n+5) {
+    display: none;
   }
   .jobs-featured__item {
     flex: 1 1 auto;
@@ -27448,9 +27434,6 @@ textarea,
   .jobs-more {
     margin-top: -8px;
     font-size: 16px;
-  }
-  .jobs-featured__list > li {
-    flex-basis: 44%;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -28676,14 +28659,6 @@ main:has(.career-contact) > .page-banner {
     padding-inline: 20px;
     font-size: 16px;
   }
-  .career-contact .consult-intro--guide .consult-intro__icon {
-    width: 64px;
-    height: 64px;
-  }
-  .career-contact .consult-intro--guide .consult-intro__icon img {
-    width: 48px;
-    height: 48px;
-  }
   .career-contact .consult-intro--guide .consult-intro__text {
     gap: 8px;
   }
@@ -29621,6 +29596,16 @@ main:has(.news-page) > .page-banner {
 @media (max-width: 1100px) and (min-width: 768px) {
   .news-report-board {
     --ds-board-columns: 70px 120px 220px minmax(0, 1fr);
+  }
+}
+@media (max-width: 767px) {
+  .news-report-board .ds-board__category {
+    width: 100%;
+    margin-right: 0;
+    padding-right: 0;
+  }
+  .news-report-board .ds-board__category::after {
+    display: none;
   }
 }
 .news-resource-board {

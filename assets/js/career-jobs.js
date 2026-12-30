@@ -231,7 +231,8 @@
     });
   });
 
-  // 등록정회원 채용관 자동 넘김: PC·태블릿은 목록 안에서 세로로, MO는 가로 슬라이드로 한 장씩 넘기고 끝나면 처음으로.
+  // 등록정회원 채용관 자동 넘김(1081px 이상 PC만): 목록 안에서 세로로 한 장씩 넘기고 끝나면 처음으로.
+  // 1080px 이하는 공고 카드를 세로로 모두 보여 주므로 넘기지 않습니다(Figma MO, 정지 버튼은 CSS로 숨김).
   // 마우스 오버·키보드 포커스·터치 중에는 멈추고, 정지/재생 버튼(WCAG 2.2.2)으로 끌 수 있습니다.
   // 동작 줄이기(prefers-reduced-motion) 설정이면 정지 상태로 시작합니다.
   document.querySelectorAll('[data-jobs-featured]').forEach(function (panel) {
@@ -244,7 +245,7 @@
     }
     var DELAY = 3000;
     var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    var mobile = window.matchMedia('(max-width: 1080px)'); // 1080px 이하: 채용관 가로 슬라이드
+    var mobile = window.matchMedia('(max-width: 1080px)'); // 1080px 이하: 세로 나열, 자동 넘김 없음
     var playing = !reduceMotion.matches;
     var hovering = false;
     var focused = false;
@@ -255,27 +256,25 @@
     function offset(item) {
       var listBox = list.getBoundingClientRect();
       var itemBox = item.getBoundingClientRect();
-      return mobile.matches
-        ? itemBox.left - listBox.left + list.scrollLeft - parseFloat(getComputedStyle(list).paddingLeft)
-        : itemBox.top - listBox.top + list.scrollTop;
+      return itemBox.top - listBox.top + list.scrollTop;
     }
 
     function advance() {
-      var horizontal = mobile.matches;
-      var position = horizontal ? list.scrollLeft : list.scrollTop;
-      var max = horizontal ? list.scrollWidth - list.clientWidth : list.scrollHeight - list.clientHeight;
+      var position = list.scrollTop;
+      var max = list.scrollHeight - list.clientHeight;
       if (max <= 1) return;
       var nextItem = items.find(function (item) {
         return offset(item) > position + 1;
       });
       var target = position >= max - 1 || !nextItem ? 0 : Math.min(offset(nextItem), max);
-      list.scrollTo(horizontal ? { left: target, behavior: 'smooth' } : { top: target, behavior: 'smooth' });
+      list.scrollTo({ top: target, behavior: 'smooth' });
     }
 
     function update() {
       window.clearInterval(timer);
       timer = null;
-      if (playing && !hovering && !focused && !touching && !document.hidden) timer = window.setInterval(advance, DELAY);
+      if (playing && !mobile.matches && !hovering && !focused && !touching && !document.hidden)
+        timer = window.setInterval(advance, DELAY);
     }
 
     function render() {
@@ -324,6 +323,7 @@
       }, DELAY);
     });
     document.addEventListener('visibilitychange', update);
+    mobile.addEventListener('change', update);
     reduceMotion.addEventListener('change', function () {
       playing = !reduceMotion.matches;
       render();
